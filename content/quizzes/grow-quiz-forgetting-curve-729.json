@@ -1,0 +1,42 @@
+{
+  "id": "grow-quiz-forgetting-curve-729",
+  "scheduledDate": "2031-03-10",
+  "brand": "grow",
+  "prompt": "You learn something new today and never revisit it. According to research on the 'forgetting curve', what happens to how much of it you remember?",
+  "options": [
+    {
+      "id": "a",
+      "text": "It stays about the same for months"
+    },
+    {
+      "id": "b",
+      "text": "It drops quickly in the first days, then levels off"
+    },
+    {
+      "id": "c",
+      "text": "It improves as the memory settles"
+    },
+    {
+      "id": "d",
+      "text": "It disappears completely within an hour"
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": "Hermann Ebbinghaus found that memory fades fastest soon after learning — a large share can be lost within days — and then the decline slows. Reviewing material at spaced intervals flattens the curve, which is why little-and-often revision beats one big session.",
+  "difficulty": "medium",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "sources": [
+    {
+      "title": "Forgetting curve | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Forgetting_curve",
+      "accessedAt": "2026-11-29"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-11-29",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

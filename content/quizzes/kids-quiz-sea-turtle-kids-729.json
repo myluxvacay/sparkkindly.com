@@ -1,0 +1,52 @@
+{
+  "id": "kids-quiz-sea-turtle-kids-729",
+  "scheduledDate": "2031-03-12",
+  "brand": "kids",
+  "prompt": "Which of these animals is a sea turtle?",
+  "options": [
+    {
+      "id": "a",
+      "text": "A slow animal with a hard shell that swims in the sea"
+    },
+    {
+      "id": "b",
+      "text": "A fish with shiny scales and a tail"
+    },
+    {
+      "id": "c",
+      "text": "A bird that flies over the sea"
+    },
+    {
+      "id": "d",
+      "text": "A crab with big claws"
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": "A sea turtle is a reptile with a hard shell and flippers for swimming. It breathes air, so it pops its head above the water to take a breath.",
+  "difficulty": "easy",
+  "ageBands": [
+    "3-5",
+    "6-8"
+  ],
+  "sources": [
+    {
+      "title": "Sea turtle | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sea_turtle",
+      "accessedAt": "2026-11-29"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-11-29",
+  "ageGuidance": "Ages 3-8 with a grown-up reading the question aloud.",
+  "materials": [
+    "Just a grown-up to read the question aloud"
+  ],
+  "supervision": "A grown-up reads the question and choices aloud and talks through the answer.",
+  "safetyNotes": [
+    "This is a talk-and-answer quiz — no materials or movement needed.",
+    "Keep it playful; every guess gets a kind response."
+  ],
+  "screenFreeExtension": "After the quiz, draw a sea turtle together and give it a patterned shell.",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

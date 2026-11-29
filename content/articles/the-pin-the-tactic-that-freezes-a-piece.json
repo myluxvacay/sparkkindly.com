@@ -1,0 +1,59 @@
+{
+  "id": "play-draft-2026-11-29-the-pin-the-tactic-that-",
+  "slug": "the-pin-the-tactic-that-freezes-a-piece",
+  "brand": "play",
+  "contentType": "article",
+  "title": "The pin: the chess tactic that freezes a piece in place",
+  "description": "A pinned piece can look perfectly safe while being unable to move — because something more valuable stands behind it. The pin is chess's quietest threat, and spotting one changes the whole board.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-11-29",
+  "updatedAt": "2026-11-29",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-11-29",
+  "hero": {
+    "src": "/images/games.webp",
+    "alt": "Wooden chess pieces arranged on a chessboard",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "chess",
+    "tactics",
+    "games"
+  ],
+  "sources": [
+    {
+      "title": "Pin (chess) | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Pin_(chess)",
+      "accessedAt": "2026-11-29"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-11-29",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 29 November 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Frozen by what stands behind",
+      "paragraphs": [
+        "A pin happens when an attacking piece aims through a defending piece at something worth more behind it. If the front piece moves, the piece behind — often the king, or a queen behind a knight — is lost. So the front piece is not captured, just paralysed.",
+        "When the piece behind is the king, the pin is absolute: moving the pinned piece would expose the king to check, so the move is actually illegal. When the piece behind is a queen or rook, the pin is relative — the pinned piece can move, but at a price few players will pay."
+      ]
+    },
+    {
+      "heading": "Use pins, and escape them",
+      "paragraphs": [
+        "Bishops and rooks are the great pinners, because they attack along the long lines a pin needs; queens pin too. Setting a pin is only half the skill — the other half is piling pressure on the pinned piece, which cannot run away, with attackers it cannot match.",
+        "To escape a pin, move the valuable piece out of the line, block the line with another piece, or attack the pinner. Practise by setting up three pins on a practice board and naming, for each one, what stands behind and why it matters."
+      ]
+    }
+  ],
+  "takeaway": "A pin freezes a piece by threatening what stands behind it: learn to spot the line, the shield and the prize, and quiet positions turn loud.",
+  "fiction": false,
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

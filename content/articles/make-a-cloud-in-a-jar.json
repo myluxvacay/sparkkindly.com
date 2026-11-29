@@ -1,0 +1,73 @@
+{
+  "id": "discover-draft-2026-11-29-make-a-cloud-in-a-jar",
+  "slug": "make-a-cloud-in-a-jar",
+  "brand": "discover",
+  "contentType": "activity",
+  "title": "Make a cloud in a jar",
+  "description": "Real clouds form when invisible water vapour cools and gathers on tiny particles. You can watch the same thing happen in a jar — a small white cloud, made on a tabletop.",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-11-29",
+  "updatedAt": "2026-11-29",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-11-29",
+  "hero": {
+    "src": "/images/weather.webp",
+    "alt": "Clouds and changing weather in the sky",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "clouds",
+    "weather",
+    "experiment"
+  ],
+  "sources": [
+    {
+      "title": "Cloud | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Cloud",
+      "accessedAt": "2026-11-29"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-11-29",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 29 November 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Warm water, cold lid, one puff of particles",
+      "paragraphs": [
+        "An adult pours a little warm water into a large glass jar. Hold a tray of ice over the jar's mouth for a minute so the air at the top turns cold, then lift the tray briefly while an adult adds a single short spray of aerosol or a puff of chalk dust, and cover again.",
+        "Within seconds a wispy cloud swirls inside the jar. The warm water filled the air with invisible vapour; the cold lid cooled it; and the tiny particles gave the vapour something to gather on — exactly the three ingredients the sky uses."
+      ]
+    },
+    {
+      "heading": "Read your cloud like the sky's",
+      "paragraphs": [
+        "Try it again with no spray: most days you will get little or no cloud, which is the lesson — cooling alone is not enough without particles. Outdoors, dust, pollen and sea salt do the spray's job for free.",
+        "Lift the lid and feel above the jar: the cloud vanishes into the room air in moments, just as real clouds dissolve when the air warms or dries. Weather is ingredients, not magic."
+      ]
+    }
+  ],
+  "takeaway": "Warm vapour, cold air and tiny particles: make those three meet in a jar and you have built the sky's own recipe in miniature.",
+  "fiction": false,
+  "materials": [
+    "A large clean glass jar",
+    "Warm water",
+    "A metal tray or lid that fits the jar mouth",
+    "Ice cubes",
+    "Aerosol spray or chalk dust (adult-handled only)"
+  ],
+  "supervision": "An adult must pour the warm water, handle any spray, and run the whole experiment.",
+  "safetyNotes": [
+    "Warm water and any aerosol are adult-only jobs — children watch, never pour or spray.",
+    "Use a sturdy jar on a stable table, and wipe up spills straight away.",
+    "Never use matches or smoke for particles in this activity."
+  ],
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

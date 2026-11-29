@@ -1,0 +1,59 @@
+{
+  "id": "play-draft-2026-11-29-write-the-move-you-almos",
+  "slug": "write-the-move-you-almost-made",
+  "brand": "play",
+  "contentType": "article",
+  "title": "Write the move you almost made: a two-minute games journal",
+  "description": "The notebook in the picture is the whole method. After a game, write down the move you nearly played and why you rejected it — that rejected move teaches more than the winner.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-11-29",
+  "updatedAt": "2026-11-29",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-11-29",
+  "hero": {
+    "src": "/images/play.webp",
+    "alt": "A child writing in a notebook",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "games",
+    "writing",
+    "reflection"
+  ],
+  "sources": [
+    {
+      "title": "Journaling | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Journaling",
+      "accessedAt": "2026-11-29"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-11-29",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 29 November 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "The almost-move is the lesson",
+      "paragraphs": [
+        "Every player has a moment in a game where one move felt right and another was chosen. Winners are usually decided less by the moves played than by the tempting ones resisted — or the good ones talked out of existence.",
+        "Writing that moment down takes two minutes: the position, the move you nearly made, the move you chose, and one sentence on what you saw too late. No scores, no essays."
+      ]
+    },
+    {
+      "heading": "A journal that stays fun",
+      "paragraphs": [
+        "Keep the notebook with the game box, not on a desk, so the habit travels with the game. One entry per game, never more — a journal that demands pages becomes homework and dies within a week.",
+        "After a month, reread the entries before a rematch. Patterns appear that no single game reveals: the traps you always nearly fall for, and the risks you always nearly take."
+      ]
+    }
+  ],
+  "takeaway": "Two minutes, one rejected move, one honest sentence — a games journal turns near-misses into your cheapest coach.",
+  "fiction": false,
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

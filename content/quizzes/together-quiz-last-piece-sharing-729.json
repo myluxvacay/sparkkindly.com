@@ -1,0 +1,43 @@
+{
+  "id": "together-quiz-last-piece-sharing-729",
+  "scheduledDate": "2031-03-09",
+  "brand": "together",
+  "prompt": "Two friends are sharing one small cake and both want a fair share. Which classic method guarantees both are happy with their piece?",
+  "options": [
+    {
+      "id": "a",
+      "text": "The bigger friend cuts and chooses first"
+    },
+    {
+      "id": "b",
+      "text": "One person cuts, the other person chooses first"
+    },
+    {
+      "id": "c",
+      "text": "They guess and split it by eye"
+    },
+    {
+      "id": "d",
+      "text": "The person who bought it takes the larger piece"
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": "In 'I cut, you choose', the cutter's best move is to cut as evenly as possible, because the chooser will take the piece that looks bigger. Both end up satisfied the split was fair — a method used for fair division far beyond cake.",
+  "difficulty": "easy",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "sources": [
+    {
+      "title": "Fair cake-cutting | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Fair_cake-cutting",
+      "accessedAt": "2026-11-29"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-11-29",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

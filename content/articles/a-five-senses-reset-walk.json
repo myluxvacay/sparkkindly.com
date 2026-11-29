@@ -1,0 +1,70 @@
+{
+  "id": "grow-draft-2026-11-29-a-five-senses-reset-walk",
+  "slug": "a-five-senses-reset-walk",
+  "brand": "grow",
+  "contentType": "activity",
+  "title": "A five-senses reset walk in the forest",
+  "description": "The forest path in the picture is the venue. Walk it slowly and collect one noticing per sense — five things you would have walked straight past at normal speed.",
+  "ageBands": [
+    "family"
+  ],
+  "publishedAt": "2026-11-29",
+  "updatedAt": "2026-11-29",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-11-29",
+  "hero": {
+    "src": "/images/focus.webp",
+    "alt": "A sunlit path through a quiet forest",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "walking",
+    "senses",
+    "calm",
+    "outdoors"
+  ],
+  "sources": [
+    {
+      "title": "Forest bathing | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Forest_bathing",
+      "accessedAt": "2026-11-29"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-11-29",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 29 November 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "One sense at a time",
+      "paragraphs": [
+        "Walk a short, familiar path much more slowly than usual. For the first stretch, listen only: count distinct sounds — birds, leaves, distant traffic, your own steps. Then switch to sight: find three greens that are not the same green.",
+        "Smell comes third — bark, earth, rain if you are lucky. Touch fourth: bark, a smooth stone, cool air on one side of the path and warm on the other. Taste last and safest: the taste of the air itself, or a drink you brought — never anything picked on the walk."
+      ]
+    },
+    {
+      "heading": "Bring the reset home",
+      "paragraphs": [
+        "At the end of the path, each walker names their best noticing — the one they would have missed at full speed. That single sentence is the souvenir, and saying it out loud seems to store it.",
+        "The reset works because attention spent on senses is attention not spent on the loop of worries you carried in. Twenty slow minutes is a full dose; even five helps."
+      ]
+    }
+  ],
+  "takeaway": "Slow down, run the senses one at a time, and name one noticing at the end: a short forest walk becomes a reset you can feel.",
+  "fiction": false,
+  "materials": [
+    "A safe, familiar path or park route",
+    "Comfortable shoes",
+    "A drink of water"
+  ],
+  "supervision": "An adult chooses the route, keeps the group together, and supervises any younger walkers throughout.",
+  "safetyNotes": [
+    "Stay on paths and keep to daylight or well-lit routes.",
+    "Never taste anything picked outdoors — taste is for the drink you brought.",
+    "Take sun protection and water, and turn back if weather turns."
+  ],
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

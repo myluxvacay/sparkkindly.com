@@ -1,0 +1,71 @@
+{
+  "id": "play-draft-2026-11-29-draw-a-board-game-board-",
+  "slug": "draw-a-board-game-board-that-plays-fair",
+  "brand": "play",
+  "contentType": "activity",
+  "title": "Draw a board-game board that plays fair",
+  "description": "Anyone can draw squares. The craft is fairness: a hand-drawn board where the start is not an advantage, the shortcuts tempt everyone equally, and the finish is reachable but never free.",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-11-29",
+  "updatedAt": "2026-11-29",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-11-29",
+  "hero": {
+    "src": "/images/art.webp",
+    "alt": "Art materials and colourful artwork",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "games",
+    "making",
+    "drawing"
+  ],
+  "sources": [
+    {
+      "title": "Board game | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Board_game",
+      "accessedAt": "2026-11-29"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-11-29",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 29 November 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Draw it, then test the fairness",
+      "paragraphs": [
+        "Draw a winding track of about 40 squares from START to FINISH on a big sheet. Add three shortcut squares and three setback squares, spread evenly — never cluster the luck at one end, or the player who reaches it first wins by geography.",
+        "Now test fairness before decorating: play three quick solo runs moving two counters at once. If the same side of the board wins every run, move a shortcut. A fair board is one where the dice, not the drawing, decide."
+      ]
+    },
+    {
+      "heading": "Decorate last, play first",
+      "paragraphs": [
+        "Only when the track plays fairly is it time for colour: theme each stretch of squares — a forest, a river crossing, a mountain — and draw a tiny picture in each special square so players can read the board at a glance.",
+        "Write the three house rules on the board itself, in the border: what a shortcut does, what a setback does, and what happens on an exact-finish roll. Rules on the board end arguments before they start."
+      ]
+    }
+  ],
+  "takeaway": "Fair first, pretty second: test a hand-drawn board with double counters, fix the lucky corners, and write the rules in the border.",
+  "fiction": false,
+  "materials": [
+    "A large sheet of paper or card",
+    "A ruler and pencils",
+    "Colouring pencils or markers",
+    "Two counters and a dice for testing"
+  ],
+  "supervision": "An adult should check scissors if the board is cut to shape, and join the first play-test game.",
+  "safetyNotes": [
+    "Use pencils and markers on a covered table to protect surfaces.",
+    "Keep small counters away from children under three."
+  ],
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

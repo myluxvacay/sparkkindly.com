@@ -1,0 +1,58 @@
+{
+  "id": "grow-draft-2026-11-29-write-tomorrows-first-st",
+  "slug": "write-tomorrows-first-step-tonight",
+  "brand": "grow",
+  "contentType": "article",
+  "title": "Write tomorrow's first step tonight",
+  "description": "Big plans stall at the same place: the first step, taken cold, first thing. Write that one step down the night before — small enough to start half-asleep — and the morning inherits a running start.",
+  "ageBands": [
+    "family"
+  ],
+  "publishedAt": "2026-11-29",
+  "updatedAt": "2026-11-29",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-11-29",
+  "hero": {
+    "src": "/images/mind.webp",
+    "alt": "A calm scene suggesting thought and reflection",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "habits",
+    "planning",
+    "focus"
+  ],
+  "sources": [
+    {
+      "title": "Implementation intention | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Implementation_intention",
+      "accessedAt": "2026-11-29"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-11-29",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 29 November 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "A step, not a plan",
+      "paragraphs": [
+        "Tonight's note holds one step only, and it must be physical and tiny: not 'work on the project' but 'open the document and fix the heading'. Research on implementation intentions — deciding in advance when and how you will act — shows such pre-decisions make follow-through far more likely.",
+        "Write it where the morning will meet it: on the kettle, the laptop lid, the front of the fridge. A step you have to remember to look for has already failed."
+      ]
+    },
+    {
+      "heading": "Close the loop at night",
+      "paragraphs": [
+        "When you write tonight's step, first cross out last night's — done or not. An undone step is information, not guilt: usually it was too big, so tonight's version is half its size.",
+        "After a week the crossed-out list is quietly encouraging: seven small steps, most of them done, on a project that a week ago felt like one large intention."
+      ]
+    }
+  ],
+  "takeaway": "One tiny physical step, written tonight and left where the morning finds it: plans stop stalling at the start when the start is pre-decided.",
+  "fiction": false,
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

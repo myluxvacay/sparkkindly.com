@@ -1,0 +1,58 @@
+{
+  "id": "together-draft-2026-11-29-the-walk-where-everyone-",
+  "slug": "the-walk-where-everyone-chooses-one-turn",
+  "brand": "together",
+  "contentType": "article",
+  "title": "The walk where everyone chooses one turn",
+  "description": "A family walk has a quiet problem: one person picks the route and everyone else just follows. Take turns instead — at each junction, the next person chooses. The walk becomes everyone's.",
+  "ageBands": [
+    "family"
+  ],
+  "publishedAt": "2026-11-29",
+  "updatedAt": "2026-11-29",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-11-29",
+  "hero": {
+    "src": "/images/family.webp",
+    "alt": "A family spending time together outdoors",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "walking",
+    "family",
+    "outdoors"
+  ],
+  "sources": [
+    {
+      "title": "Walking | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Walking",
+      "accessedAt": "2026-11-29"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-11-29",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 29 November 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "One junction, one chooser",
+      "paragraphs": [
+        "Agree the rule before you set off: walkers take turns in a fixed order, and at every junction — every corner, fork or crossing — the next person in the order chooses the direction. No vetoes, except for safety and the way home.",
+        "The youngest chooser often picks the street with the interesting wall, the cat, or the puddle. Routes get stranger and better: streets within a mile of home that the usual loop never touches."
+      ]
+    },
+    {
+      "heading": "Getting home is part of the game",
+      "paragraphs": [
+        "Set a turn-around signal in advance — a time, or half the snacks eaten — and from then on choosers must pick directions that head generally homeward. Guessing which streets connect becomes the second game inside the first.",
+        "Back home, draw the route from memory together. The wrong turns everyone remembers differently are usually the best part of the walk."
+      ]
+    }
+  ],
+  "takeaway": "Take turns choosing at every junction and a familiar neighbourhood walk turns into a route nobody planned and everybody owns.",
+  "fiction": false,
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

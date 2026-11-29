@@ -1,0 +1,43 @@
+{
+  "id": "discover-quiz-moon-half-lit-729",
+  "scheduledDate": "2031-03-08",
+  "brand": "discover",
+  "prompt": "When we see exactly half of the Moon lit up in the night sky, what is that phase called?",
+  "options": [
+    {
+      "id": "a",
+      "text": "New moon"
+    },
+    {
+      "id": "b",
+      "text": "First or last quarter"
+    },
+    {
+      "id": "c",
+      "text": "Full moon"
+    },
+    {
+      "id": "d",
+      "text": "Crescent"
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": "A half-lit Moon is a quarter moon: 'quarter' refers to how far the Moon is through its roughly month-long cycle, not how much of it looks lit. A crescent is less than half lit, and a full moon is fully lit.",
+  "difficulty": "easy",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "sources": [
+    {
+      "title": "Lunar phase | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lunar_phase",
+      "accessedAt": "2026-11-29"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-11-29",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

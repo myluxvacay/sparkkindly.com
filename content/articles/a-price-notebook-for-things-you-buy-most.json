@@ -1,0 +1,58 @@
+{
+  "id": "save-draft-2026-11-29-a-price-notebook-for-thi",
+  "slug": "a-price-notebook-for-things-you-buy-most",
+  "brand": "save",
+  "contentType": "article",
+  "title": "A price notebook: remember what things really cost",
+  "description": "Prices feel familiar until you try to write one down. A small notebook of the real prices of your twenty most-bought items turns 'is that a good deal?' from a feeling into a fact.",
+  "ageBands": [
+    "family"
+  ],
+  "publishedAt": "2026-11-29",
+  "updatedAt": "2026-11-29",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-11-29",
+  "hero": {
+    "src": "/images/money.webp",
+    "alt": "A pink piggy bank for saving coins",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "saving",
+    "prices",
+    "shopping"
+  ],
+  "sources": [
+    {
+      "title": "Personal finance | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Personal_finance",
+      "accessedAt": "2026-11-29"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-11-29",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 29 November 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Twenty items, real prices",
+      "paragraphs": [
+        "Pick the twenty things your household buys most — the regular groceries, toiletries and household staples. For each, write the price you actually paid last time, the shop, and the size or weight. That last column is the important one: prices can only be compared like for like.",
+        "Update the notebook only when you shop, one line at a time. Within a month it holds something memory never does: the truth about what your basket normally costs, shop by shop."
+      ]
+    },
+    {
+      "heading": "What the notebook catches",
+      "paragraphs": [
+        "It catches the quiet rises — the item that crept up a little each month while the pack shrank. It catches fake bargains too: a 'sale' price that is higher than another shop's ordinary price stops looking like a saving.",
+        "And it gives big shops a plan. When a genuine low price appears on a notebook item you use weekly, stocking up is a decision with evidence behind it, not a hunch in the aisle."
+      ]
+    }
+  ],
+  "takeaway": "Write down the real prices of your twenty regular buys, sizes included, and good deals stop being a feeling — the notebook knows.",
+  "fiction": false,
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

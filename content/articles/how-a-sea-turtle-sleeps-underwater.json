@@ -1,0 +1,60 @@
+{
+  "id": "discover-draft-2026-11-29-how-a-sea-turtle-sleeps-",
+  "slug": "how-a-sea-turtle-sleeps-underwater",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "How a sea turtle sleeps underwater without breathing",
+  "description": "The turtle in the picture is awake and cruising. At night it does something stranger: it wedges itself under a ledge or rests on the seabed and sleeps — holding one breath for hours.",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-11-29",
+  "updatedAt": "2026-11-29",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-11-29",
+  "hero": {
+    "src": "/images/oceans.webp",
+    "alt": "A sea turtle swimming underwater",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "sea-turtles",
+    "ocean",
+    "animals"
+  ],
+  "sources": [
+    {
+      "title": "Sea turtle | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sea_turtle",
+      "accessedAt": "2026-11-29"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-11-29",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 29 November 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Sleeping on a single breath",
+      "paragraphs": [
+        "Sea turtles are reptiles, so they breathe air — yet many sleep underwater. The trick is slowing everything down: as the turtle rests, its heart rate and metabolism drop, so the oxygen in one breath lasts far longer than when it is swimming.",
+        "Resting turtles can stay under for several hours at a time, wedged beneath rocks or coral ledges where currents will not push them around and predators are less likely to spot them."
+      ]
+    },
+    {
+      "heading": "A surfacing built into the sleep",
+      "paragraphs": [
+        "The sleep is not a coma. The turtle rises to the surface for air when it needs to, often barely waking, takes a few breaths and settles again. In cold water some turtles rest even longer, because a cold body uses oxygen more slowly still.",
+        "That is also why a resting turtle must never be grabbed or ridden by swimmers: a startled turtle that flees burns the oxygen it was saving, and may not reach the surface in time. Watch quietly, from a distance."
+      ]
+    }
+  ],
+  "takeaway": "A sleeping sea turtle is an oxygen miser: slow heart, still body, one long breath — and it needs swimmers to admire it without touching.",
+  "fiction": false,
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

@@ -1,0 +1,43 @@
+{
+  "id": "save-quiz-need-or-want-729",
+  "scheduledDate": "2031-03-11",
+  "brand": "save",
+  "prompt": "You are saving for a bike and have half the money. You see headphones on sale that you like but had not planned to buy. Which choice best protects your savings goal?",
+  "options": [
+    {
+      "id": "a",
+      "text": "Buy them — a sale means you are saving money"
+    },
+    {
+      "id": "b",
+      "text": "Wait, and only buy them if they still matter after your bike fund is complete"
+    },
+    {
+      "id": "c",
+      "text": "Borrow from the bike fund and replace it later"
+    },
+    {
+      "id": "d",
+      "text": "Buy them with the bike fund and save faster afterwards"
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": "Spending on an unplanned want — even at a sale price — still spends money and delays the goal. Waiting protects the bike fund, and if the headphones still matter once the goal is met, they can be planned for honestly rather than grabbed on impulse.",
+  "difficulty": "easy",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "sources": [
+    {
+      "title": "Personal finance | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Personal_finance",
+      "accessedAt": "2026-11-29"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-11-29",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

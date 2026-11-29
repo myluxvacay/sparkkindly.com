@@ -1,0 +1,58 @@
+{
+  "id": "grow-draft-2026-11-29-the-two-minute-rule-for-",
+  "slug": "the-two-minute-rule-for-starting",
+  "brand": "grow",
+  "contentType": "article",
+  "title": "The two-minute start: shrink a task until you cannot refuse it",
+  "description": "Motivation rarely arrives before starting; it usually turns up a few minutes after. The two-minute start exploits that: commit to just two minutes of the task, with full permission to stop.",
+  "ageBands": [
+    "family"
+  ],
+  "publishedAt": "2026-11-29",
+  "updatedAt": "2026-11-29",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-11-29",
+  "hero": {
+    "src": "/images/grow.webp",
+    "alt": "A scene suggesting growth and new beginnings",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "habits",
+    "starting",
+    "focus"
+  ],
+  "sources": [
+    {
+      "title": "Procrastination | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Procrastination",
+      "accessedAt": "2026-11-29"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-11-29",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 29 November 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Permission to stop is the trick",
+      "paragraphs": [
+        "Pick the task you are avoiding and cut it to its first two minutes: shoes on for a run, document open for writing, one drawer for tidying. Set a timer. When it rings you may stop with the promise kept — and most days, you will not want to.",
+        "Starting is the highest-friction moment of any task. Two minutes is small enough that the brain stops negotiating, and once hands are moving, continuing costs less than stopping and restarting later."
+      ]
+    },
+    {
+      "heading": "When two minutes is still too much",
+      "paragraphs": [
+        "If even two minutes gets refused, the task is hiding something: it is unclear, not small. Spend the two minutes only on defining the first physical action — where, with what, starting where — and count that as the win.",
+        "Keep a tally of starts, not finishes. A week of daily two-minute starts on one project quietly out-produces a single heroic weekend, and it survives busy days that heroics cannot."
+      ]
+    }
+  ],
+  "takeaway": "Commit to two minutes, with permission to stop: starting is the hard part, and a start small enough to refuse-proof gets hands moving most days.",
+  "fiction": false,
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}
