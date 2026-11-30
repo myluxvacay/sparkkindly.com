@@ -140,6 +140,25 @@ describe('topic hub matching: rule shapes (synthetic fixtures)', () => {
       expect(topicCount(topicBySlug(slug)!, scope, FIXTURES), slug).toBe(fixtureIds(slug).length);
     }
   });
+
+  it('excludes items not yet due at the scope date — their item pages do not exist yet', () => {
+    // The library's future-scheduled inventory (29 Nov 2026): a quiz identical to q2 but
+    // dated 2027 must not be matched, counted or carded at the Nov 2026 scope, and must
+    // join on its own once a later scope's date passes it.
+    const base = fixtureItem({ id: 'q9', kind: 'quiz', title: 'How does a rainbow form?', bands: ['6-8'], day: 20 });
+    const futureQuiz: HubItem = {
+      ...base,
+      pub: { ...base.pub, publishedAt: new Date('2027-01-20T00:00:00Z'), updatedAt: new Date('2027-01-20T00:00:00Z') },
+    };
+    const withFuture = [...FIXTURES, futureQuiz];
+    expect(matchTopicItems(topicBySlug('how-things-work')!, scope, withFuture).map((i) => i.id).sort())
+      .toEqual(fixtureIds('how-things-work'));
+    expect(topicCount(topicBySlug('how-things-work')!, scope, withFuture))
+      .toBe(fixtureIds('how-things-work').length);
+    const scope2027 = anonymousScope(new Date('2027-02-01T00:00:00Z'));
+    expect(matchTopicItems(topicBySlug('how-things-work')!, scope2027, withFuture).map((i) => i.id))
+      .toContain('q9');
+  });
 });
 
 describe('topic hub matching: live library (growth-proof properties)', () => {
@@ -211,9 +230,11 @@ describe('topic hub data', () => {
 
 describe('topic hub counts snapshot cache', () => {
   const noon = anonymousScope(new Date('2026-11-26T12:00:00Z'));
-  // A scope on a day no snapshot is ever taken for: topicCount with it always takes the
-  // direct per-topic scan, so it is the uncached truth the snapshot is checked against.
-  const directAnon = anonymousScope(new Date('2026-11-25T12:00:00Z'));
+  // The direct per-topic truth at a given scope, scanned through matchTopicItems — the
+  // uncached path — so a snapshot can be checked against the same scope instant. (Before
+  // the due gate, counts were date-independent and these tests compared across days;
+  // counts now legitimately grow as scheduled items fall due, so the comparison must be
+  // same-instant, and cross-day checks assert growth instead of identity.)
 
   it('serves a repeated hubCounts call for the same audiences and day from the snapshot', () => {
     const first = hubCounts(noon);
@@ -221,17 +242,20 @@ describe('topic hub counts snapshot cache', () => {
     expect(again).toBe(first);
   });
 
-  it('recomputes on a new day, with identical counts', () => {
+  it('recomputes on a new day; counts never shrink as more items fall due', () => {
     const today = hubCounts(noon);
-    const tomorrow = hubCounts(anonymousScope(new Date('2026-11-27T00:00:01Z')));
+    const tomorrowScope = anonymousScope(new Date('2026-11-27T00:00:01Z'));
+    const tomorrow = hubCounts(tomorrowScope);
     expect(tomorrow).not.toBe(today);
-    expect([...tomorrow.perTopic.entries()]).toEqual([...today.perTopic.entries()]);
-    expect([...tomorrow.perCluster.entries()]).toEqual([...today.perCluster.entries()]);
+    for (const t of TOPICS) {
+      expect(tomorrow.perTopic.get(t.slug), t.slug).toBe(matchTopicItems(t, tomorrowScope).length);
+      expect(tomorrow.perTopic.get(t.slug)!, t.slug).toBeGreaterThanOrEqual(today.perTopic.get(t.slug)!);
+    }
   });
 
   it('snapshot counts equal the direct per-topic counts for every topic and cluster', () => {
     const snap = hubCounts(noon);
-    for (const t of TOPICS) expect(snap.perTopic.get(t.slug), t.slug).toBe(topicCount(t, directAnon));
+    for (const t of TOPICS) expect(snap.perTopic.get(t.slug), t.slug).toBe(matchTopicItems(t, noon).length);
     for (const c of CLUSTERS) {
       const sum = TOPICS.filter((t) => t.cluster === c.slug)
         .reduce((n, t) => n + (snap.perTopic.get(t.slug) ?? 0), 0);
@@ -241,10 +265,9 @@ describe('topic hub counts snapshot cache', () => {
 
   it('keys the snapshot by audience set: a child scope gets its own, audit-true counts', () => {
     const child: Scope = { audiences: ['kids', 'all'], now: new Date('2026-11-26T12:00:00Z') };
-    const childDirect: Scope = { audiences: ['kids', 'all'], now: new Date('2026-11-25T12:00:00Z') };
     const snap = hubCounts(child);
     expect(snap).not.toBe(hubCounts(noon));
-    for (const t of TOPICS) expect(snap.perTopic.get(t.slug), t.slug).toBe(topicCount(t, childDirect));
+    for (const t of TOPICS) expect(snap.perTopic.get(t.slug), t.slug).toBe(matchTopicItems(t, child).length);
     // topicCount served from the child's own snapshot agrees with the snapshot itself.
     for (const t of TOPICS) expect(topicCount(t, child), t.slug).toBe(snap.perTopic.get(t.slug));
   });

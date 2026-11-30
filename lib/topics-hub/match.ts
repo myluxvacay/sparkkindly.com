@@ -145,13 +145,21 @@ export function matchesTopic(item: HubItem, def: TopicDef): boolean {
 const byNewest = (a: HubItem, b: HubItem): number =>
   b.pub.publishedAt.getTime() - a.pub.publishedAt.getTime() || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0);
 
+// The due gate, mirroring the database public read (lib/public/reads.ts: published_at <= now).
+// The file library holds future-scheduled inventory — quizzes and games dated months or years
+// out, dealt one per day by the daily flow — whose item pages do not exist until their date.
+// A hub surface must never show, count or card-link an item whose page is not there yet
+// (owner hit 18 such 404 cards on /stem/, 29 Nov 2026); the item joins its topics on its own
+// once its date arrives, because matching runs at request time against the viewer's scope date.
+const isDue = (i: HubItem, scope: Scope): boolean => i.pub.publishedAt.getTime() <= scope.now.getTime();
+
 /** The items a topic page shows this viewer: strong matches the viewer's scope allows, newest first. */
 export function matchTopicItems(def: TopicDef, scope: Scope, items: readonly HubItem[] = ITEMS): HubItem[] {
-  return items.filter((i) => scope.audiences.includes(i.pub.audience) && matchesTopic(i, def)).sort(byNewest);
+  return items.filter((i) => scope.audiences.includes(i.pub.audience) && isDue(i, scope) && matchesTopic(i, def)).sort(byNewest);
 }
 
 function countTopicItems(def: TopicDef, scope: Scope, items: readonly HubItem[]): number {
-  return items.reduce((n, i) => (scope.audiences.includes(i.pub.audience) && matchesTopic(i, def) ? n + 1 : n), 0);
+  return items.reduce((n, i) => (scope.audiences.includes(i.pub.audience) && isDue(i, scope) && matchesTopic(i, def) ? n + 1 : n), 0);
 }
 
 export function topicCount(def: TopicDef, scope: Scope, items?: readonly HubItem[]): number {
