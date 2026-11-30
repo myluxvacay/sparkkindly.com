@@ -1,0 +1,59 @@
+{
+  "id": "play-draft-2026-11-30-scholars-mate-the-four-m",
+  "slug": "scholars-mate-the-four-move-trap",
+  "brand": "play",
+  "contentType": "article",
+  "title": "Scholar's mate: the four-move trap and its simple defence",
+  "description": "It is the first checkmate most players ever learn: queen and bishop team up against one weak square. Knowing the trap matters less than knowing the one calm move that stops it.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-11-30",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/games.webp",
+    "alt": "Wooden chess pieces arranged on a chessboard",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "chess",
+    "games",
+    "openings"
+  ],
+  "sources": [
+    {
+      "title": "Scholar's mate | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Scholar%27s_mate",
+      "accessedAt": "2026-11-30"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-11-30",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 30 November 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "How the trap works",
+      "paragraphs": [
+        "Scholar's mate ends in four moves: the queen comes out early, a bishop joins her, and both aim at the pawn in front of the king's bishop — the weakest square in the starting position, defended only by the king. If the defender daydreams, the queen captures that pawn with checkmate, supported by the bishop.",
+        "It works constantly against beginners and almost never against anyone who has seen it once, which is exactly why it is worth learning: not as a weapon, but as an inoculation."
+      ]
+    },
+    {
+      "heading": "The calm defence",
+      "paragraphs": [
+        "The simplest antidote is to defend the weak pawn before the queen can take it — developing a knight to the square in front of the king does this while also improving your position. A pawn step that blocks the bishop's diagonal works too.",
+        "There is a bonus lesson hiding in the trap: the queen that rushes out early can be chased by developing pieces, losing time with every retreat. Beating scholar's mate usually leaves the defender with the better position, not just an equal one."
+      ]
+    }
+  ],
+  "takeaway": "Scholar's mate mates in four against sleepwalkers only: defend the weak pawn early, develop calmly, and the trapper ends up behind.",
+  "fiction": false
+}

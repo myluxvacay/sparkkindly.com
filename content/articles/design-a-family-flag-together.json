@@ -1,0 +1,71 @@
+{
+  "id": "together-draft-2026-11-30-design-a-family-flag-tog",
+  "slug": "design-a-family-flag-together",
+  "brand": "together",
+  "contentType": "activity",
+  "title": "Design a family flag together",
+  "description": "Countries and old families have flags; yours can too. Good flag design has strict rules — simple enough for a child to draw from memory — and following them is the fun.",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-11-30",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/art.webp",
+    "alt": "Art materials and colourful artwork",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "flags",
+    "drawing",
+    "family"
+  ],
+  "sources": [
+    {
+      "title": "Flag | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Flag",
+      "accessedAt": "2026-11-30"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-11-30",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 30 November 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "The five rules of good flags",
+      "paragraphs": [
+        "Flag designers follow a famous shortlist: keep it simple, use meaningful symbols, use two or three basic colours, never put words or seals on it, and make it distinctive. The memory test is the heart of it — if a child cannot sketch your flag from memory, it is too busy.",
+        "Start with meaning, not drawing. Each person nominates one symbol for something the family loves or stands for — a place, an animal, a food, a story — and the flag may carry at most two or three of them."
+      ]
+    },
+    {
+      "heading": "Sketch, squint, simplify",
+      "paragraphs": [
+        "Everyone sketches a design on paper, then the family applies the tests together: hold it at arm's length and squint (can you still read it?), shrink it to postage-stamp size (does it survive?), and flip it over (flags are seen from both sides).",
+        "Pick the design that passes most tests, draw a final big version together, and hang it where flags belong — by the door, at the tent, on the picnic blanket. Redesigns are allowed once a year, by the same rules."
+      ]
+    }
+  ],
+  "takeaway": "Two or three colours, one or two symbols, no words — design a family flag simple enough for anyone in the family to draw from memory.",
+  "fiction": false,
+  "materials": [
+    "Paper and pencils for sketches",
+    "Coloured pencils or felt pens in a limited set",
+    "A ruler",
+    "A large sheet of paper or fabric for the final flag"
+  ],
+  "supervision": "A grown-up joins in as a fellow designer; younger children may need help cutting the final flag if fabric is used.",
+  "safetyNotes": [
+    "Use child-safe scissors for paper or fabric cutting.",
+    "Keep felt-pen work on protected surfaces to avoid stains."
+  ]
+}

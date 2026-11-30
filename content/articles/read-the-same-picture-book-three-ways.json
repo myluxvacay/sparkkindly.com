@@ -1,0 +1,68 @@
+{
+  "id": "kids-draft-2026-11-30-read-the-same-picture-bo",
+  "slug": "read-the-same-picture-book-three-ways",
+  "brand": "kids",
+  "contentType": "article",
+  "title": "Read the same picture book three different ways",
+  "description": "One good picture book can be three bedtime stories. Read it once for the words, once for the pictures, and once with you telling it back — each way grows a different reading muscle.",
+  "ageBands": [
+    "3-5",
+    "6-8"
+  ],
+  "publishedAt": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-11-30",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/kids.webp",
+    "alt": "School books with a red apple on top",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "reading",
+    "books",
+    "stories"
+  ],
+  "sources": [
+    {
+      "title": "Picture book | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Picture_book",
+      "accessedAt": "2026-11-30"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-11-30",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 30 November 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "First read: the words",
+      "paragraphs": [
+        "Read the story just as it is written, all the way through, with your best voices. This read is for the story itself — what happens, who is in it, and how it ends. Try not to stop for questions; there are two more reads coming for talking.",
+        "At the end, ask one question only: what was your favourite part? Any answer is right."
+      ]
+    },
+    {
+      "heading": "Second and third reads: pictures, then you",
+      "paragraphs": [
+        "On the second read, cover nothing but say less: let the pictures carry the story and let your child spot things the words never mention — someone hiding, something funny in the corner. Picture-hunting builds the looking skills reading needs.",
+        "On the third read, close the book halfway and let your child tell the story back in their own words, peeking at pictures when stuck. Telling it back, in any order, with any extra dragons, is the whole point."
+      ]
+    }
+  ],
+  "takeaway": "Words first, pictures second, your child's own telling third — one picture book, three stories, three kinds of reading practice.",
+  "fiction": false,
+  "ageGuidance": "Ages 3 to 8, reading with a grown-up; children aged 3-5 listen and join in, ages 6-8 can lead the third read.",
+  "materials": [
+    "One favourite picture book"
+  ],
+  "supervision": "A grown-up reads with the child throughout.",
+  "safetyNotes": [
+    "Choose books with no scary content for bedtime reads if your child is winding down to sleep."
+  ],
+  "screenFreeExtension": "Put the book down and act out the favourite scene together in the living room, with cushions as props."
+}

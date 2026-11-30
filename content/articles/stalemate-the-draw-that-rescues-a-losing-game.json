@@ -1,0 +1,59 @@
+{
+  "id": "play-draft-2026-11-30-stalemate-the-draw-that-",
+  "slug": "stalemate-the-draw-that-rescues-a-losing-game",
+  "brand": "play",
+  "contentType": "article",
+  "title": "Stalemate: the draw that rescues a losing game",
+  "description": "Your king is not in check, but every move you have walks into check. That frozen position is stalemate — and in chess, the side that cannot move draws instead of losing.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-11-30",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/games.webp",
+    "alt": "Wooden chess pieces arranged on a chessboard",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "chess",
+    "games",
+    "rules"
+  ],
+  "sources": [
+    {
+      "title": "Stalemate | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Stalemate",
+      "accessedAt": "2026-11-30"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-11-30",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 30 November 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Frozen, but not beaten",
+      "paragraphs": [
+        "Stalemate happens when the player to move has no legal move at all and their king is not in check. Because the king is not actually under attack, the game cannot end in checkmate — so the rules call it a draw, half a point each, no matter how far behind the stalemated player was on material.",
+        "That last part is what makes stalemate dramatic. A player down a queen and two rooks can still save the game if the winning side gets careless and leaves them with nowhere to go. Whole endgame studies are built on one quiet stalemate trap."
+      ]
+    },
+    {
+      "heading": "How players use it — and avoid it",
+      "paragraphs": [
+        "If you are losing badly, stalemate is a reason to keep playing precisely: shed your remaining mobile pieces, walk your king toward a corner, and make the opponent prove they can finish without freezing you. Many 'hopeless' positions have been saved exactly this way.",
+        "If you are winning, the defence is simple vigilance: before every move in a bare-king endgame, ask 'after my move, can their king still move somewhere?' Leaving the enemy king one escape square until the mating move itself removes almost every accidental stalemate."
+      ]
+    }
+  ],
+  "takeaway": "No legal moves and no check means a draw, however lost the position looks — stalemate rewards the losing side's precision and punishes the winning side's hurry.",
+  "fiction": false
+}

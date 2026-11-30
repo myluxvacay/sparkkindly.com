@@ -1,0 +1,58 @@
+{
+  "id": "save-draft-2026-11-30-the-drawer-gadget-audit",
+  "slug": "the-drawer-gadget-audit",
+  "brand": "save",
+  "contentType": "article",
+  "title": "The drawer gadget audit: sell, donate, recycle or keep",
+  "description": "Almost every home has a drawer of retired phones, tablets and cables quietly losing value. A one-hour audit sorts each into sell, donate, recycle or keep — while the sellable ones still are.",
+  "ageBands": [
+    "family"
+  ],
+  "publishedAt": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-11-30",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/tech.webp",
+    "alt": "Technology and devices on a desk",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "technology",
+    "money",
+    "decluttering"
+  ],
+  "sources": [
+    {
+      "title": "Electronics donation and recycling | U.S. Environmental Protection Agency",
+      "url": "https://www.epa.gov/recycle/electronics-donation-and-recycling",
+      "accessedAt": "2026-11-30"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-11-30",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 30 November 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Why drawers cost money",
+      "paragraphs": [
+        "Old gadgets lose resale value every month, their batteries slowly swell and degrade in storage, and the one cable you actually need hides among nine obsolete ones. Meanwhile the data on an unwiped phone is a small security risk sitting in your kitchen.",
+        "The audit is four boxes and a rule: every gadget goes in one box within a minute of picking it up. Sell (works, has value, you do not use it), donate (works, low value, useful to someone), recycle (broken or obsolete — electronics should never go in household rubbish), keep (genuinely used, or the household's spare)."
+      ]
+    },
+    {
+      "heading": "Do the wiping before the sorting",
+      "paragraphs": [
+        "For anything leaving the house: charge it, back up anything precious, sign out of accounts, then factory-reset it. Removal from your account matters as much as the reset — a phone still linked to you can lock its next owner out and leave you connected to it.",
+        "Cables get one honest pass: keep one spare of each current type, labelled, and recycle the tangle of chargers for devices nobody owns anymore. The drawer you get back is worth as much as the money."
+      ]
+    }
+  ],
+  "takeaway": "Four boxes, one minute per gadget, wipe before anything leaves: an hour turns a drawer of decaying gadgets into money, donations and space.",
+  "fiction": false
+}

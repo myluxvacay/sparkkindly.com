@@ -1,0 +1,59 @@
+{
+  "id": "grow-draft-2026-11-30-why-a-garden-sundial-dis",
+  "slug": "why-a-garden-sundial-disagrees-with-your-watch",
+  "brand": "grow",
+  "contentType": "article",
+  "title": "Why a garden sundial disagrees with your watch",
+  "description": "A sundial can be perfectly made and still show a different time from your watch — by up to about sixteen minutes either way across the year. The sundial is not wrong; it is answering a different question.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-11-30",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/sundial.webp",
+    "alt": "A stone garden sundial",
+    "width": 1600,
+    "height": 1067,
+    "credit": "AI-generated image · SparkKindly",
+    "rights": "Generated for SparkKindly; owner-approved for publication on 2026-11-16"
+  },
+  "tags": [
+    "time",
+    "sun",
+    "science"
+  ],
+  "sources": [
+    {
+      "title": "Equation of time | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Equation_of_time",
+      "accessedAt": "2026-11-30"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-11-30",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 30 November 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Solar time versus clock time",
+      "paragraphs": [
+        "A sundial reads solar time: where the Sun actually is in your sky. Your watch reads mean time — an averaged, tidied-up version invented so that clocks can tick evenly. The Sun refuses to be even, for two reasons: Earth's orbit is slightly oval, so Earth speeds up and slows down along it, and Earth's axis is tilted, which stretches and squeezes the Sun's apparent daily progress.",
+        "The mismatch between the two times is called the equation of time. It is zero only about four days a year; in mid-February a sundial runs about fourteen minutes 'slow' against the clock, and in early November about sixteen minutes 'fast'."
+      ]
+    },
+    {
+      "heading": "And that is before time zones",
+      "paragraphs": [
+        "There is a second, bigger gap: your watch also follows your time zone, which is set by a standard meridian that may be far from your garden. A sundial in the west of a time zone can read half an hour or more behind watch time even on a day when the equation of time is zero.",
+        "So read a sundial as a report on the Sun, not a broken clock. Gardeners and sailors lived by it for centuries — it is the watch that is doing the approximating."
+      ]
+    }
+  ],
+  "takeaway": "Sundials read the real Sun; watches read an averaged, zoned version of it — the equation of time explains the gap of up to sixteen minutes.",
+  "fiction": false
+}

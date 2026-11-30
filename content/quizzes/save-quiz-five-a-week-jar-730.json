@@ -1,0 +1,43 @@
+{
+  "id": "save-quiz-save-quiz-five-a-week-jar-730",
+  "scheduledDate": "2031-03-17",
+  "brand": "save",
+  "prompt": "You put $5 into a savings jar every week. Ignoring any interest, how much is in the jar after 10 weeks?",
+  "options": [
+    {
+      "id": "a",
+      "text": "$40"
+    },
+    {
+      "id": "b",
+      "text": "$45"
+    },
+    {
+      "id": "c",
+      "text": "$50"
+    },
+    {
+      "id": "d",
+      "text": "$55"
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": "Ten weekly deposits of $5 add up to 10 × $5 = $50. Small regular amounts are the whole trick — the jar grows by habit, not by willpower.",
+  "difficulty": "easy",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "sources": [
+    {
+      "title": "An essential guide to building an emergency fund | Consumer Financial Protection Bureau",
+      "url": "https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/",
+      "accessedAt": "2026-11-30"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-11-30",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

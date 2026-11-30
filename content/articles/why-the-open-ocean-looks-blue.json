@@ -1,0 +1,59 @@
+{
+  "id": "discover-draft-2026-11-30-why-the-open-ocean-looks",
+  "slug": "why-the-open-ocean-looks-blue",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "Why the open ocean looks blue",
+  "description": "The sea is not a mirror of the sky. Water itself does the colouring: it swallows red light first and lets blue travel, which is why the deep ocean is the bluest water on Earth.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-11-30",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/ocean.webp",
+    "alt": "Open ocean water stretching to the horizon",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "ocean",
+    "light",
+    "science"
+  ],
+  "sources": [
+    {
+      "title": "Why is the ocean blue? | NOAA Ocean Service",
+      "url": "https://oceanservice.noaa.gov/facts/oceanblue.html",
+      "accessedAt": "2026-11-30"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-11-30",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 30 November 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Water filters sunlight",
+      "paragraphs": [
+        "Sunlight looks white but carries every colour. As it sinks into water, the water molecules absorb the warm colours first — reds, oranges and yellows are mostly gone within the first metres — while blue light is scattered and travels deepest. The blue you see from a boat is that scattered blue light coming back to your eyes.",
+        "This is also why underwater photos lose their reds so fast: a red fish photographed deep down, without a flash, looks grey-brown because no red light reached it."
+      ]
+    },
+    {
+      "heading": "Why coasts turn green or brown",
+      "paragraphs": [
+        "Open-ocean water is blue partly because there is so little in it. Near coasts, tiny drifting plants called phytoplankton add green pigments, stirred-up sediment adds browns, and dissolved material from rivers can tint water tea-coloured.",
+        "So the colour of the sea is a quick report on its contents: deep blue for clear, empty water; greener where microscopic life is abundant — the same life that feeds most ocean food webs."
+      ]
+    }
+  ],
+  "takeaway": "The ocean is blue because water absorbs red light and scatters blue — and greener coastal water is telling you it is full of tiny life.",
+  "fiction": false
+}
