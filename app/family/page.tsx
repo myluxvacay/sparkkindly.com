@@ -52,6 +52,13 @@ export default async function FamilyHome() {
       <p>Your family&rsquo;s shared schedule, pickup &amp; drop-off runs and plans — private to your circle.</p>
       <HubInstallCard />
       <HubPushCard enabled={pushEnabled()} publicKey={vapidPublicKey()} />
+      <section>
+        <h2>Explore STEM together</h2>
+        <p>
+          Free science, how-things-work and early-maths reads, posters, games and quizzes from the
+          public library — no circle needed. <Link href="/stem/">Visit the STEM page</Link>
+        </p>
+      </section>
       {circles.length === 0 ? (
         <p>
           You are not in a family circle yet. <Link href="/family/new/">Create your family circle</Link> to get started.
