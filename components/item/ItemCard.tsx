@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import type { PublicItem } from '@/lib/items/repo';
+import { cardHref } from '@/lib/items/card-href';
 import type { World } from '@/lib/public/worlds';
 import { readImage } from '@/lib/public/body';
 import { bandChipLabel } from '@/lib/age-bands';
@@ -18,17 +19,12 @@ export type CardVariant = 'rows' | 'strip' | 'text';
 // headingLevel is 2 when the card sits directly under the page's h1, 3 (default) under an h2.
 export default function ItemCard({ item, world, headingLevel = 3, variant = 'rows' }: { item: PublicItem; world?: World; headingLevel?: 2 | 3; variant?: CardVariant }) {
   const Heading = headingLevel === 2 ? 'h2' : 'h3';
-  // A card for a playable item (quiz/game) is a play-intent entry — the archive shelf above all — so
-  // its link carries the play panel's fragment and the visitor lands on the question, not the article
-  // header (owner phone report, 17 Nov 2026). Article cards keep the plain URL: reading starts at the top.
-  // A printable (22 Nov 2026) is badged as one and links to its sheet page in /printables/, wherever
-  // the card appears — search results included — because the sheet view is the printable experience.
+  // The destination comes from the shared cardHref rule (lib/items/card-href.ts): a printable
+  // links to its sheet page, an article to its page, a quiz/game to its page's play panel —
+  // and a not-yet-due item (its page does not exist yet) gets no link at all rather than a
+  // dead one; its title renders as plain text until its date arrives.
+  const href = cardHref(item);
   const printable = item.topics.includes('printables');
-  const href = printable
-    ? `/printables/${item.slug}/`
-    : item.kind === 'article'
-      ? `/${item.world}/${item.slug}/`
-      : `/${item.world}/${item.slug}/#play-panel`;
   const meta = (
     <div className="card-meta">
       <span className={`brand-label ${world?.color ?? 'gold'}`}>{world?.name ?? item.world}</span>
@@ -38,7 +34,7 @@ export default function ItemCard({ item, world, headingLevel = 3, variant = 'row
   );
   const heading = (
     <Heading>
-      <Link href={href}>{item.title}</Link>
+      {href ? <Link href={href}>{item.title}</Link> : item.title}
     </Heading>
   );
   if (variant === 'text') {
@@ -54,10 +50,14 @@ export default function ItemCard({ item, world, headingLevel = 3, variant = 'row
     const image = readImage(item.image);
     return (
       <article className="content-card strip-card" data-bands={item.ageBands.join(',')}>
-        {image.src ? (
+        {image.src && href ? (
           <Link className="strip-thumb" href={href} tabIndex={-1} aria-hidden="true">
             <img src={image.src} alt="" width={208} height={156} loading="lazy" />
           </Link>
+        ) : image.src ? (
+          <span className="strip-thumb" aria-hidden="true">
+            <img src={image.src} alt="" width={208} height={156} loading="lazy" />
+          </span>
         ) : (
           <span className={`card-tile ${world?.color ?? 'gold'}`} aria-hidden="true">{world?.icon ?? '✦'}</span>
         )}
