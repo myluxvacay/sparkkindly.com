@@ -241,6 +241,10 @@ describe('the weekly chart', () => {
 
     // Once the weekly chore is marked, it shows on its marked day as pending — and only there.
     expect(await kidMarkChore(db, ctx, vacuum, FRI)).toBe('marked');
+    // kidMarkChore stamps marked_at from the database wall clock (now() in loops.ts), and the
+    // chart places a weekly completion on its marked day — so pin the row to the fixture
+    // instant, keeping this test independent of the real calendar date.
+    await db.query('UPDATE hub_chore_completions SET marked_at = $1 WHERE chore_id = $2', [FRI, vacuum]);
     const chart2 = (await choreChart(db, circleId, parent.id, '2026-11-27', FRI))!;
     const row2 = chart2.rows.find((r) => r.kidId === kidId)!;
     expect(row2.cells[4].find((e) => e.title === 'Vacuum')?.state).toBe('pending');
