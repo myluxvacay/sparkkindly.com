@@ -1,0 +1,43 @@
+{
+  "id": "save-quiz-save-quiz-rounding-total-731",
+  "scheduledDate": "2031-03-23",
+  "brand": "save",
+  "prompt": "Three items cost $2.90, $4.10 and $1.95. Rounding each price to the nearest dollar first, what is the quick estimate of the total?",
+  "options": [
+    {
+      "id": "a",
+      "text": "About $8"
+    },
+    {
+      "id": "b",
+      "text": "About $9"
+    },
+    {
+      "id": "c",
+      "text": "About $10"
+    },
+    {
+      "id": "d",
+      "text": "About $11"
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": "Rounded, the prices are $3, $4 and $2, which add to $9. The exact total is $8.95, so the rounded estimate lands within five cents — rounding first is a fast way to sanity-check a bill.",
+  "difficulty": "easy",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "sources": [
+    {
+      "title": "Rounding | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Rounding",
+      "accessedAt": "2026-12-01"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-01",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

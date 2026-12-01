@@ -1,0 +1,42 @@
+{
+  "id": "grow-quiz-grow-quiz-roots-grow-down-731",
+  "scheduledDate": "2031-03-22",
+  "brand": "grow",
+  "prompt": "A seed is planted upside down by accident. Which way will its first root grow?",
+  "options": [
+    {
+      "id": "a",
+      "text": "Upward, the way the seed points"
+    },
+    {
+      "id": "b",
+      "text": "Sideways until it finds light"
+    },
+    {
+      "id": "c",
+      "text": "Downward, following gravity"
+    },
+    {
+      "id": "d",
+      "text": "It will not grow at all"
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": "Roots sense gravity and grow toward it — a response called gravitropism — whatever way up the seed lands. The shoot does the opposite, growing away from gravity toward the light.",
+  "difficulty": "medium",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "sources": [
+    {
+      "title": "Gravitropism | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Gravitropism",
+      "accessedAt": "2026-12-01"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-01",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

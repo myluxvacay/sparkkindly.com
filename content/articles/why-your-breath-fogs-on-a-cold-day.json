@@ -1,0 +1,60 @@
+{
+  "id": "discover-draft-2026-12-01-why-your-breath-fogs-on-",
+  "slug": "why-your-breath-fogs-on-a-cold-day",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "Why your breath fogs on a cold day",
+  "description": "You breathe out invisible water vapour all year. Cold air simply cannot hold it invisibly — so for a moment, every winter breath becomes a tiny cloud you made yourself.",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-01",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/weather.webp",
+    "alt": "Clouds and weather moving across the sky",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "breath",
+    "cold",
+    "science"
+  ],
+  "sources": [
+    {
+      "title": "Condensation | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Condensation",
+      "accessedAt": "2026-12-01"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-01",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 1 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Warm breath, cold meeting",
+      "paragraphs": [
+        "Air leaving your lungs is warm — near body temperature — and loaded with water vapour from the moist surfaces inside you. On a warm day that vapour just mixes away invisibly. On a cold day, the vapour chills the instant it leaves your mouth, and chilled air can hold far less vapour, so the excess condenses into countless microscopic droplets: a visible mist.",
+        "It is the same physics as a bathroom mirror fogging during a shower, run in reverse — warm wet air meeting something cold enough to tip vapour into droplets."
+      ]
+    },
+    {
+      "heading": "Why some days fog more",
+      "paragraphs": [
+        "The colder and calmer the day, the denser and longer-lived your breath-cloud: colder air forces more vapour out, and still air lets the droplets linger instead of dispersing. Humid cold days fog differently from dry cold days, because the outside air may already be near its holding limit.",
+        "Car engines and kettles 'breathe' the same way for the same reason — any warm, wet stream of air or gas meeting cold air makes a temporary cloud until it dilutes."
+      ]
+    }
+  ],
+  "takeaway": "Breath fog is your own water vapour condensing as it hits cold air — a pocket-sized cloud with the same cause as a fogged mirror.",
+  "fiction": false
+}

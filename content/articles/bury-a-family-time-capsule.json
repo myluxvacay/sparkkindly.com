@@ -1,0 +1,72 @@
+{
+  "id": "together-draft-2026-12-01-bury-a-family-time-capsu",
+  "slug": "bury-a-family-time-capsule",
+  "brand": "together",
+  "contentType": "activity",
+  "title": "Make a family time capsule with a ten-year rule",
+  "description": "A sealed box of ordinary today — prices, drawings, predictions — becomes treasure by doing nothing but waiting. The ten-year rule is what turns a craft project into an event.",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-01",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/family.webp",
+    "alt": "A family spending time together outdoors",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "family",
+    "memories",
+    "future"
+  ],
+  "sources": [
+    {
+      "title": "Time capsule | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Time_capsule",
+      "accessedAt": "2026-12-01"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-01",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 1 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Fill it with the ordinary",
+      "paragraphs": [
+        "Time capsules fail when they hold only 'special' things. Future-you wants the everyday: a shopping receipt, this week's prices of bread and bus fares, a drawing of the house, the playlist everyone is sick of, and one newspaper or printed headline page. Add predictions, sealed in individual envelopes: where each person will live, what jobs will exist, what the family car will be.",
+        "Each person contributes one object and one letter to their future self. Photograph everything before sealing — if the capsule is ever lost, the photographs are its ghost."
+      ]
+    },
+    {
+      "heading": "Seal it like you mean it",
+      "paragraphs": [
+        "Use a sturdy, waterproof container; wrap paper items in separate dry bags, and skip anything perishable, leaky or battery-powered — batteries corrode and food becomes archaeology of the wrong kind. Write the opening date on the outside in large, unmissable figures, and record where it is kept in two places (a calendar note for the opening year, and a line in a family document).",
+        "Burying is optional and honestly risky — water finds most buried boxes. A high shelf, attic corner or the back of a wardrobe, solemnly designated, preserves better and still delivers the full ceremony on opening day."
+      ]
+    }
+  ],
+  "takeaway": "Ordinary things plus sealed predictions in a waterproof box, opening date written large: ten patient years do the rest of the work.",
+  "fiction": false,
+  "materials": [
+    "A sturdy waterproof container with a tight lid",
+    "Dry zip bags for paper items",
+    "One small object and one letter per person",
+    "A marker for the opening date",
+    "A camera or phone to photograph the contents"
+  ],
+  "supervision": "A grown-up should check contents before sealing (no batteries, liquids or perishables) and choose the storage place.",
+  "safetyNotes": [
+    "Do not seal batteries, aerosols, liquids or food — they leak, corrode or rot and ruin everything else.",
+    "If burying outdoors, check for cables and pipes first and get the property owner's permission; indoor storage is safer."
+  ]
+}

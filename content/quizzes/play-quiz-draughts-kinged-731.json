@@ -1,0 +1,43 @@
+{
+  "id": "play-quiz-play-quiz-draughts-kinged-731",
+  "scheduledDate": "2031-03-25",
+  "brand": "play",
+  "prompt": "In draughts (checkers), an ordinary piece moves only forwards. What changes when a piece reaches the far end of the board and is 'kinged'?",
+  "options": [
+    {
+      "id": "a",
+      "text": "It is removed from the board"
+    },
+    {
+      "id": "b",
+      "text": "It can move backwards as well as forwards"
+    },
+    {
+      "id": "c",
+      "text": "It must stay on that square for the rest of the game"
+    },
+    {
+      "id": "d",
+      "text": "It becomes two separate pieces"
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": "Reaching the far rank crowns the piece — traditionally with a second piece stacked on top — and a kinged piece can move and capture both forwards and backwards, which makes it far more powerful.",
+  "difficulty": "easy",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "sources": [
+    {
+      "title": "Draughts | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Draughts",
+      "accessedAt": "2026-12-01"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-01",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

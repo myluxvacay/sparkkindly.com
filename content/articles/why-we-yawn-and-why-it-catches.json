@@ -1,0 +1,59 @@
+{
+  "id": "grow-draft-2026-12-01-why-we-yawn-and-why-it-c",
+  "slug": "why-we-yawn-and-why-it-catches",
+  "brand": "grow",
+  "contentType": "article",
+  "title": "Why we yawn — and why yawns catch",
+  "description": "A yawn is a deep, stretchy breath your brain orders for itself, and seeing one can trigger yours within seconds. The leading idea is cooling: a yawn may work like a radiator flush for the brain.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-01",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/body.webp",
+    "alt": "A simple illustration of the human body",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "body",
+    "brain",
+    "sleep"
+  ],
+  "sources": [
+    {
+      "title": "Yawn | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Yawn",
+      "accessedAt": "2026-12-01"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-01",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 1 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Not really about oxygen",
+      "paragraphs": [
+        "For years yawning was blamed on low oxygen, but experiments that changed the air people breathed did not change how much they yawned. The stronger current theory is thermoregulation: the deep inrush of air and the stretching of jaw muscles help cool the brain slightly, and we yawn most when a small cooling would help — when tired, bored, or just waking.",
+        "Yawning peaks around transitions — before sleep, after waking, before demanding events; athletes and paratroopers yawn before the big moment, which fits a brain tuning its temperature for alertness better than it fits sleepiness alone."
+      ]
+    },
+    {
+      "heading": "The catching part",
+      "paragraphs": [
+        "Yawns are famously contagious: seeing, hearing, or even reading about a yawn triggers one in roughly half of adults. The catching tendency grows through childhood and is linked with social bonding and empathy circuits — we catch yawns most from people closest to us.",
+        "Many animals yawn, and some catch them too — dogs can catch human yawns. Whether every species' yawn does the same job is still an open question, which makes yawning one of those everyday mysteries science has genuinely not finished with."
+      ]
+    }
+  ],
+  "takeaway": "Yawning is probably brain-cooling, not oxygen-hunting — and its contagiousness seems tied to how socially wired we are.",
+  "fiction": false
+}

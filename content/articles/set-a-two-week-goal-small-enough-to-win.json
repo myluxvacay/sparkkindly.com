@@ -1,0 +1,59 @@
+{
+  "id": "grow-draft-2026-12-01-set-a-two-week-goal-smal",
+  "slug": "set-a-two-week-goal-small-enough-to-win",
+  "brand": "grow",
+  "contentType": "article",
+  "title": "Set a two-week goal small enough to win",
+  "description": "A fortnight is long enough to prove a habit and short enough to see the finish line from the start. The art is sizing the goal so that an ordinary busy week cannot kill it.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-01",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/grow.webp",
+    "alt": "A plant growing taller in stages",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "goals",
+    "habits",
+    "planning"
+  ],
+  "sources": [
+    {
+      "title": "Goal setting | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Goal_setting",
+      "accessedAt": "2026-12-01"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-01",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 1 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Why two weeks works",
+      "paragraphs": [
+        "Goal research keeps finding that specific, challenging-but-reachable targets beat vague wishes like 'get better at maths'. Two weeks adds a second advantage: the review date arrives before motivation fully decays, and a missed fortnight costs little — you simply set the next one with better information.",
+        "Choose a goal you can count: pages read, practice sessions done, lengths swum. If you cannot tick it off day by day on a calendar square, it is still a wish, not yet a goal."
+      ]
+    },
+    {
+      "heading": "Size it for your worst week",
+      "paragraphs": [
+        "Set the daily amount at what you could manage on a tired day, not your best day — ten focused minutes, not an heroic hour. Finishing early on good days feels like winning; falling behind on day three feels like failing, and feelings decide whether week two happens.",
+        "On day fourteen, hold a two-minute review: done, nearly, or never started — each answer sets the next fortnight's size. A chain of small won goals compounds into exactly the big change the giant goal promised and rarely delivered."
+      ]
+    }
+  ],
+  "takeaway": "Pick a countable two-week goal sized for your worst day, tick it daily, review on day fourteen — small wins, chained, beat giant wishes.",
+  "fiction": false
+}

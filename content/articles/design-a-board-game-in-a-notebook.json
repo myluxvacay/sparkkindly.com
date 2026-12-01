@@ -1,0 +1,70 @@
+{
+  "id": "play-draft-2026-12-01-design-a-board-game-in-a",
+  "slug": "design-a-board-game-in-a-notebook",
+  "brand": "play",
+  "contentType": "activity",
+  "title": "Design a board game in a notebook, then play-test it",
+  "description": "Every board game began as scribbles. Draw a track, invent one twist, and play-test honestly — the fixing, not the drawing, is where game design actually happens.",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-01",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/play.webp",
+    "alt": "A child writing in a notebook",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "board games",
+    "design",
+    "notebook"
+  ],
+  "sources": [
+    {
+      "title": "Board game | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Board_game",
+      "accessedAt": "2026-12-01"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-01",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 1 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Start with a track and a twist",
+      "paragraphs": [
+        "Draw a winding track of about 30 squares from START to FINISH in a notebook. Players roll one die and race — that is the skeleton of hundreds of real games. Now add ONE twist: miss-a-turn swamps, shortcut ladders, or squares that send you back three. One twist only; two twists before testing makes a muddle you cannot debug.",
+        "Make counters from coins or buttons and borrow a die. Your first version is a question, not a product: does the twist make the race more exciting, or just longer?"
+      ]
+    },
+    {
+      "heading": "Play-test like a designer",
+      "paragraphs": [
+        "Play three full games and write down, each time, where players groaned, laughed, or stopped paying attention. Those three moments are your design notes. Change exactly one rule between versions — the twist's strength, the track length, or the die — and test again.",
+        "When a version makes players ask for 'one more game', copy it neatly onto a fresh page with its final rules. You have designed a game; the notebook page is its first edition."
+      ]
+    }
+  ],
+  "takeaway": "One track, one twist, three test games, one rule changed at a time — that loop is the whole craft of game design in miniature.",
+  "fiction": false,
+  "materials": [
+    "A notebook and pencil",
+    "One die",
+    "Coins or buttons as counters",
+    "Coloured pencils for the final version"
+  ],
+  "supervision": "A grown-up can join as a fellow play-tester; no part of this activity needs supervision beyond normal indoor play.",
+  "safetyNotes": [
+    "Keep small counters away from very young children who still put objects in their mouths."
+  ]
+}

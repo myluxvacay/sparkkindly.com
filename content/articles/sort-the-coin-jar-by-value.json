@@ -1,0 +1,71 @@
+{
+  "id": "save-draft-2026-12-01-sort-the-coin-jar-by-val",
+  "slug": "sort-the-coin-jar-by-value",
+  "brand": "save",
+  "contentType": "activity",
+  "title": "Sort the coin jar by value — and find out what it is really worth",
+  "description": "A coin jar feels like 'some money'. Sorted, counted and stacked in tens, it becomes a real number — and usually a bigger one than anyone in the house guessed.",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-01",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/money.webp",
+    "alt": "A pink piggy bank for saving coins",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "money",
+    "coins",
+    "counting"
+  ],
+  "sources": [
+    {
+      "title": "Coin | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Coin",
+      "accessedAt": "2026-12-01"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-01",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 1 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Guess first, then count",
+      "paragraphs": [
+        "Before touching the jar, everyone writes down a guess of its total. Guessing first turns counting into a reveal, and the gap between guess and truth is the lesson: loose change is systematically underestimated because small coins feel worthless one by one.",
+        "Empty the jar onto a tray and sort into piles by denomination. Then stack each pile into groups worth a round amount — ten small coins to a stack, or whatever makes your currency's neat unit — so the adding becomes counting stacks, not counting coins."
+      ]
+    },
+    {
+      "heading": "Decide the jar's job",
+      "paragraphs": [
+        "Count the total, crown the closest guesser, and then give the money a named job before it drifts back into jar-limbo: a family outing, a donation, or the start of a savings goal with the jar as its visible progress bar.",
+        "Restart the jar empty with the goal written on a label. A jar with a job fills noticeably faster than a jar with none — everyone can see what the coins are becoming."
+      ]
+    }
+  ],
+  "takeaway": "Guess, sort, stack in round amounts, total it, then give the jar a named job — loose change becomes a number, then a plan.",
+  "fiction": false,
+  "materials": [
+    "The household coin jar",
+    "A tray or large plate for sorting",
+    "Paper and pencil for guesses and totals",
+    "A label and pen for the jar's new job"
+  ],
+  "supervision": "A grown-up should handle any foreign, damaged or possibly valuable old coins separately and check them before spending.",
+  "safetyNotes": [
+    "Wash hands after handling coins — money is genuinely grubby.",
+    "Keep small coins away from very young children."
+  ]
+}

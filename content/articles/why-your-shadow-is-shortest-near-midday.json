@@ -1,0 +1,60 @@
+{
+  "id": "discover-draft-2026-12-01-why-your-shadow-is-short",
+  "slug": "why-your-shadow-is-shortest-near-midday",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "Why your shadow is shortest near midday",
+  "description": "Morning shadows stretch like giants and noon shadows huddle at your feet. The shadow is a sundial drawn by your own body — its length reports the Sun's height more honestly than any clock.",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-01",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/shadows.webp",
+    "alt": "Long shadows stretching across the ground",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "shadows",
+    "sun",
+    "science"
+  ],
+  "sources": [
+    {
+      "title": "Shadow | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shadow",
+      "accessedAt": "2026-12-01"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-01",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 1 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Low Sun, long shadow",
+      "paragraphs": [
+        "A shadow's length depends on how high the Sun stands. Early and late, sunlight arrives at a slant, so an object blocks a long ribbon of ground. As the Sun climbs toward its highest point, the light comes more steeply downward and the same object blocks a much shorter patch.",
+        "At the Sun's daily peak your shadow is at its shortest — and it points roughly north or south depending on your hemisphere, which is why shadow tips were humanity's first compass-and-clock in one."
+      ]
+    },
+    {
+      "heading": "Measure it without a clock",
+      "paragraphs": [
+        "Stand in the same open spot at three times on a sunny day and have a partner mark the tip of your head's shadow with chalk. Joining the marks draws the Sun's arc across your day — the middle mark sits closest to your feet.",
+        "On the two equinoxes the shadow tips fall almost on a straight east–west line; on other days the line curves. Your chalk marks are quietly recording Earth's tilt."
+      ]
+    }
+  ],
+  "takeaway": "Shadow length is Sun height in disguise: slanting morning light stretches it, steep midday light shrinks it to its daily minimum.",
+  "fiction": false
+}

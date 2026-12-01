@@ -1,0 +1,59 @@
+{
+  "id": "play-draft-2026-12-01-one-bishop-lives-on-ligh",
+  "slug": "one-bishop-lives-on-light-squares",
+  "brand": "play",
+  "contentType": "article",
+  "title": "One bishop lives on light squares, the other on dark — for the whole game",
+  "description": "A bishop moves diagonally, and a diagonal never changes colour. That quiet fact shapes whole chess strategies: lose one bishop and half the board's diagonals are yours no longer.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-01",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/games.webp",
+    "alt": "Wooden chess pieces arranged on a chessboard",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "chess",
+    "games",
+    "bishops"
+  ],
+  "sources": [
+    {
+      "title": "Bishop (chess) | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bishop_(chess)",
+      "accessedAt": "2026-12-01"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-01",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 1 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Diagonals keep their colour",
+      "paragraphs": [
+        "Every diagonal step takes a bishop from one square to another of the same colour — a light-square diagonal only ever touches light squares. So the bishop you start with on light squares will still be patrolling light squares in the endgame, and it can never attack, defend or even visit a dark square.",
+        "Players name them by their colour: your 'light-squared bishop' and 'dark-squared bishop' are effectively two different pieces sharing a name, each sovereign over exactly half the board."
+      ]
+    },
+    {
+      "heading": "Why it changes strategy",
+      "paragraphs": [
+        "If your light-squared bishop is traded away, the light squares around your king may become weak — no bishop remains that could ever defend them, and an opponent's queen or bishop can settle there unchallenged by its mirror. Strong players talk about 'bad bishops' and colour weaknesses for exactly this reason.",
+        "A fun check in your next game: at the finish, note which bishop each side has left, and look at which colour complex the winning attacks used. The pattern shows up more often than chance allows."
+      ]
+    }
+  ],
+  "takeaway": "A bishop never changes square colour in its life — trade one away and that colour's diagonals lose their guardian for the rest of the game.",
+  "fiction": false
+}

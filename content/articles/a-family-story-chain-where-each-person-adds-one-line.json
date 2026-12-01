@@ -1,0 +1,67 @@
+{
+  "id": "together-draft-2026-12-01-a-family-story-chain-whe",
+  "slug": "a-family-story-chain-where-each-person-adds-one-line",
+  "brand": "together",
+  "contentType": "activity",
+  "title": "A family story chain: each person adds exactly one line",
+  "description": "One line each, round and round, no correcting anyone — a story chain builds a tale nobody in the family could have invented alone, and the twists are the point.",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-01",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/words.webp",
+    "alt": "Words and letters on a page",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "stories",
+    "words",
+    "family"
+  ],
+  "sources": [
+    {
+      "title": "Exquisite corpse | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Exquisite_corpse",
+      "accessedAt": "2026-12-01"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-01",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 1 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "The one-line rule",
+      "paragraphs": [
+        "Someone opens with a single line — 'The lighthouse keeper found a door in the fog.' The next person adds exactly one line that must accept whatever came before, however strange. No vetoes, no rewrites: the discipline of building on the previous line is the whole game, borrowed from the surrealist parlour game Exquisite Corpse.",
+        "Go round at least three times. Stories usually wobble in round one, find their weird logic in round two, and land somewhere nobody predicted by round three. End when the circle agrees a line sounded like an ending — or set a kitchen timer and take the last line you get."
+      ]
+    },
+    {
+      "heading": "Keep the best ones",
+      "paragraphs": [
+        "Write the finished chain in a notebook kept for the purpose, with the date and who played. Rereading old chains months later is half the pleasure — families develop running characters and in-jokes that resurface for years.",
+        "Variant for older players: each line must contain one word chosen by the previous player. It sharpens listening, because your line now has a job as well as a story to serve."
+      ]
+    }
+  ],
+  "takeaway": "One line each, no vetoes, three rounds minimum — a story chain turns listening to each other into the engine of the story.",
+  "fiction": false,
+  "materials": [
+    "No materials needed; optional notebook and pen to keep finished stories"
+  ],
+  "supervision": "A grown-up plays as an equal participant and keeps the no-correcting rule kindly.",
+  "safetyNotes": [
+    "Choose story content suitable for the youngest player present."
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "grow-draft-2026-12-01-chunking-the-trick-behin",
+  "slug": "chunking-the-trick-behind-remembering-long-numbers",
+  "brand": "grow",
+  "contentType": "article",
+  "title": "Chunking: the trick behind remembering long numbers",
+  "description": "Nobody remembers twelve loose digits. Everybody can remember four groups of three. Chunking — repackaging information into meaningful bundles — is how memory champions and ordinary phone numbers both work.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-01",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/mind.webp",
+    "alt": "A calm mind and focused thinking",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "memory",
+    "numbers",
+    "study skills"
+  ],
+  "sources": [
+    {
+      "title": "Chunking (psychology) | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Chunking_(psychology)",
+      "accessedAt": "2026-12-01"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-01",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 1 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Working memory holds bundles, not items",
+      "paragraphs": [
+        "Short-term memory holds only a handful of chunks at once — famously around seven, plus or minus two, in George Miller's classic 1956 paper. The loophole is that a chunk can be any size once it means something: '1-9-8-4' is four items, but '1984' the year is one chunk to anyone who knows it as a date or a famous book title.",
+        "That is why phone numbers are printed in groups and why memory competitors turn digit strings into images of people and actions: they are manufacturing chunks as fast as they can."
+      ]
+    },
+    {
+      "heading": "Build your own chunks",
+      "paragraphs": [
+        "To memorise a long number, split it into groups of three or four and attach each group to something known — a year, a house number, a score. Then practise recalling group by group, in order, rather than digit by digit.",
+        "The same trick works beyond numbers: a shopping list chunked into 'fridge things, dry things, bathroom things' is three chunks wearing a trench coat of twelve items. Grouping is remembering, pre-done."
+      ]
+    }
+  ],
+  "takeaway": "Memory holds a handful of chunks, so make the chunks bigger: group digits into meaningful bundles and a long number becomes a short list.",
+  "fiction": false
+}

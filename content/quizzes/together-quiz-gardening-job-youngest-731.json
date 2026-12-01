@@ -1,0 +1,41 @@
+{
+  "id": "together-quiz-together-quiz-gardening-job-youngest-731",
+  "scheduledDate": "2031-03-21",
+  "brand": "together",
+  "prompt": "Your family is gardening together and jobs are being shared out fairly. Which job best suits the youngest child, aged four?",
+  "options": [
+    {
+      "id": "a",
+      "text": "Using the sharp pruning shears"
+    },
+    {
+      "id": "b",
+      "text": "Carrying the full watering can alone"
+    },
+    {
+      "id": "c",
+      "text": "Dropping seeds into holes an adult has made"
+    },
+    {
+      "id": "d",
+      "text": "Spraying the weed killer"
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": "Dropping seeds into ready-made holes is a real, satisfying job with no sharp tools, heavy loads or chemicals — matching the job to the child's age keeps helping safe and genuinely useful.",
+  "difficulty": "easy",
+  "ageBands": [
+    "family"
+  ],
+  "sources": [
+    {
+      "title": "Gardening | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Gardening",
+      "accessedAt": "2026-12-01"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-01",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

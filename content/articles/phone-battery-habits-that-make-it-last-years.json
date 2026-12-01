@@ -1,0 +1,58 @@
+{
+  "id": "save-draft-2026-12-01-phone-battery-habits-tha",
+  "slug": "phone-battery-habits-that-make-it-last-years",
+  "brand": "save",
+  "contentType": "article",
+  "title": "Phone battery habits that make the battery last years",
+  "description": "Phone batteries wear out chemically, not just by use — heat and staying full are the two big agers. A few habits can keep a battery healthy enough to skip a replacement entirely.",
+  "ageBands": [
+    "family"
+  ],
+  "publishedAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-01",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/tech.webp",
+    "alt": "Technology and devices on a desk",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "phones",
+    "batteries",
+    "technology"
+  ],
+  "sources": [
+    {
+      "title": "Lithium-ion battery | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lithium-ion_battery",
+      "accessedAt": "2026-12-01"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-01",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 1 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Full and hot is the worst combination",
+      "paragraphs": [
+        "Lithium-ion batteries age fastest when held at a full charge in warm conditions — the chemistry that stores energy slowly degrades the battery's own materials. That is why phones left plugged in on sunny windowsills, or charged under a pillow, lose capacity noticeably sooner.",
+        "You do not need to nurse the battery obsessively; the two habits with the best effort-to-benefit ratio are keeping the phone out of heat while charging, and not worrying about topping up — partial charges are fine, even kind."
+      ]
+    },
+    {
+      "heading": "The middle is the comfort zone",
+      "paragraphs": [
+        "Batteries are chemically happiest in the middle of their range, so features that cap charging around 80% for overnight charging genuinely extend lifespan, at the cost of a slightly shorter day. For a phone you plan to keep three or four years, that trade usually pays.",
+        "Check your battery-health screen once or twice a year rather than weekly. A slow slide is normal chemistry; a sudden cliff is a fault worth a repair visit while warranties still apply."
+      ]
+    }
+  ],
+  "takeaway": "Keep it cool while charging, let it live in the middle of its range, and check health yearly — the habits that add years to a phone battery.",
+  "fiction": false
+}

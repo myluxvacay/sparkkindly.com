@@ -1,0 +1,70 @@
+{
+  "id": "together-draft-2026-12-01-shadow-puppet-story-nigh",
+  "slug": "shadow-puppet-story-night",
+  "brand": "together",
+  "contentType": "activity",
+  "title": "Shadow puppet story night: hands, a lamp and a wall",
+  "description": "A lamp behind your hands turns a bare wall into a theatre older than cinema by thousands of years. Learn three reliable animal shadows and the family has a cast.",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-01",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/shadows.webp",
+    "alt": "Long shadows stretching across the ground",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "shadows",
+    "stories",
+    "performance"
+  ],
+  "sources": [
+    {
+      "title": "Shadow play | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shadow_play",
+      "accessedAt": "2026-12-01"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-01",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 1 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Set the stage in two minutes",
+      "paragraphs": [
+        "You need one bright lamp in a darkened room, placed low behind the performers, and a pale wall or a white sheet as the screen. Hands closer to the lamp cast bigger, softer shadows; hands near the wall cast smaller, sharper ones — that single fact is your zoom control and your sharpness control in one.",
+        "Shadow theatre is ancient: it flourished in China and across Asia and the Middle East for centuries before film, with cut-leather puppets in the classic traditions and bare hands in every home version since."
+      ]
+    },
+    {
+      "heading": "Three shadows that always work",
+      "paragraphs": [
+        "The dog: one hand flat as the head, thumb as the ear, fingers moving as the jaw. The bird: two hands linked at the thumbs, fingers fluttering as wings. The rabbit: one fist with two fingers raised as ears. Practise each for a minute, then give the animals one problem to solve together and improvise a five-minute play.",
+        "Narrate in turns — one person voices, another works the hands — and swap roles halfway. Applause at the end is traditional and non-negotiable."
+      ]
+    }
+  ],
+  "takeaway": "Lamp low behind you, hands near the wall for sharp shadows: three hand animals and one small problem make a complete family theatre night.",
+  "fiction": false,
+  "materials": [
+    "A bright lamp that can sit low",
+    "A pale wall or a white sheet",
+    "A darkenable room"
+  ],
+  "supervision": "A grown-up should set up and check the lamp, keep it stable, and supervise throughout.",
+  "safetyNotes": [
+    "Lamps get hot — keep fabric, paper and hands off the bulb or shade, and switch off when finished.",
+    "Take care moving around in a darkened room; clear a safe path first."
+  ]
+}

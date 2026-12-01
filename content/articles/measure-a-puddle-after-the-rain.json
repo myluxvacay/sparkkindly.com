@@ -1,0 +1,72 @@
+{
+  "id": "kids-draft-2026-12-01-measure-a-puddle-after-t",
+  "slug": "measure-a-puddle-after-the-rain",
+  "brand": "kids",
+  "contentType": "activity",
+  "title": "Measure a puddle after the rain, then watch it shrink",
+  "description": "A puddle is a tiny lake with a short life. Measure around it with footsteps when the rain stops, then come back and measure again — your puddle is evaporating into the air.",
+  "ageBands": [
+    "3-5",
+    "6-8"
+  ],
+  "publishedAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-01",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/weather.webp",
+    "alt": "Clouds and weather moving across the sky",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "puddles",
+    "rain",
+    "measuring"
+  ],
+  "sources": [
+    {
+      "title": "Evaporation | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Evaporation",
+      "accessedAt": "2026-12-01"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-01",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 1 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "How big is your puddle?",
+      "paragraphs": [
+        "When the rain has stopped, find a puddle on flat ground away from roads. Walk heel-to-toe around its edge and count your footsteps — that is its size in 'feet', your feet. A grown-up can mark the edge with small stones or chalk if the ground allows.",
+        "Puddles form where the ground dips and water cannot drain away at once. Your puddle is rain that landed and stayed — for a little while."
+      ]
+    },
+    {
+      "heading": "Where does it go?",
+      "paragraphs": [
+        "Come back an hour or two later, and again the next day if it lasts. Count the footsteps around it each time. The puddle shrinks because its water escapes two ways: soaking down into the ground, and evaporating — turning into invisible water vapour and floating away into the air, the first step of the water cycle you can watch from your doorstep.",
+        "On a sunny, windy day the puddle vanishes fastest. On a grey, still day it lingers. Your three measurements just did real weather science."
+      ]
+    }
+  ],
+  "takeaway": "Count footsteps around a fresh puddle, then again later: the shrinking ring shows water soaking in and evaporating away.",
+  "fiction": false,
+  "ageGuidance": "Ages 3 to 6 with a grown-up; ages 7-8 can record the measurements in a notebook.",
+  "materials": [
+    "Wellies or waterproof shoes",
+    "Small stones or chalk to mark the edge",
+    "Optional: a notebook and pencil"
+  ],
+  "supervision": "A grown-up chooses the puddle spot and stays with the child throughout.",
+  "safetyNotes": [
+    "Choose puddles away from roads and traffic; never play in water on or near a road.",
+    "Avoid puddles near drains or where water looks oily or dirty, and wash hands afterwards.",
+    "Dry socks and shoes after puddle science — cold wet feet end adventures early."
+  ],
+  "screenFreeExtension": "Draw three puddle circles — big, smaller, smallest — and label them with when you measured each one."
+}

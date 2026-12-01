@@ -1,0 +1,43 @@
+{
+  "id": "discover-quiz-discover-quiz-first-quarter-moon-731",
+  "scheduledDate": "2031-03-20",
+  "brand": "discover",
+  "prompt": "The Moon is at its 'first quarter' phase. How much of the Moon's face that we can see looks lit up?",
+  "options": [
+    {
+      "id": "a",
+      "text": "None of it"
+    },
+    {
+      "id": "b",
+      "text": "A quarter of it"
+    },
+    {
+      "id": "c",
+      "text": "Half of it"
+    },
+    {
+      "id": "d",
+      "text": "All of it"
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": "Despite the name, a first-quarter Moon shows half its visible face lit. 'Quarter' refers to the Moon being a quarter of the way through its roughly month-long cycle of phases, not to the amount lit.",
+  "difficulty": "medium",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "sources": [
+    {
+      "title": "Lunar phase | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lunar_phase",
+      "accessedAt": "2026-12-01"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-01",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

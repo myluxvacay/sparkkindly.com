@@ -1,0 +1,59 @@
+{
+  "id": "discover-draft-2026-12-01-volcanic-ash-the-soil-ma",
+  "slug": "volcanic-ash-the-soil-maker",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "Volcanic ash: the eruption's gift to farmers",
+  "description": "An eruption destroys farms in a week — and then, over years, its ash weathers into some of the richest soil on Earth. That is why people keep returning to live in a volcano's shadow.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-01",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/earth.webp",
+    "alt": "A volcano erupting under a wide sky",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "volcanoes",
+    "soil",
+    "farming"
+  ],
+  "sources": [
+    {
+      "title": "Volcanic ash | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Volcanic_ash",
+      "accessedAt": "2026-12-01"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-01",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 1 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Destruction first, fertility later",
+      "paragraphs": [
+        "Fresh ash buries crops, fouls water and is brutal on lungs; nothing about the first season is a gift. But ash is pulverised rock, rich in minerals such as potassium, phosphorus and trace elements locked in fragments small enough for weather and rain to break down unusually fast.",
+        "As the ash weathers into soil — forming the dark, fertile soils scientists call andisols — those minerals become available to roots. Coffee, grapes, vegetables and rice grown on old volcanic slopes are famous for a reason."
+      ]
+    },
+    {
+      "heading": "Living with the bargain",
+      "paragraphs": [
+        "Roughly one in ten people on Earth lives within reach of an active volcano, and fertile soil is a major part of why: the slopes of Etna, the highlands around Arenal, and Indonesia's volcanic islands are farmed intensively despite the risk written into their geology.",
+        "The bargain is managed, not ignored: monitoring, evacuation plans and building rules are the price communities pay to keep the soil's benefit. The volcano gives slowly and takes suddenly, and farming there is a clear-eyed acceptance of both rates."
+      ]
+    }
+  ],
+  "takeaway": "Ash is ground-up mineral rock: destructive in the week it falls, but weathered over years it becomes some of the most fertile soil farmers know.",
+  "fiction": false
+}

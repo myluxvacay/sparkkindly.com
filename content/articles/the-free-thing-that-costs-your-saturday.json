@@ -1,0 +1,58 @@
+{
+  "id": "save-draft-2026-12-01-the-free-thing-that-cost",
+  "slug": "the-free-thing-that-costs-your-saturday",
+  "brand": "save",
+  "contentType": "article",
+  "title": "The 'free' thing that costs your Saturday",
+  "description": "A free item is only free if your time is worth nothing. Before collecting anything free-but-far-away, price the trip honestly: fuel, hours and hassle against what the item would cost nearby.",
+  "ageBands": [
+    "family"
+  ],
+  "publishedAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-01",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/money.webp",
+    "alt": "A pink piggy bank for saving coins",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "money",
+    "time",
+    "spending"
+  ],
+  "sources": [
+    {
+      "title": "Opportunity cost | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Opportunity_cost",
+      "accessedAt": "2026-12-01"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-01",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 1 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Every freebie has a receipt",
+      "paragraphs": [
+        "Economists call it opportunity cost: what you give up to get a thing counts as part of its price. A 'free' sofa across town costs a borrowed van, two hours, and a friend's favour. Sometimes that trade is brilliant — and sometimes the same sofa, delivered from a local seller, was cheaper in everything but money.",
+        "The trap is that money prices are printed and time prices are not, so the free option wins by default unless you deliberately write the time down next to it."
+      ]
+    },
+    {
+      "heading": "A two-line test",
+      "paragraphs": [
+        "Before any free-but-effortful acquisition, write two lines: the cash cost of the easy alternative, and the hours the free route will take. Then ask the only question that matters: would I pay that cash to buy back those hours? If yes, the free thing is the expensive thing.",
+        "This is not an argument against thrift — collecting, fixing and fetching are pleasures in themselves for many people, and pleasure counts on the benefit side. It is an argument for seeing the whole price tag before you commit the Saturday."
+      ]
+    }
+  ],
+  "takeaway": "Price the hours as well as the money: a free item that eats a Saturday can cost more than the paid one that arrives on Tuesday.",
+  "fiction": false
+}
