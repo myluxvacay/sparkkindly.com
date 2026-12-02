@@ -81,6 +81,40 @@ export default function EventFields({ members, kids, event, tz, defaultLocal }: 
           <input type="checkbox" name="is_run" defaultChecked={event?.isRun} /> This is a pickup / drop-off run
         </label>
       </p>
+      <fieldset>
+        <legend>Celebration (optional)</legend>
+        <p>
+          A celebration has guests: you get an invite link, an RSVP list and a shared photo album on the
+          event&rsquo;s Guests &amp; photos page. Celebrations are single occasions — they can&rsquo;t repeat
+          or be runs.
+        </p>
+        <p>
+          <label>
+            Kind
+            <br />
+            <select name="celebration_type" defaultValue={event?.celebrationType ?? ''}>
+              <option value="">Not a celebration</option>
+              <option value="birthday">Birthday</option>
+              <option value="graduation">Graduation</option>
+              <option value="party">Party</option>
+              <option value="other">Other celebration</option>
+            </select>
+          </label>
+        </p>
+        <p>
+          <label>
+            Note for guests (shown on the invite page)
+            <br />
+            <input name="guest_note" maxLength={500} defaultValue={event?.guestNote ?? ''} placeholder="Join us for cake in the garden!" />
+          </label>
+        </p>
+        <p>
+          <label>
+            <input type="checkbox" name="auto_remind" defaultChecked={event?.autoRemind} /> Email guests who
+            haven&rsquo;t replied, automatically, 3 days before
+          </label>
+        </p>
+      </fieldset>
       <p>
         <label>
           Driver (for a run)

@@ -110,7 +110,9 @@ describe('client components', () => {
       'components/WatchCatalogue.tsx', // the /watch/ catalogue island: filter chips + lite-embed play-in-place (22 Nov 2026)
       'components/admin/VideoUpload.tsx',
       'components/family-hub/CalendarFeedLink.tsx', // the Family Hub calendar-feed island: turns the one-time #c= fragment into the phone-calendar subscribe links (Phase 2.7, 1 Dec 2026)
+      'components/family-hub/CelebrationInviteLink.tsx', // the celebration invite island: turns the one-time #g= fragment into the shareable guest link (Phase 2.8, 1 Dec 2026)
       'components/family-hub/InviteLink.tsx', // the Family Hub invite island: turns the one-time #i= fragment into the copyable invite link (Phase 1, 27 Nov 2026)
+      'components/family-hub/RsvpPersonalLink.tsx', // the guest's personal-link island: shows the one-time #p= fragment link after a first RSVP (Phase 2.8, 1 Dec 2026)
       'components/games/MatchBoard.tsx', // the drag-match board island: drag + tap placement over the server-rendered selects (games wave 1, 21 Nov 2026)
       'components/games/SparkSoundToggle.tsx', // the Spark voice on/off toggle on /games (persisted as sk-games-sound)
       'components/games/WordTiles.tsx', // the build-a-word letter tiles over the plain answer input (games wave 1, 21 Nov 2026)
