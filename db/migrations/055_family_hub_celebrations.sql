@@ -65,6 +65,9 @@ CREATE TABLE hub_event_guests (
   invited_at       timestamptz,
   responded_at     timestamptz,
   reminded_at      timestamptz,
+  -- Last time the host was emailed about this guest's answer; the notification
+  -- cooldown claim (lib/family-hub/celebrations.ts notifyHostOfRsvp).
+  host_notified_at timestamptz,
   created_at       timestamptz NOT NULL DEFAULT now(),
   updated_at       timestamptz NOT NULL DEFAULT now(),
   CHECK ((status = 'invited') = (responded_at IS NULL)),

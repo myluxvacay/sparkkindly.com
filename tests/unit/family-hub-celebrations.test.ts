@@ -7,7 +7,7 @@
 import { describe, it, expect, beforeAll, afterAll, vi } from 'vitest';
 import { newTestDb } from '../helpers/test-db';
 import { signUp } from '@/lib/accounts/signup';
-import { createCircle, createEvent } from '@/lib/family-hub/repo';
+import { createCircle, createEvent, updateEvent } from '@/lib/family-hub/repo';
 import { buildCalendarFeed, issueCalendarFeed } from '@/lib/family-hub/calendar';
 import {
   addGuestsByEmail, addPhotoRecord, deletePhotoRecord, getCelebration, guestByCookieToken, guestByToken,
@@ -204,16 +204,50 @@ describe('rsvp identity', () => {
     expect(stale.result).toBe('invalid');
   });
 
-  it('every RSVP emails the host with the answer', async () => {
+  it('the host is emailed on a first answer and on real changes — not on every save (H2)', async () => {
     const { host, view, generation } = await invited();
     const { send, sent } = mail();
     const out = await submitRsvp(db, view, generation, null, { name: 'Jo', status: 'attending', partySize: '2', note: 'Veggie tray', email: '' }, NOW);
     if (out.result !== 'saved') throw new Error('rsvp failed');
-    await notifyHostOfRsvp(db, view, out.guest, send);
+    await notifyHostOfRsvp(db, view, out.guest, out.prevStatus, send, NOW);
     expect(sent.length).toBe(1);
     expect(sent[0].to).toBe(host.email);
     expect(sent[0].text).toContain('party of 2');
     expect(sent[0].text).toContain('Veggie tray');
+    // A note-only edit five minutes later: no email at all.
+    const edit = await submitRsvp(db, view, generation, out.guest.id, { name: 'Jo', status: 'attending', partySize: '3', note: 'Changed note', email: '' }, NOW);
+    if (edit.result !== 'saved') throw new Error('edit failed');
+    await notifyHostOfRsvp(db, view, edit.guest, edit.prevStatus, send, new Date(NOW.getTime() + 5 * 60_000));
+    expect(sent.length).toBe(1);
+    // A real change of mind inside the hour: still no email (cooldown claimed).
+    const flip = await submitRsvp(db, view, generation, out.guest.id, { name: 'Jo', status: 'declined', partySize: '', note: '', email: '' }, NOW);
+    if (flip.result !== 'saved') throw new Error('flip failed');
+    await notifyHostOfRsvp(db, view, flip.guest, flip.prevStatus, send, new Date(NOW.getTime() + 10 * 60_000));
+    expect(sent.length).toBe(1);
+    // Two hours later, another real change does reach the host.
+    const back = await submitRsvp(db, view, generation, out.guest.id, { name: 'Jo', status: 'attending', partySize: '1', note: '', email: '' }, NOW);
+    if (back.result !== 'saved') throw new Error('back failed');
+    await notifyHostOfRsvp(db, view, back.guest, back.prevStatus, send, new Date(NOW.getTime() + 2 * 3_600_000));
+    expect(sent.length).toBe(2);
+  });
+
+  it('an email-match claim records the answer but never kills the invitee’s personal link (M1)', async () => {
+    const { host, circleId, eventId, view, generation } = await invited();
+    const { send, sent } = mail();
+    await addGuestsByEmail(db, circleId, host.id, eventId, 'lee@example.test', 'https://x', send, NOW);
+    const personal = /\/family\/rsvp\/g\/([0-9a-f]{64})\//.exec(sent[0].text)?.[1];
+    expect(personal).toBeTruthy();
+    // A stranger who knows Lee's email answers "for" Lee on the shared link.
+    const claim = await submitRsvp(db, view, generation, null, { name: 'Not Lee', status: 'declined', partySize: '', note: '', email: 'lee@example.test' }, NOW);
+    expect(claim.result).toBe('saved');
+    if (claim.result !== 'saved') return;
+    expect(claim.guestToken).toBe(''); // no personal link is handed to a claimant
+    // Lee's own emailed link still works, and Lee can correct the answer with it.
+    const lee = await guestByToken(db, personal!);
+    expect(lee?.guest.email).toBe('lee@example.test');
+    const fix = await submitRsvp(db, lee!.view, lee!.generation, lee!.guest.id, { name: 'Lee', status: 'attending', partySize: '2', note: '', email: '' }, NOW);
+    expect(fix.result).toBe('saved');
+    expect((await listGuests(db, circleId, host.id, eventId))?.attending.length).toBe(1);
   });
 });
 
@@ -242,6 +276,53 @@ describe('invitations and reminders', () => {
     const r = await addGuestsByEmail(db, circleId, host.id, eventId, 'a@example.test', 'https://x', send, NOW);
     expect(r?.skipped).toContain('no-invite');
     expect(sent.length).toBe(0);
+  });
+
+  it('a failed reminder send leaves the guest’s working link untouched (M4)', async () => {
+    const { host, circleId, eventId } = await celebration();
+    await issueInvite(db, circleId, host.id, eventId, false);
+    const good = mail();
+    await addGuestsByEmail(db, circleId, host.id, eventId, 'pat@example.test', 'https://x', good.send, NOW);
+    const personal = /\/family\/rsvp\/g\/([0-9a-f]{64})\//.exec(good.sent[0].text)?.[1];
+    expect(personal).toBeTruthy();
+    const failing = async () => { throw new Error('mailer down'); };
+    const r = await remindGuests(db, circleId, host.id, eventId, 'https://x', failing, NOW);
+    expect(r?.failed).toBe(1);
+    expect(r?.sent).toBe(0);
+    // Pat's original invitation link still works — nothing was rotated away.
+    expect((await guestByToken(db, personal!))?.guest.email).toBe('pat@example.test');
+    // And a later successful reminder DOES rotate: old link dies, new link works.
+    const ok = mail();
+    const r2 = await remindGuests(db, circleId, host.id, eventId, 'https://x', ok.send, new Date(NOW.getTime() + 60_000));
+    expect(r2?.sent).toBe(1);
+    expect(await guestByToken(db, personal!)).toBeNull();
+    const fresh = /\/family\/rsvp\/g\/([0-9a-f]{64})\//.exec(ok.sent[0].text)?.[1];
+    expect((await guestByToken(db, fresh!))?.guest.email).toBe('pat@example.test');
+  });
+
+  it('the per-account daily invitation budget stops relay batches (M2)', async () => {
+    const { host, circleId, eventId } = await celebration();
+    // Seed the host's day: 200 invitations already sent today (direct rows).
+    for (let i = 0; i < 200; i++) {
+      await db.query(
+        `INSERT INTO hub_event_guests (event_id, name, email, invited_at) VALUES ($1, $2, $2, $3)`,
+        [eventId, `seed${i}@example.test`, NOW.toISOString()],
+      );
+    }
+    const { send, sent } = mail();
+    await issueInvite(db, circleId, host.id, eventId, false);
+    const r = await addGuestsByEmail(db, circleId, host.id, eventId, 'fresh@example.test', 'https://x', send, NOW);
+    expect(r?.skipped).toContain('daily-cap');
+    expect(sent.length).toBe(0);
+  });
+
+  it('turning a celebration back into a plain event retires its invite link (L5)', async () => {
+    const { host, circleId, eventId } = await celebration();
+    const inv = await issueInvite(db, circleId, host.id, eventId, false);
+    expect(await guestEventView(db, inv!.token, NOW)).not.toBeNull();
+    const ok = await updateEvent(db, circleId, host.id, eventId, celebInput({ celebrationType: null, guestNote: null, autoRemind: false }));
+    expect(ok).toBe(true);
+    expect(await guestEventView(db, inv!.token, NOW)).toBeNull();
   });
 });
 

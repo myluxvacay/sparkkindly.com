@@ -69,9 +69,17 @@ const upload = async (bytes: Uint8Array, name: string, opts: { cookie?: string; 
   const form = new FormData();
   form.set('photo', new File([new Uint8Array(bytes)], name, { type: 'application/octet-stream' }));
   for (const [k, v] of Object.entries(opts.fields ?? {})) form.set(k, v);
-  const headers: Record<string, string> = { ...HEAD };
+  // Serialize explicitly so the request carries a Content-Length, like a browser's
+  // form post (the handlers refuse undeclared/chunked bodies — finding M3).
+  const probe = new Request('http://localhost/x', { method: 'POST', body: form });
+  const body = await probe.arrayBuffer();
+  const headers: Record<string, string> = {
+    ...HEAD,
+    'content-type': probe.headers.get('content-type')!,
+    'content-length': String(body.byteLength),
+  };
   if (opts.cookie) headers.cookie = opts.cookie;
-  return new Request('http://localhost/x', { method: 'POST', headers, body: form });
+  return new Request('http://localhost/x', { method: 'POST', headers, body });
 };
 
 const png = (w = 24, h = 24) => sharp({ create: { width: w, height: h, channels: 3, background: { r: 200, g: 80, b: 40 } } }).png().toBuffer();
@@ -171,6 +179,8 @@ describe('photo uploads', () => {
     expect(ok.headers.get('location')).toContain('r=photo-added');
     const photos = await listPhotosForMember(db, circleId, host.id, eventId);
     expect(photos?.length).toBe(1);
+    // The label guests will see is never the host's account email (finding H1).
+    expect(photos![0].uploaderLabel).toBe('Host');
     const bytes = await readPhoto(mediaDir, photos![0].id);
     expect(bytes?.subarray(0, 2).toString('hex')).toBe('ffd8'); // JPEG magic after re-encode
     const evil = await hostPhotoUploadRequest(

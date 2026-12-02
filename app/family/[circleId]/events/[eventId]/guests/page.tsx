@@ -20,6 +20,7 @@ const MESSAGES: Record<string, string> = {
   'guests-none': 'No new invitations to send — check the addresses (each guest is emailed once per link).',
   'guests-failed': 'Those invitations could not be sent — please try again in a little while.',
   'guests-no-invite': 'Create the invite link first, then email invitations.',
+  'guests-capped': 'You have reached today’s invitation limit (200 emails a day) — the rest can go out tomorrow.',
   'remind-sent': 'Reminders sent to everyone who was emailed an invitation and has not replied yet.',
   'remind-none': 'Nobody to remind right now — either everyone has replied, or the guests still to answer came through the shared link and have no email on file.',
   'photo-added': 'Photo added to the album.',
