@@ -21,13 +21,25 @@
 // already answered is refused ('name-taken') — a shared link must never let one guest
 // overwrite another's answer. Every accepted answer (re)binds the browser cookie.
 //
+// A guest token is never stored — not even as a rebuildable secret. It is DERIVED:
+// HMAC-SHA256 under UNSUBSCRIBE_SECRET (the email secret; the lib/accounts/unsubscribe
+// and lib/circles/invite-guard pattern) over the guest row id and the invite
+// generation, and only its sha256 hash is stored, exactly like a random token. Any
+// mail the system sends — invitation, reminder, re-invitation — therefore carries
+// the guest's EXISTING personal link: reminders never rotate it (owner fix, Dec 1,
+// 2026 — a guest opening the invitation after a reminder landed on a dead link).
+// The link changes only when the host regenerates the invite (the generation in
+// the derivation moves) and dies on revoke / de-celebration, as before.
+//
 // Email goes through the injected `send` (the worker/circle-mail convention) so tests
 // never touch MailerSend. A failed notification never fails the RSVP it reports.
 // No Next.js imports. Verified by tests/unit/family-hub-celebrations.test.ts.
+import { createHmac, randomUUID } from 'node:crypto';
 import type { Db, Queryable } from '@/lib/db';
 import { isUuid } from '@/lib/accounts/pin';
 import { hash, newToken } from '@/lib/tokens';
 import type { EmailMessage } from '@/lib/email';
+import type { EnvLike } from '@/lib/env';
 import { cleanName } from './rules';
 
 // The celebration kinds (mirrors the union in ./repo — defined here too because
@@ -264,6 +276,16 @@ const GUEST_COLS = 'id, event_id, name, email, status, party_size, note, guest_t
 // Qualified variant for the queries that JOIN hub_event_invites (both tables carry id/event_id).
 const GUEST_COLS_Q = GUEST_COLS.split(', ').map((c) => `hub_event_guests.${c}`).join(', ');
 
+// The guest's personal-link token, derived — never stored, never random. Same shape
+// as a random token (64 hex chars); only its sha256 hash is kept on the guest row.
+// Null without a usable secret (at least 32 characters, the unsubscribe/invite-guard
+// rule): no link is minted then, and callers treat that as "cannot email this guest".
+export function guestLinkToken(env: EnvLike, guestId: string, generation: number): string | null {
+  const secret = env.UNSUBSCRIBE_SECRET ?? '';
+  if (secret.length < 32 || !isUuid(guestId) || !Number.isInteger(generation) || generation < 1) return null;
+  return createHmac('sha256', secret).update(`guest-link:v1:${guestId}:${generation}`).digest('hex');
+}
+
 // A guest token resolves only under a live invite of the CURRENT generation: after a
 // regeneration, or once the invite is revoked, every emailed link is dead.
 export async function guestByToken(db: Queryable, guestToken: string): Promise<{ guest: Guest; view: GuestEventView; generation: number } | null> {
@@ -323,7 +345,7 @@ const parseAnswer = (input: RsvpInput): { name: string; status: AnswerStatus; pa
 // identityGuestId: the guest row a personal token / cookie already proved. The RSVP is
 // written in one transaction that re-checks the invite's generation, so an answer can
 // never land through a link the host has since retired.
-export async function submitRsvp(db: Db, view: GuestEventView, generation: number, identityGuestId: string | null, input: RsvpInput, now: Date): Promise<RsvpOutcome> {
+export async function submitRsvp(db: Db, view: GuestEventView, generation: number, identityGuestId: string | null, input: RsvpInput, now: Date, env: EnvLike): Promise<RsvpOutcome> {
   const a = parseAnswer(input);
   if (!a) return { result: 'invalid' };
   if (view.hasPassed) return { result: 'invalid' }; // replies close when the celebration ends (the page hides the form too)
@@ -339,16 +361,21 @@ export async function submitRsvp(db: Db, view: GuestEventView, generation: numbe
     //   invitee's emailed link must survive a stranger answering first), no personal
     //   link is handed to the claimant, an existing email is never overwritten, and
     //   the name is only filled in while it is still the placeholder (name = email).
-    // A token is minted only for a row that has none.
+    //   A claim also leaves the row's generation untouched: the row's token stays
+    //   bound to the generation it was issued under, so a claim filed through a
+    //   regenerated invite can never revive a link the regeneration retired.
+    // A token is derived only for a row that has none (identity mode): the token is
+    // a pure function of the row id + generation, so deriving it writes nothing new
+    // into the world — the same value comes out of every later derivation.
     const save = async (row: GuestRow, isNew: boolean, mode: 'identity' | 'claim'): Promise<RsvpOutcome> => {
-      const token = !row.guest_token_hash && mode === 'identity' ? newToken() : null;
+      const token = !row.guest_token_hash && mode === 'identity' ? guestLinkToken(env, row.id, generation) : null;
       const name = mode === 'claim' && row.email !== null && row.name !== row.email ? row.name : a.name;
       const r = await tx.query<GuestRow>(
         `UPDATE hub_event_guests SET name = $2, status = $3, party_size = $4, note = $5,
            email = $6, responded_at = $7, updated_at = $7,
            guest_token_hash = $8, generation = $9
          WHERE id = $1 RETURNING ${GUEST_COLS}`,
-        [row.id, name, a.status, a.partySize, a.note, row.email ?? a.email, now.toISOString(), token ? hash(token) : row.guest_token_hash, generation],
+        [row.id, name, a.status, a.partySize, a.note, row.email ?? a.email, now.toISOString(), token ? hash(token) : row.guest_token_hash, mode === 'claim' ? row.generation : generation],
       );
       const guest = guestOf(r.rows[0]);
       return { result: 'saved' as const, guest, guestToken: token ?? '', isNew, prevStatus: row.status };
@@ -380,13 +407,17 @@ export async function submitRsvp(db: Db, view: GuestEventView, generation: numbe
     }
     const count = await tx.query<{ n: number }>('SELECT count(*)::int AS n FROM hub_event_guests WHERE event_id = $1', [view.eventId]);
     if ((count.rows[0]?.n ?? 0) >= GUEST_LIMITS.guestsPerEvent) return { result: 'full' as const };
-    const token = newToken();
+    // The row id is minted here (not left to the column default) because the
+    // personal-link token is derived from it. Without a usable secret no link can
+    // be derived: the answer still saves, the row simply has no personal link.
+    const guestId = randomUUID();
+    const token = guestLinkToken(env, guestId, generation);
     const ins = await tx.query<GuestRow>(
-      `INSERT INTO hub_event_guests (event_id, name, email, guest_token_hash, generation, status, party_size, note, responded_at)
-       VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9) RETURNING ${GUEST_COLS}`,
-      [view.eventId, a.name, a.email, hash(token), generation, a.status, a.partySize, a.note, now.toISOString()],
+      `INSERT INTO hub_event_guests (id, event_id, name, email, guest_token_hash, generation, status, party_size, note, responded_at)
+       VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10) RETURNING ${GUEST_COLS}`,
+      [guestId, view.eventId, a.name, a.email, token ? hash(token) : null, generation, a.status, a.partySize, a.note, now.toISOString()],
     );
-    return { result: 'saved' as const, guest: guestOf(ins.rows[0]), guestToken: token, isNew: true, prevStatus: 'invited' as const };
+    return { result: 'saved' as const, guest: guestOf(ins.rows[0]), guestToken: token ?? '', isNew: true, prevStatus: 'invited' as const };
   });
 }
 
@@ -489,6 +520,7 @@ export async function addGuestsByEmail(
   base: string,
   send: SendFn,
   now: Date,
+  env: EnvLike,
 ): Promise<InviteBatchResult | null> {
   const celebration = await getCelebration(db, circleId, userId, eventId);
   if (!celebration) return null;
@@ -534,20 +566,26 @@ export async function addGuestsByEmail(
       result.failed.push(email);
       continue;
     }
-    const token = newToken();
-    let guestId: string;
+    // The personal link is derived from the row id + the current generation, so
+    // the id is fixed before the token exists. Without a usable secret no link
+    // can be derived and the address fails (the invite-guard rule: no secret, no
+    // invite email) — nothing is written for it.
+    const guestId = row?.id ?? randomUUID();
+    const token = guestLinkToken(env, guestId, generation);
+    if (!token) {
+      result.failed.push(email);
+      continue;
+    }
     try {
       if (row) {
-        guestId = row.id;
         await db.query('UPDATE hub_event_guests SET guest_token_hash = $2, generation = $3, updated_at = $4 WHERE id = $1', [
           guestId, hash(token), generation, now.toISOString(),
         ]);
       } else {
-        const ins = await db.query<{ id: string }>(
-          'INSERT INTO hub_event_guests (event_id, name, email, guest_token_hash, generation) VALUES ($1, $2, $3, $4, $5) RETURNING id',
-          [eventId, email, email, hash(token), generation],
+        await db.query(
+          'INSERT INTO hub_event_guests (id, event_id, name, email, guest_token_hash, generation) VALUES ($1, $2, $3, $4, $5, $6)',
+          [guestId, eventId, email, email, hash(token), generation],
         );
-        guestId = ins.rows[0].id;
       }
     } catch (err) {
       // A concurrent batch won the race for this address (unique index): the guest
@@ -585,23 +623,33 @@ export async function remindGuests(
   base: string,
   send: SendFn,
   now: Date,
+  env: EnvLike,
 ): Promise<{ sent: number; skipped: number; failed: number } | null> {
   if (!(await getCelebration(db, circleId, userId, eventId))) return null;
-  return remindNonResponders(db, eventId, base, send, now);
+  return remindNonResponders(db, eventId, base, send, now, env);
 }
 
-// Shared by the host's button and the worker's automatic reminder. Each reminder
-// carries a FRESH personal link: the stored token is hash-only, so the link from the
-// original invitation can never be rebuilt — minting a new token per reminder keeps
-// every reminder's link working, and the newest email a guest has is always the one
-// that works. (A non-responder's only path in is their email, so retiring the older
-// link costs them nothing.)
+// Shared by the host's button and the worker's automatic reminder. Every reminder
+// carries the guest's EXISTING personal link: the token is derived from the guest
+// row id + the invite's current generation (see guestLinkToken), so the link in a
+// reminder is the same string the invitation carried — following it after any
+// number of reminders lands on the guest's page, never a dead link (owner fix,
+// Dec 1, 2026; reminders previously minted a fresh token per send, retiring the
+// invitation's link). Only guests whose link is still of the CURRENT generation
+// are reminded: a guest the host left behind at a regeneration is re-issued a
+// link only by the deliberate re-invitation path, never silently by a reminder.
+// After a successful send the row's stored hash is stamped with the derived
+// value under the current generation — a no-op for any row emailed since
+// derivation shipped, and a one-time repair for older rows, landed only once
+// the replacement link is actually on its way (the M4 ordering: a failed send
+// changes nothing about any guest's link).
 export async function remindNonResponders(
   db: Db,
   eventId: string,
   base: string,
   send: SendFn,
   now: Date,
+  env: EnvLike,
 ): Promise<{ sent: number; skipped: number; failed: number }> {
   const view = await viewOf(db, eventId, now);
   const inv = await db.query<{ generation: number }>('SELECT generation FROM hub_event_invites WHERE event_id = $1', [eventId]);
@@ -610,14 +658,23 @@ export async function remindNonResponders(
   const due = await db.query<GuestRow>(
     `SELECT ${GUEST_COLS} FROM hub_event_guests
      WHERE event_id = $1 AND status = 'invited' AND email IS NOT NULL AND invited_at IS NOT NULL
+       AND generation = $4
        AND (reminded_at IS NULL OR reminded_at < $2)
      ORDER BY created_at LIMIT $3`,
-    [eventId, new Date(now.getTime() - GUEST_LIMITS.reminderCooldownMs).toISOString(), GUEST_LIMITS.remindersPerAction],
+    [eventId, new Date(now.getTime() - GUEST_LIMITS.reminderCooldownMs).toISOString(), GUEST_LIMITS.remindersPerAction, generation],
   );
   const result = { sent: 0, skipped: 0, failed: 0 };
   for (const row of due.rows) {
+    const token = guestLinkToken(env, row.id, generation);
+    if (!token) {
+      // No usable secret: no link can be derived, so no reminder can be sent.
+      result.failed++;
+      continue;
+    }
     // Claim the guest atomically BEFORE sending (review finding L1: two reminder
     // paths racing — host button vs worker — must not both mail the same guest).
+    // The claim touches only the cooldown stamp: a send that then fails leaves
+    // every link exactly as it was (finding M4).
     const claim = await db.query(
       `UPDATE hub_event_guests SET reminded_at = $2, updated_at = $2 WHERE id = $1
        AND (reminded_at IS NULL OR reminded_at < $3) RETURNING id`,
@@ -627,7 +684,6 @@ export async function remindNonResponders(
       result.skipped++;
       continue;
     }
-    const token = newToken();
     try {
       await send({
         to: row.email!,
@@ -641,17 +697,25 @@ export async function remindNonResponders(
           `Let us know if you can make it: ${base}/family/rsvp/g/${token}/`,
         ].join('\n'),
       });
-      // The fresh token is persisted ONLY once the mail is on its way (review
-      // finding M4: rotating before the send meant a mail outage silently killed
-      // every reminded guest's only working link).
-      await db.query('UPDATE hub_event_guests SET guest_token_hash = $2, generation = $3 WHERE id = $1', [
-        row.id, hash(token), generation,
-      ]);
-      result.sent++;
     } catch {
       // Send failed: release the claim and leave the guest's existing link untouched.
       await db.query('UPDATE hub_event_guests SET reminded_at = $2 WHERE id = $1', [row.id, row.reminded_at]);
       result.failed++;
+      continue;
+    }
+    result.sent++;
+    // The mail is on its way: stamp the derived hash (a no-op for current rows,
+    // the one-time repair for pre-derivation rows — see the header comment). The
+    // generation guard keeps a concurrent regeneration + re-invitation (which
+    // moved the row to a newer generation during the send) as the last write,
+    // and a stamp failure is only logged — the reminder itself already landed,
+    // and the next reminder re-stamps.
+    try {
+      await db.query('UPDATE hub_event_guests SET guest_token_hash = $2, generation = $3 WHERE id = $1 AND generation = $3', [
+        row.id, hash(token), generation,
+      ]);
+    } catch (err) {
+      console.error('celebration reminder link stamp failed:', (err as Error).message);
     }
   }
   return result;

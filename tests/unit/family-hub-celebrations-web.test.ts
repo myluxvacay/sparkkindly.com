@@ -35,7 +35,8 @@ afterAll(async () => {
   await rm(mediaDir, { recursive: true, force: true });
 });
 
-const deps = () => ({ db, now: NOW, env: { HUB_MEDIA_DIR: mediaDir } });
+// Guest personal links are derived under UNSUBSCRIBE_SECRET (guestLinkToken).
+const deps = () => ({ db, now: NOW, env: { HUB_MEDIA_DIR: mediaDir, UNSUBSCRIBE_SECRET: 'celebrations-web-test-secret-0123456789' } });
 
 async function account(): Promise<{ id: string; email: string; session: string }> {
   const email = `celweb${n++}@example.test`;
@@ -213,5 +214,39 @@ describe('photo uploads', () => {
   it('photo reads refuse path traversal', async () => {
     expect(await readPhoto(mediaDir, '../secret')).toBeNull();
     expect(await readPhoto(mediaDir, 'not-a-uuid')).toBeNull();
+  });
+
+  it('the media directory is created on first use when its parent allows it', async () => {
+    const host = await account();
+    const { circleId, eventId } = await celebration(host);
+    const nested = join(mediaDir, 'first-use', 'hub'); // neither level exists yet
+    const ok = await hostPhotoUploadRequest(
+      await upload(await png(), 'party.png', { cookie: `__Host-sk_account=${host.session}` }),
+      { db, now: NOW, env: { HUB_MEDIA_DIR: nested, UNSUBSCRIBE_SECRET: 'celebrations-web-test-secret-0123456789' } },
+      circleId,
+      eventId,
+    );
+    expect(ok.headers.get('location')).toContain('r=photo-added');
+    const photos = await listPhotosForMember(db, circleId, host.id, eventId);
+    expect(photos?.length).toBe(1);
+    expect(await readPhoto(nested, photos![0].id)).not.toBeNull();
+  });
+
+  it('an uncreatable media directory is a plain photo-no, never a throw (the Dec 1 staging defect)', async () => {
+    const host = await account();
+    const { circleId, eventId } = await celebration(host);
+    // A regular file as the parent stands in for staging's root-owned traverse-only
+    // media/: mkdir fails the same way, and the handler must answer photo-no.
+    const { writeFile } = await import('node:fs/promises');
+    const blocker = join(mediaDir, 'blocker-file');
+    await writeFile(blocker, 'not a directory');
+    const res = await hostPhotoUploadRequest(
+      await upload(await png(), 'party.png', { cookie: `__Host-sk_account=${host.session}` }),
+      { db, now: NOW, env: { HUB_MEDIA_DIR: join(blocker, 'hub'), UNSUBSCRIBE_SECRET: 'celebrations-web-test-secret-0123456789' } },
+      circleId,
+      eventId,
+    );
+    expect(res.headers.get('location')).toContain('r=photo-no');
+    expect((await listPhotosForMember(db, circleId, host.id, eventId))?.length).toBe(0);
   });
 });

@@ -57,6 +57,11 @@ install -d -o sparkkindly -g sparkkindly -m 0700 /opt/sparkkindly/shared/social-
 install -d -o sparkkindly-staging -g sparkkindly-staging -m 0700 /opt/sparkkindly/shared/social-tokens-staging
 install -d -o sparkkindly -g sparkkindly -m 0700 /opt/sparkkindly/shared/media/social /opt/sparkkindly/shared/media/social/quarantine /opt/sparkkindly/shared/media/social/approved
 install -d -o sparkkindly-staging -g sparkkindly-staging -m 0700 /opt/sparkkindly/shared/media/social-staging /opt/sparkkindly/shared/media/social-staging/quarantine /opt/sparkkindly/shared/media/social-staging/approved
+# Family Hub celebration photos (Phase 2.8): the same per-environment split. media/ is
+# traverse-only for the service users, so the app cannot create these itself — without
+# them every photo upload fails (the Dec 1, 2026 staging walkthrough defect).
+install -d -o sparkkindly -g sparkkindly -m 0700 /opt/sparkkindly/shared/media/hub
+install -d -o sparkkindly-staging -g sparkkindly-staging -m 0700 /opt/sparkkindly/shared/media/hub-staging
 
 echo "== Node ${NODE_VERSION} (private install, system Node untouched)"
 if [ "$("$NODE_DIR/bin/node" --version 2>/dev/null || true)" != "v${NODE_VERSION}" ]; then
