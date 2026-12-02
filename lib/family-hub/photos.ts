@@ -6,6 +6,12 @@
 // and are served ONLY through the member- and token-gated routes; there is no public
 // path to them.
 //
+// The directory is created on first use (storePhoto mkdirs it) when its parent allows
+// that. On the servers the parent (/opt/sparkkindly/shared/media) is root-owned and
+// traverse-only, so the per-environment hub directories are provisioned instead
+// (deploy/provision/01-base.sh) and HUB_MEDIA_DIR names the environment's own
+// directory (deploy/env/*.env.example) — staging and production never share one.
+//
 // An upload is never trusted: the bytes are decoded with sharp (a file that does not
 // decode as JPEG/PNG/WebP is refused, whatever its name or claimed type), EXIF-rotated,
 // resized to at most 2048px on the long edge and re-encoded as JPEG — which also
@@ -31,14 +37,16 @@ export const photoFileName = (photoId: string): string | null => (PHOTO_FILE.tes
 export type ProcessedPhoto = { photoId: string; width: number; height: number };
 
 // Decode, normalise and store one upload under a fresh photo id. Throws Error('not an
-// image') for anything that does not decode as an accepted image.
+// image') for anything that does not decode as an accepted image; filesystem failures
+// (an uncreatable or unwritable media directory) throw with their own message, so
+// the caller's log can tell an environment failure from a bad upload.
 export async function storePhoto(dir: string, bytes: Uint8Array): Promise<ProcessedPhoto> {
   if (bytes.length === 0 || bytes.length > MAX_PHOTO_BYTES) throw new Error('not an image');
   let meta: { width?: number; height?: number; format?: string };
   try {
     meta = await sharp(bytes).metadata();
-  } catch {
-    throw new Error('not an image');
+  } catch (err) {
+    throw new Error(`not an image (${(err as Error).message})`);
   }
   if (!meta.width || !meta.height || !['jpeg', 'png', 'webp'].includes(meta.format ?? '')) throw new Error('not an image');
   const photoId = randomUUID();

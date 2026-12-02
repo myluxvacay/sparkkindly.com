@@ -22,6 +22,8 @@ import type { EmailMessage } from '@/lib/email';
 type TestDb = Awaited<ReturnType<typeof newTestDb>>;
 let db: TestDb;
 const NOW = new Date('2026-12-01T12:00:00Z');
+// Guest personal links are derived under UNSUBSCRIBE_SECRET (guestLinkToken).
+const ENV = { UNSUBSCRIBE_SECRET: 'celebrations-test-secret-0123456789abcdef' };
 let n = 0;
 
 beforeAll(async () => {
@@ -110,7 +112,7 @@ describe('invite lifecycle', () => {
     const { host, circleId, eventId } = await celebration();
     const inv1 = await issueInvite(db, circleId, host.id, eventId, false);
     const { send, sent } = mail();
-    await addGuestsByEmail(db, circleId, host.id, eventId, 'aunt@example.test', 'https://x', send, NOW);
+    await addGuestsByEmail(db, circleId, host.id, eventId, 'aunt@example.test', 'https://x', send, NOW, ENV);
     const personal = /\/family\/rsvp\/g\/([0-9a-f]{64})\//.exec(sent[0].text)?.[1];
     expect(personal).toBeTruthy();
     expect((await guestByToken(db, personal!))?.guest.email).toBe('aunt@example.test');
@@ -145,7 +147,7 @@ describe('rsvp identity', () => {
 
   it('a shared-link answer mints a personal token; the cookie and token both re-identify the guest', async () => {
     const { view, generation, eventId } = await invited();
-    const out = await submitRsvp(db, view, generation, null, { name: 'Aunt Rosa', status: 'attending', partySize: '3', note: 'Bringing salad', email: '' }, NOW);
+    const out = await submitRsvp(db, view, generation, null, { name: 'Aunt Rosa', status: 'attending', partySize: '3', note: 'Bringing salad', email: '' }, NOW, ENV);
     expect(out.result).toBe('saved');
     if (out.result !== 'saved') return;
     expect(out.guestToken).toMatch(/^[0-9a-f]{64}$/);
@@ -154,7 +156,7 @@ describe('rsvp identity', () => {
     const byCookie = await guestByCookieToken(db, eventId, out.guestToken);
     expect(byCookie?.id).toBe(out.guest.id);
     // Changing the answer through the personal identity updates the same row.
-    const again = await submitRsvp(db, view, generation, out.guest.id, { name: 'Aunt Rosa', status: 'maybe', partySize: '2', note: '', email: '' }, NOW);
+    const again = await submitRsvp(db, view, generation, out.guest.id, { name: 'Aunt Rosa', status: 'maybe', partySize: '2', note: '', email: '' }, NOW, ENV);
     expect(again.result).toBe('saved');
     const dash = await listGuests(db, view.circleId, view.hostUserId, eventId);
     expect(dash?.guests.length).toBe(1);
@@ -166,15 +168,15 @@ describe('rsvp identity', () => {
   it('a responded name cannot be claimed by a stranger; an unanswered invited name can', async () => {
     const { host, circleId, eventId, view, generation } = await invited();
     const { send, sent } = mail();
-    await addGuestsByEmail(db, circleId, host.id, eventId, 'sam@example.test', 'https://x', send, NOW);
+    await addGuestsByEmail(db, circleId, host.id, eventId, 'sam@example.test', 'https://x', send, NOW, ENV);
     const link = /\/family\/rsvp\/g\/([0-9a-f]{64})\//.exec(sent[0].text)?.[1];
     expect(link).toBeTruthy();
     // Sam answers via the personal link.
     const sam = await guestByToken(db, link!);
-    const ans = await submitRsvp(db, sam!.view, sam!.generation, sam!.guest.id, { name: 'Sam', status: 'attending', partySize: '1', note: '', email: '' }, NOW);
+    const ans = await submitRsvp(db, sam!.view, sam!.generation, sam!.guest.id, { name: 'Sam', status: 'attending', partySize: '1', note: '', email: '' }, NOW, ENV);
     expect(ans.result).toBe('saved');
     // A stranger typing "Sam" on the shared link is refused, and Sam's answer is untouched.
-    const claim = await submitRsvp(db, view, generation, null, { name: 'Sam', status: 'declined', partySize: '', note: '', email: '' }, NOW);
+    const claim = await submitRsvp(db, view, generation, null, { name: 'Sam', status: 'declined', partySize: '', note: '', email: '' }, NOW, ENV);
     expect(claim.result).toBe('name-taken');
     const dash = await listGuests(db, circleId, host.id, eventId);
     expect(dash?.attending.length).toBe(1);
@@ -183,8 +185,8 @@ describe('rsvp identity', () => {
   it('an emailed guest who answers on the shared link binds to their invited row (email match)', async () => {
     const { host, circleId, eventId, view, generation } = await invited();
     const { send } = mail();
-    await addGuestsByEmail(db, circleId, host.id, eventId, 'lee@example.test', 'https://x', send, NOW);
-    const out = await submitRsvp(db, view, generation, null, { name: 'Lee', status: 'attending', partySize: '4', note: '', email: 'lee@example.test' }, NOW);
+    await addGuestsByEmail(db, circleId, host.id, eventId, 'lee@example.test', 'https://x', send, NOW, ENV);
+    const out = await submitRsvp(db, view, generation, null, { name: 'Lee', status: 'attending', partySize: '4', note: '', email: 'lee@example.test' }, NOW, ENV);
     expect(out.result).toBe('saved');
     const dash = await listGuests(db, circleId, host.id, eventId);
     expect(dash?.guests.length).toBe(1);
@@ -196,18 +198,18 @@ describe('rsvp identity', () => {
     const inv = await issueInvite(db, past.circleId, past.host.id, past.eventId, false);
     const resolved = await resolveInviteFull(db, inv!.token, NOW);
     expect(resolved?.view.hasPassed).toBe(true);
-    const late = await submitRsvp(db, resolved!.view, resolved!.generation, null, { name: 'Late', status: 'attending', partySize: '1', note: '', email: '' }, NOW);
+    const late = await submitRsvp(db, resolved!.view, resolved!.generation, null, { name: 'Late', status: 'attending', partySize: '1', note: '', email: '' }, NOW, ENV);
     expect(late.result).toBe('invalid');
     const s = await invited();
     await issueInvite(db, s.circleId, s.host.id, s.eventId, true);
-    const stale = await submitRsvp(db, s.view, s.generation, null, { name: 'Stale', status: 'attending', partySize: '1', note: '', email: '' }, NOW);
+    const stale = await submitRsvp(db, s.view, s.generation, null, { name: 'Stale', status: 'attending', partySize: '1', note: '', email: '' }, NOW, ENV);
     expect(stale.result).toBe('invalid');
   });
 
   it('the host is emailed on a first answer and on real changes — not on every save (H2)', async () => {
     const { host, view, generation } = await invited();
     const { send, sent } = mail();
-    const out = await submitRsvp(db, view, generation, null, { name: 'Jo', status: 'attending', partySize: '2', note: 'Veggie tray', email: '' }, NOW);
+    const out = await submitRsvp(db, view, generation, null, { name: 'Jo', status: 'attending', partySize: '2', note: 'Veggie tray', email: '' }, NOW, ENV);
     if (out.result !== 'saved') throw new Error('rsvp failed');
     await notifyHostOfRsvp(db, view, out.guest, out.prevStatus, send, NOW);
     expect(sent.length).toBe(1);
@@ -215,17 +217,17 @@ describe('rsvp identity', () => {
     expect(sent[0].text).toContain('party of 2');
     expect(sent[0].text).toContain('Veggie tray');
     // A note-only edit five minutes later: no email at all.
-    const edit = await submitRsvp(db, view, generation, out.guest.id, { name: 'Jo', status: 'attending', partySize: '3', note: 'Changed note', email: '' }, NOW);
+    const edit = await submitRsvp(db, view, generation, out.guest.id, { name: 'Jo', status: 'attending', partySize: '3', note: 'Changed note', email: '' }, NOW, ENV);
     if (edit.result !== 'saved') throw new Error('edit failed');
     await notifyHostOfRsvp(db, view, edit.guest, edit.prevStatus, send, new Date(NOW.getTime() + 5 * 60_000));
     expect(sent.length).toBe(1);
     // A real change of mind inside the hour: still no email (cooldown claimed).
-    const flip = await submitRsvp(db, view, generation, out.guest.id, { name: 'Jo', status: 'declined', partySize: '', note: '', email: '' }, NOW);
+    const flip = await submitRsvp(db, view, generation, out.guest.id, { name: 'Jo', status: 'declined', partySize: '', note: '', email: '' }, NOW, ENV);
     if (flip.result !== 'saved') throw new Error('flip failed');
     await notifyHostOfRsvp(db, view, flip.guest, flip.prevStatus, send, new Date(NOW.getTime() + 10 * 60_000));
     expect(sent.length).toBe(1);
     // Two hours later, another real change does reach the host.
-    const back = await submitRsvp(db, view, generation, out.guest.id, { name: 'Jo', status: 'attending', partySize: '1', note: '', email: '' }, NOW);
+    const back = await submitRsvp(db, view, generation, out.guest.id, { name: 'Jo', status: 'attending', partySize: '1', note: '', email: '' }, NOW, ENV);
     if (back.result !== 'saved') throw new Error('back failed');
     await notifyHostOfRsvp(db, view, back.guest, back.prevStatus, send, new Date(NOW.getTime() + 2 * 3_600_000));
     expect(sent.length).toBe(2);
@@ -234,18 +236,18 @@ describe('rsvp identity', () => {
   it('an email-match claim records the answer but never kills the invitee’s personal link (M1)', async () => {
     const { host, circleId, eventId, view, generation } = await invited();
     const { send, sent } = mail();
-    await addGuestsByEmail(db, circleId, host.id, eventId, 'lee@example.test', 'https://x', send, NOW);
+    await addGuestsByEmail(db, circleId, host.id, eventId, 'lee@example.test', 'https://x', send, NOW, ENV);
     const personal = /\/family\/rsvp\/g\/([0-9a-f]{64})\//.exec(sent[0].text)?.[1];
     expect(personal).toBeTruthy();
     // A stranger who knows Lee's email answers "for" Lee on the shared link.
-    const claim = await submitRsvp(db, view, generation, null, { name: 'Not Lee', status: 'declined', partySize: '', note: '', email: 'lee@example.test' }, NOW);
+    const claim = await submitRsvp(db, view, generation, null, { name: 'Not Lee', status: 'declined', partySize: '', note: '', email: 'lee@example.test' }, NOW, ENV);
     expect(claim.result).toBe('saved');
     if (claim.result !== 'saved') return;
     expect(claim.guestToken).toBe(''); // no personal link is handed to a claimant
     // Lee's own emailed link still works, and Lee can correct the answer with it.
     const lee = await guestByToken(db, personal!);
     expect(lee?.guest.email).toBe('lee@example.test');
-    const fix = await submitRsvp(db, lee!.view, lee!.generation, lee!.guest.id, { name: 'Lee', status: 'attending', partySize: '2', note: '', email: '' }, NOW);
+    const fix = await submitRsvp(db, lee!.view, lee!.generation, lee!.guest.id, { name: 'Lee', status: 'attending', partySize: '2', note: '', email: '' }, NOW, ENV);
     expect(fix.result).toBe('saved');
     expect((await listGuests(db, circleId, host.id, eventId))?.attending.length).toBe(1);
   });
@@ -259,7 +261,7 @@ describe('rsvp identity', () => {
       );
     }
     const { send, sent } = mail();
-    const out = await submitRsvp(db, view, generation, null, { name: 'Real Guest', status: 'attending', partySize: '1', note: '', email: '' }, NOW);
+    const out = await submitRsvp(db, view, generation, null, { name: 'Real Guest', status: 'attending', partySize: '1', note: '', email: '' }, NOW, ENV);
     if (out.result !== 'saved') throw new Error('rsvp failed');
     await notifyHostOfRsvp(db, view, out.guest, out.prevStatus, send, NOW);
     expect(sent.length).toBe(0);
@@ -272,23 +274,23 @@ describe('invitations and reminders', () => {
     await issueInvite(db, circleId, host.id, eventId, false);
     const { send, sent } = mail();
     const many = Array.from({ length: 60 }, (_, i) => `g${i}@example.test`).join('\n');
-    const batch = await addGuestsByEmail(db, circleId, host.id, eventId, many, 'https://x', send, NOW);
+    const batch = await addGuestsByEmail(db, circleId, host.id, eventId, many, 'https://x', send, NOW, ENV);
     expect(batch?.sent.length).toBe(GUEST_LIMITS.emailsPerInviteBatch);
-    const again = await addGuestsByEmail(db, circleId, host.id, eventId, 'g0@example.test', 'https://x', send, NOW);
+    const again = await addGuestsByEmail(db, circleId, host.id, eventId, 'g0@example.test', 'https://x', send, NOW, ENV);
     expect(again?.sent.length).toBe(0);
     expect(again?.skipped).toContain('g0@example.test');
     sent.length = 0;
-    const rem = await remindGuests(db, circleId, host.id, eventId, 'https://x', send, NOW);
+    const rem = await remindGuests(db, circleId, host.id, eventId, 'https://x', send, NOW, ENV);
     expect(rem?.sent).toBe(GUEST_LIMITS.emailsPerInviteBatch);
     expect(sent.every((m) => m.subject.includes('reminder'))).toBe(true);
-    const rem2 = await remindGuests(db, circleId, host.id, eventId, 'https://x', send, new Date(NOW.getTime() + 60_000));
+    const rem2 = await remindGuests(db, circleId, host.id, eventId, 'https://x', send, new Date(NOW.getTime() + 60_000), ENV);
     expect(rem2?.sent).toBe(0); // 24h cooldown
   });
 
   it('add-guests without an invite link reports no-invite and sends nothing', async () => {
     const { host, circleId, eventId } = await celebration();
     const { send, sent } = mail();
-    const r = await addGuestsByEmail(db, circleId, host.id, eventId, 'a@example.test', 'https://x', send, NOW);
+    const r = await addGuestsByEmail(db, circleId, host.id, eventId, 'a@example.test', 'https://x', send, NOW, ENV);
     expect(r?.skipped).toContain('no-invite');
     expect(sent.length).toBe(0);
   });
@@ -297,22 +299,61 @@ describe('invitations and reminders', () => {
     const { host, circleId, eventId } = await celebration();
     await issueInvite(db, circleId, host.id, eventId, false);
     const good = mail();
-    await addGuestsByEmail(db, circleId, host.id, eventId, 'pat@example.test', 'https://x', good.send, NOW);
+    await addGuestsByEmail(db, circleId, host.id, eventId, 'pat@example.test', 'https://x', good.send, NOW, ENV);
     const personal = /\/family\/rsvp\/g\/([0-9a-f]{64})\//.exec(good.sent[0].text)?.[1];
     expect(personal).toBeTruthy();
     const failing = async () => { throw new Error('mailer down'); };
-    const r = await remindGuests(db, circleId, host.id, eventId, 'https://x', failing, NOW);
+    const r = await remindGuests(db, circleId, host.id, eventId, 'https://x', failing, NOW, ENV);
     expect(r?.failed).toBe(1);
     expect(r?.sent).toBe(0);
     // Pat's original invitation link still works — nothing was rotated away.
     expect((await guestByToken(db, personal!))?.guest.email).toBe('pat@example.test');
-    // And a later successful reminder DOES rotate: old link dies, new link works.
+    // And a later successful reminder carries the SAME link (owner fix, Dec 1,
+    // 2026): reminders never rotate a personal link, so the invitation a guest is
+    // holding can never be killed by a reminder landing after it.
     const ok = mail();
-    const r2 = await remindGuests(db, circleId, host.id, eventId, 'https://x', ok.send, new Date(NOW.getTime() + 60_000));
+    const r2 = await remindGuests(db, circleId, host.id, eventId, 'https://x', ok.send, new Date(NOW.getTime() + 60_000), ENV);
     expect(r2?.sent).toBe(1);
+    const carried = /\/family\/rsvp\/g\/([0-9a-f]{64})\//.exec(ok.sent[0].text)?.[1];
+    expect(carried).toBe(personal);
+    expect((await guestByToken(db, personal!))?.guest.email).toBe('pat@example.test');
+  });
+
+  it('manual + automatic reminders keep the invitation link alive; regenerate and revoke still retire it', async () => {
+    const soon = { startsAt: new Date('2026-12-03T15:00:00Z'), endsAt: new Date('2026-12-03T18:00:00Z'), autoRemind: true };
+    const { host, circleId, eventId } = await celebration(soon);
+    await issueInvite(db, circleId, host.id, eventId, false);
+    const inv = mail();
+    await addGuestsByEmail(db, circleId, host.id, eventId, 'kim@example.test', 'https://x', inv.send, NOW, ENV);
+    const personal = /\/family\/rsvp\/g\/([0-9a-f]{64})\//.exec(inv.sent[0].text)?.[1];
+    expect(personal).toBeTruthy();
+    // Manual reminder: same link in the mail, invitation link still resolves.
+    const manual = mail();
+    const rm = await remindGuests(db, circleId, host.id, eventId, 'https://x', manual.send, NOW, ENV);
+    expect(rm?.sent).toBe(1);
+    expect(/\/family\/rsvp\/g\/([0-9a-f]{64})\//.exec(manual.sent[0].text)?.[1]).toBe(personal);
+    expect((await guestByToken(db, personal!))?.guest.email).toBe('kim@example.test');
+    // Automatic reminder a day later (cooldown over, event inside the 3-day window):
+    // still the same link.
+    const later = new Date(NOW.getTime() + 25 * 60 * 60 * 1000);
+    const auto = mail();
+    const rj = await runHubRsvpReminders(db, later, auto.send, { env: ENV, dbNow: async () => later });
+    expect(rj.sent).toBe(1);
+    expect(/\/family\/rsvp\/g\/([0-9a-f]{64})\//.exec(auto.sent[0].text)?.[1]).toBe(personal);
+    expect((await guestByToken(db, personal!))?.guest.email).toBe('kim@example.test');
+    // Regenerating the invite is the one host action that retires personal links…
+    await issueInvite(db, circleId, host.id, eventId, true);
     expect(await guestByToken(db, personal!)).toBeNull();
-    const fresh = /\/family\/rsvp\/g\/([0-9a-f]{64})\//.exec(ok.sent[0].text)?.[1];
-    expect((await guestByToken(db, fresh!))?.guest.email).toBe('pat@example.test');
+    // …and a re-invitation under the new generation derives a NEW link that works.
+    const reinv = mail();
+    await addGuestsByEmail(db, circleId, host.id, eventId, 'kim@example.test', 'https://x', reinv.send, later, ENV);
+    const fresh = /\/family\/rsvp\/g\/([0-9a-f]{64})\//.exec(reinv.sent[0].text)?.[1];
+    expect(fresh).toBeTruthy();
+    expect(fresh).not.toBe(personal);
+    expect((await guestByToken(db, fresh!))?.guest.email).toBe('kim@example.test');
+    // Revoking kills even that.
+    expect(await revokeInvite(db, circleId, host.id, eventId)).toBe(true);
+    expect(await guestByToken(db, fresh!)).toBeNull();
   });
 
   it('the per-account daily invitation budget stops relay batches (M2)', async () => {
@@ -326,7 +367,7 @@ describe('invitations and reminders', () => {
     }
     const { send, sent } = mail();
     await issueInvite(db, circleId, host.id, eventId, false);
-    const r = await addGuestsByEmail(db, circleId, host.id, eventId, 'fresh@example.test', 'https://x', send, NOW);
+    const r = await addGuestsByEmail(db, circleId, host.id, eventId, 'fresh@example.test', 'https://x', send, NOW, ENV);
     expect(r?.skipped).toContain('daily-cap');
     expect(sent.length).toBe(0);
   });
@@ -336,7 +377,7 @@ describe('invitations and reminders', () => {
     const inv = await issueInvite(db, circleId, host.id, eventId, false);
     expect(await guestEventView(db, inv!.token, NOW)).not.toBeNull();
     const { send, sent } = mail();
-    await addGuestsByEmail(db, circleId, host.id, eventId, 'sam@example.test', 'https://x', send, NOW);
+    await addGuestsByEmail(db, circleId, host.id, eventId, 'sam@example.test', 'https://x', send, NOW, ENV);
     const personal = /\/family\/rsvp\/g\/([0-9a-f]{64})\//.exec(sent[0].text)?.[1];
     expect((await guestByToken(db, personal!))?.guest.email).toBe('sam@example.test');
     const ok = await updateEvent(db, circleId, host.id, eventId, celebInput({ celebrationType: null, guestNote: null, autoRemind: false }));
@@ -383,14 +424,14 @@ describe('automatic reminder job', () => {
     const { send, sent } = mail();
     for (const s of [on, off, far]) {
       await issueInvite(db, s.circleId, s.host.id, s.eventId, false);
-      await addGuestsByEmail(db, s.circleId, s.host.id, s.eventId, `guest-${s.eventId.slice(0, 6)}@example.test`, 'https://x', send, NOW);
+      await addGuestsByEmail(db, s.circleId, s.host.id, s.eventId, `guest-${s.eventId.slice(0, 6)}@example.test`, 'https://x', send, NOW, ENV);
     }
     sent.length = 0;
-    const r = await runHubRsvpReminders(db, NOW, send, { env: {}, dbNow: async () => NOW });
+    const r = await runHubRsvpReminders(db, NOW, send, { env: ENV, dbNow: async () => NOW });
     expect(r.events).toBe(1);
     expect(r.sent).toBe(1);
     expect(sent[0].subject).toContain('reminder');
-    const r2 = await runHubRsvpReminders(db, NOW, send, { env: {}, dbNow: async () => NOW });
+    const r2 = await runHubRsvpReminders(db, NOW, send, { env: ENV, dbNow: async () => NOW });
     expect(r2.events).toBe(0); // claimed by the first run — never twice
   });
 });

@@ -56,14 +56,14 @@ export const guestsActRequest = (request: Request, d: CelebDeps, circleId: strin
       return page((await revokeInvite(d.db, circleId, ctx.account.id, eventId)) ? 'invite-revoked' : 'no');
     }
     if (action === 'add-guests') {
-      const r = await addGuestsByEmail(d.db, circleId, ctx.account.id, eventId, form.get('emails'), linkBase(d.env), send, d.now);
+      const r = await addGuestsByEmail(d.db, circleId, ctx.account.id, eventId, form.get('emails'), linkBase(d.env), send, d.now, d.env);
       if (!r) return page('no');
       if (r.skipped.includes('no-invite')) return page('guests-no-invite');
       if (r.sent.length === 0 && r.skipped.includes('daily-cap')) return page('guests-capped');
       return page(r.sent.length > 0 ? 'guests-sent' : r.failed.length > 0 ? 'guests-failed' : 'guests-none');
     }
     if (action === 'remind') {
-      const r = await remindGuests(d.db, circleId, ctx.account.id, eventId, linkBase(d.env), send, d.now);
+      const r = await remindGuests(d.db, circleId, ctx.account.id, eventId, linkBase(d.env), send, d.now, d.env);
       if (!r) return page('no');
       return page(r.sent > 0 ? 'remind-sent' : 'remind-none');
     }
@@ -126,7 +126,11 @@ async function storeUploadedPhoto(
   let stored;
   try {
     stored = await storePhoto(hubMediaDir(d.env), new Uint8Array(await file.arrayBuffer()));
-  } catch {
+  } catch (err) {
+    // The client only ever sees the friendly 'photo-no' outcome, but the real cause
+    // (an unwritable media directory, a sharp failure) must reach the server log —
+    // without this line the Dec 1 staging failure was undiagnosable from outside.
+    console.error('celebration photo store failed:', (err as Error).message);
     return 'no';
   }
   // The credential is re-checked after the (slow) decode: an invite revoked or
@@ -174,7 +178,7 @@ export const respondSharedRequest = (request: Request, d: CelebDeps, token: stri
     const bound = cookieToken ? await guestByCookieToken(d.db, resolved.view.eventId, cookieToken) : null;
     const outcome = await submitRsvp(d.db, resolved.view, resolved.generation, bound?.id ?? null, {
       name: form.get('name'), status: form.get('status'), partySize: form.get('party_size'), note: form.get('note'), email: form.get('email'),
-    }, d.now);
+    }, d.now, d.env);
     const base = `/family/rsvp/${token}/`;
     if (outcome.result !== 'saved') return rsvpBack(base, outcome.result);
     await notifyHostOfRsvp(d.db, resolved.view, outcome.guest, outcome.prevStatus, send, d.now);
@@ -196,7 +200,7 @@ export const respondPersonalRequest = (request: Request, d: CelebDeps, guestToke
     if (!resolved) return new Response('Not found', { status: 404 });
     const outcome = await submitRsvp(d.db, resolved.view, resolved.generation, resolved.guest.id, {
       name: form.get('name'), status: form.get('status'), partySize: form.get('party_size'), note: form.get('note'), email: form.get('email'),
-    }, d.now);
+    }, d.now, d.env);
     const base = `/family/rsvp/g/${guestToken}/`;
     if (outcome.result !== 'saved') return rsvpBack(base, outcome.result);
     await notifyHostOfRsvp(d.db, resolved.view, outcome.guest, outcome.prevStatus, send, d.now);
