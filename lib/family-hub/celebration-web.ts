@@ -17,9 +17,9 @@ import { sendEmail } from '@/lib/email';
 import type { EnvLike } from '@/lib/env';
 import { asAdult, f, type HubDeps } from './web';
 import {
-  addGuestsByEmail, addPhotoRecord, deletePhotoRecord, getCelebration, getInviteState, guestByCookieToken, guestByToken,
+  addGuestsByEmail, addPhotoRecord, countPhotos, deletePhotoRecord, getCelebration, getInviteState, guestByCookieToken, guestByToken,
   issueInvite, notifyHostOfRsvp, remindGuests, resolveInviteFull, revokeInvite,
-  setPhotoHidden, submitRsvp,
+  setPhotoHidden, submitRsvp, GUEST_LIMITS,
 } from './celebrations';
 import { deletePhoto, hubMediaDir, storePhoto, MAX_PHOTO_BYTES } from './photos';
 
@@ -59,6 +59,7 @@ export const guestsActRequest = (request: Request, d: CelebDeps, circleId: strin
       const r = await addGuestsByEmail(d.db, circleId, ctx.account.id, eventId, form.get('emails'), linkBase(d.env), send, d.now);
       if (!r) return page('no');
       if (r.skipped.includes('no-invite')) return page('guests-no-invite');
+      if (r.sent.length === 0 && r.skipped.includes('daily-cap')) return page('guests-capped');
       return page(r.sent.length > 0 ? 'guests-sent' : r.failed.length > 0 ? 'guests-failed' : 'guests-none');
     }
     if (action === 'remind') {
@@ -79,7 +80,16 @@ export const guestsActRequest = (request: Request, d: CelebDeps, circleId: strin
     return page('no');
   });
 
-// Multipart variant of asAdult for the two upload endpoints.
+// Multipart variant of asAdult for the two upload endpoints. The size gate runs
+// BEFORE formData() buffers anything: a request with no usable Content-Length, or
+// one declaring more than the photo cap plus form slack, is refused outright
+// (review finding M3 — a chunked body would otherwise be buffered whole before
+// any cap could fire; browsers always send Content-Length for form posts).
+function declaredSizeOk(request: Request): boolean {
+  const declared = Number(request.headers.get('content-length'));
+  return Number.isFinite(declared) && declared > 0 && declared <= MAX_PHOTO_BYTES + 65536;
+}
+
 async function asAdultUpload(
   request: Request,
   d: CelebDeps,
@@ -87,8 +97,7 @@ async function asAdultUpload(
 ): Promise<Response> {
   if (!familyHubEnabled()) return new Response('Not found', { status: 404 });
   if (!sameOrigin(request)) return forbidden();
-  const declared = Number(request.headers.get('content-length'));
-  if (Number.isFinite(declared) && declared > MAX_PHOTO_BYTES + 65536) return forbidden();
+  if (!declaredSizeOk(request)) return forbidden();
   const ctx = await getContext(d.db, readCookie(request, ACCOUNT_COOKIE), d.now);
   if (!ctx) return seeOther('/account/sign-in/');
   const adult = requireAdultContext(ctx);
@@ -107,13 +116,23 @@ async function storeUploadedPhoto(
   eventId: string,
   form: FormData,
   uploader: { userId: string | null; guestId: string | null; label: string },
+  recheck?: () => Promise<boolean>,
 ): Promise<'added' | 'full' | 'no'> {
   const file = form.get('photo');
   if (!(file instanceof File) || file.size === 0 || file.size > MAX_PHOTO_BYTES) return 'no';
+  // A full album is refused before any decoding work happens (the locked re-check
+  // inside addPhotoRecord remains the race-safe enforcement).
+  if ((await countPhotos(d.db, eventId)) >= GUEST_LIMITS.photosPerEvent) return 'full';
   let stored;
   try {
     stored = await storePhoto(hubMediaDir(d.env), new Uint8Array(await file.arrayBuffer()));
   } catch {
+    return 'no';
+  }
+  // The credential is re-checked after the (slow) decode: an invite revoked or
+  // regenerated while the upload was in flight must not land a photo (finding L2).
+  if (recheck && !(await recheck())) {
+    await deletePhoto(hubMediaDir(d.env), stored.photoId);
     return 'no';
   }
   const r = await addPhotoRecord(d.db, eventId, { photoId: stored.photoId, width: stored.width, height: stored.height, ...uploader });
@@ -128,7 +147,10 @@ export const hostPhotoUploadRequest = (request: Request, d: CelebDeps, circleId:
   asAdultUpload(request, d, async (ctx, form) => {
     const celebration = await getCelebration(d.db, circleId, ctx.account.id, eventId);
     if (!celebration) return guestsBack(circleId, eventId, 'no');
-    const r = await storeUploadedPhoto(d, eventId, form, { userId: ctx.account.id, guestId: null, label: ctx.account.email });
+    // The uploader label is guest-visible on the album, so it is NEVER the account
+    // email (review finding H1) — just "Host".
+    const r = await storeUploadedPhoto(d, eventId, form, { userId: ctx.account.id, guestId: null, label: 'Host' },
+      async () => !!(await getCelebration(d.db, circleId, ctx.account.id, eventId)));
     return guestsBack(circleId, eventId, r === 'added' ? 'photo-added' : r === 'full' ? 'photo-full' : 'photo-no');
   });
 
@@ -155,7 +177,7 @@ export const respondSharedRequest = (request: Request, d: CelebDeps, token: stri
     }, d.now);
     const base = `/family/rsvp/${token}/`;
     if (outcome.result !== 'saved') return rsvpBack(base, outcome.result);
-    await notifyHostOfRsvp(d.db, resolved.view, outcome.guest, send);
+    await notifyHostOfRsvp(d.db, resolved.view, outcome.guest, outcome.prevStatus, send, d.now);
     // A freshly minted personal token rides in the fragment (shown once by the page's
     // island as the guest's keep-this-link) and in the binding cookie.
     const headers: Record<string, string> = {
@@ -177,7 +199,7 @@ export const respondPersonalRequest = (request: Request, d: CelebDeps, guestToke
     }, d.now);
     const base = `/family/rsvp/g/${guestToken}/`;
     if (outcome.result !== 'saved') return rsvpBack(base, outcome.result);
-    await notifyHostOfRsvp(d.db, resolved.view, outcome.guest, send);
+    await notifyHostOfRsvp(d.db, resolved.view, outcome.guest, outcome.prevStatus, send, d.now);
     return rsvpBack(base, 'saved', guestCookie(guestToken));
   })();
 
@@ -185,8 +207,7 @@ export const guestPhotoUploadRequest = (request: Request, d: CelebDeps, token: s
   (async () => {
     if (!familyHubEnabled()) return new Response('Not found', { status: 404 });
     if (!sameOrigin(request)) return forbidden();
-    const declared = Number(request.headers.get('content-length'));
-    if (Number.isFinite(declared) && declared > MAX_PHOTO_BYTES + 65536) return forbidden();
+    if (!declaredSizeOk(request)) return forbidden();
     let form: FormData;
     try {
       form = await request.formData();
@@ -196,7 +217,8 @@ export const guestPhotoUploadRequest = (request: Request, d: CelebDeps, token: s
     if (personal) {
       const resolved = await guestByToken(d.db, token);
       if (!resolved) return new Response('Not found', { status: 404 });
-      const r = await storeUploadedPhoto(d, resolved.view.eventId, form, { userId: null, guestId: resolved.guest.id, label: resolved.guest.name });
+      const r = await storeUploadedPhoto(d, resolved.view.eventId, form, { userId: null, guestId: resolved.guest.id, label: resolved.guest.name },
+        async () => !!(await guestByToken(d.db, token)));
       return rsvpBack(`/family/rsvp/g/${token}/`, r === 'added' ? 'photo-added' : r === 'full' ? 'photo-full' : 'photo-no');
     }
     const resolved = await resolveInviteFull(d.db, token, d.now);
@@ -206,6 +228,7 @@ export const guestPhotoUploadRequest = (request: Request, d: CelebDeps, token: s
     const typed = form.get('name');
     const label = bound?.name ?? (typeof typed === 'string' ? typed.trim().slice(0, 60) : '');
     if (!label) return rsvpBack(`/family/rsvp/${token}/`, 'photo-no');
-    const r = await storeUploadedPhoto(d, resolved.view.eventId, form, { userId: null, guestId: bound?.id ?? null, label });
+    const r = await storeUploadedPhoto(d, resolved.view.eventId, form, { userId: null, guestId: bound?.id ?? null, label },
+      async () => !!(await resolveInviteFull(d.db, token, d.now)));
     return rsvpBack(`/family/rsvp/${token}/`, r === 'added' ? 'photo-added' : r === 'full' ? 'photo-full' : 'photo-no');
   })();

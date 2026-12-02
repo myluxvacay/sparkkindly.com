@@ -36,6 +36,7 @@ export type SendFn = (m: EmailMessage) => Promise<unknown>;
 export const GUEST_LIMITS = {
   guestsPerEvent: 200,
   emailsPerInviteBatch: 50,
+  invitesPerAccountPerDay: 200,
   remindersPerAction: 100,
   reminderCooldownMs: 24 * 60 * 60 * 1000,
   photosPerEvent: 50,
@@ -208,7 +209,7 @@ async function viewOf(db: Queryable, eventId: string, now: Date): Promise<GuestE
 type GuestRow = {
   id: string; event_id: string; name: string; email: string | null; status: GuestStatus;
   party_size: number | null; note: string | null; guest_token_hash: string | null; generation: number;
-  invited_at: string | null; responded_at: string | null; reminded_at: string | null;
+  invited_at: string | null; responded_at: string | null; reminded_at: string | null; host_notified_at: string | null;
 };
 
 const guestOf = (x: GuestRow): Guest => ({
@@ -224,7 +225,7 @@ const guestOf = (x: GuestRow): Guest => ({
   remindedAt: x.reminded_at ? new Date(x.reminded_at) : null,
 });
 
-const GUEST_COLS = 'id, event_id, name, email, status, party_size, note, guest_token_hash, generation, invited_at, responded_at, reminded_at';
+const GUEST_COLS = 'id, event_id, name, email, status, party_size, note, guest_token_hash, generation, invited_at, responded_at, reminded_at, host_notified_at';
 // Qualified variant for the queries that JOIN hub_event_invites (both tables carry id/event_id).
 const GUEST_COLS_Q = GUEST_COLS.split(', ').map((c) => `hub_event_guests.${c}`).join(', ');
 
@@ -261,7 +262,7 @@ export async function guestByCookieToken(db: Queryable, eventId: string, guestTo
 
 export type RsvpInput = { name: unknown; status: unknown; partySize: unknown; note: unknown; email?: unknown };
 export type RsvpOutcome =
-  | { result: 'saved'; guest: Guest; guestToken: string; isNew: boolean }
+  | { result: 'saved'; guest: Guest; guestToken: string; isNew: boolean; prevStatus: GuestStatus }
   | { result: 'name-taken' | 'invalid' | 'full' };
 
 const parseAnswer = (input: RsvpInput): { name: string; status: AnswerStatus; partySize: number | null; note: string | null; email: string | null } | null => {
@@ -295,26 +296,32 @@ export async function submitRsvp(db: Db, view: GuestEventView, generation: numbe
     const inv = await tx.query<{ generation: number }>('SELECT generation FROM hub_event_invites WHERE event_id = $1 FOR UPDATE', [view.eventId]);
     if (!inv.rows[0] || inv.rows[0].generation !== generation) return { result: 'invalid' as const };
 
-    const save = async (row: GuestRow, isNew: boolean): Promise<RsvpOutcome> => {
-      // Mint a token when the row has none — and also when the guest arrived WITHOUT
-      // proving a token (a name claim): the stored token is hash-only, so a fresh one
-      // is the only way to bind this browser and hand them a personal link. A guest
-      // who arrived BY token keeps theirs (the link in their email still works).
-      const token = !row.guest_token_hash || !identityGuestId ? newToken() : null;
+    // How the row was reached decides what may change (review finding M1):
+    // - 'identity' (personal token / binding cookie proved this guest): full update,
+    //   and their token is kept — the link in their email keeps working.
+    // - 'claim' (a name or email typed on the shared page matched an UNANSWERED row):
+    //   the answer is recorded, but the row's token is NEVER rotated (the real
+    //   invitee's emailed link must survive a stranger answering first), no personal
+    //   link is handed to the claimant, an existing email is never overwritten, and
+    //   the name is only filled in while it is still the placeholder (name = email).
+    // A token is minted only for a row that has none.
+    const save = async (row: GuestRow, isNew: boolean, mode: 'identity' | 'claim'): Promise<RsvpOutcome> => {
+      const token = !row.guest_token_hash && mode === 'identity' ? newToken() : null;
+      const name = mode === 'claim' && row.email !== null && row.name !== row.email ? row.name : a.name;
       const r = await tx.query<GuestRow>(
         `UPDATE hub_event_guests SET name = $2, status = $3, party_size = $4, note = $5,
-           email = COALESCE($6, email), responded_at = $7, updated_at = $7,
+           email = $6, responded_at = $7, updated_at = $7,
            guest_token_hash = $8, generation = $9
          WHERE id = $1 RETURNING ${GUEST_COLS}`,
-        [row.id, a.name, a.status, a.partySize, a.note, a.email, now.toISOString(), token ? hash(token) : row.guest_token_hash, generation],
+        [row.id, name, a.status, a.partySize, a.note, row.email ?? a.email, now.toISOString(), token ? hash(token) : row.guest_token_hash, generation],
       );
       const guest = guestOf(r.rows[0]);
-      return { result: 'saved' as const, guest, guestToken: token ?? '', isNew };
+      return { result: 'saved' as const, guest, guestToken: token ?? '', isNew, prevStatus: row.status };
     };
 
     if (identityGuestId && isUuid(identityGuestId)) {
       const r = await tx.query<GuestRow>(`SELECT ${GUEST_COLS} FROM hub_event_guests WHERE id = $1 AND event_id = $2`, [identityGuestId, view.eventId]);
-      if (r.rows[0]) return save(r.rows[0], false);
+      if (r.rows[0]) return save(r.rows[0], false, 'identity');
     }
     const byName = await tx.query<GuestRow>(
       `SELECT ${GUEST_COLS} FROM hub_event_guests WHERE event_id = $1 AND lower(name) = lower($2) ORDER BY created_at LIMIT 1`,
@@ -322,14 +329,18 @@ export async function submitRsvp(db: Db, view: GuestEventView, generation: numbe
     );
     const existing = byName.rows[0];
     if (existing) {
-      if (existing.status !== 'invited') return { result: 'name-taken' as const };
-      return save(existing, false);
+      // A name alone may claim only a row nobody was emailed about (no email, no
+      // personal link). An emailed guest's row is reached by email match or by their
+      // own link — never by a typed name.
+      const claimable = existing.status === 'invited' && existing.email === null && existing.guest_token_hash === null;
+      if (!claimable) return { result: 'name-taken' as const };
+      return save(existing, false, 'claim');
     }
     if (a.email) {
       const byEmail = await tx.query<GuestRow>(`SELECT ${GUEST_COLS} FROM hub_event_guests WHERE event_id = $1 AND email = $2`, [view.eventId, a.email]);
       if (byEmail.rows[0]) {
         if (byEmail.rows[0].status !== 'invited') return { result: 'name-taken' as const };
-        return save(byEmail.rows[0], false);
+        return save(byEmail.rows[0], false, 'claim');
       }
     }
     const count = await tx.query<{ n: number }>('SELECT count(*)::int AS n FROM hub_event_guests WHERE event_id = $1', [view.eventId]);
@@ -340,13 +351,27 @@ export async function submitRsvp(db: Db, view: GuestEventView, generation: numbe
        VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9) RETURNING ${GUEST_COLS}`,
       [view.eventId, a.name, a.email, hash(token), generation, a.status, a.partySize, a.note, now.toISOString()],
     );
-    return { result: 'saved' as const, guest: guestOf(ins.rows[0]), guestToken: token, isNew: true };
+    return { result: 'saved' as const, guest: guestOf(ins.rows[0]), guestToken: token, isNew: true, prevStatus: 'invited' as const };
   });
 }
 
 // The host hears about every answer and every change of mind, immediately. Best-effort:
 // a mail failure is logged (never the address) and the RSVP stands.
-export async function notifyHostOfRsvp(db: Queryable, view: GuestEventView, guest: Guest, send: SendFn): Promise<void> {
+// The host hears about a guest's FIRST answer and about actual answer changes —
+// never about note/party-size-only edits — and at most once an hour per guest
+// (review finding H2: an unconditional email per save let any shared-link holder
+// flood the host's inbox and burn the mail quota). The cooldown is claimed with a
+// conditional UPDATE before composing, so concurrent saves can't both send.
+const HOST_NOTIFY_COOLDOWN_MS = 60 * 60 * 1000;
+export async function notifyHostOfRsvp(db: Db, view: GuestEventView, guest: Guest, prevStatus: GuestStatus, send: SendFn, now: Date): Promise<void> {
+  const meaningful = prevStatus === 'invited' || prevStatus !== guest.status;
+  if (!meaningful) return;
+  const claim = await db.query(
+    `UPDATE hub_event_guests SET host_notified_at = $2 WHERE id = $1
+     AND (host_notified_at IS NULL OR host_notified_at <= $3) RETURNING id`,
+    [guest.id, now.toISOString(), new Date(now.getTime() - HOST_NOTIFY_COOLDOWN_MS).toISOString()],
+  );
+  if (claim.rowCount !== 1) return;
   const to = await hostEmail(db, view.hostUserId);
   if (!to) return;
   const answer = guest.status === 'attending' ? `Attending — party of ${guest.partySize}` : guest.status === 'maybe' ? `Maybe — party of ${guest.partySize}` : "Can't make it";
@@ -433,6 +458,16 @@ export async function addGuestsByEmail(
   if (!inv.rows[0]) return { sent: [], skipped: ['no-invite'], failed: [] };
   const generation = inv.rows[0].generation;
 
+  // Per-account daily invitation budget (review finding M2: a per-batch cap alone
+  // lets any account relay mail to unlimited third parties, batch after batch).
+  const dayStart = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate()));
+  const sentToday = await db.query<{ n: number }>(
+    `SELECT count(*)::int AS n FROM hub_event_guests g JOIN hub_events e ON e.id = g.event_id
+     WHERE e.created_by = $1 AND g.invited_at >= $2`,
+    [userId, dayStart.toISOString()],
+  );
+  let dailyLeft = GUEST_LIMITS.invitesPerAccountPerDay - (sentToday.rows[0]?.n ?? 0);
+
   const parts = typeof rawList === 'string' ? rawList.split(/[\s,;]+/).filter(Boolean) : [];
   const result: InviteBatchResult = { sent: [], skipped: [], failed: [] };
   const seen = new Set<string>();
@@ -443,6 +478,11 @@ export async function addGuestsByEmail(
       continue;
     }
     seen.add(email);
+    if (dailyLeft <= 0) {
+      if (!result.skipped.includes('daily-cap')) result.skipped.push('daily-cap');
+      result.skipped.push(email);
+      continue;
+    }
     const existing = await db.query<GuestRow>(`SELECT ${GUEST_COLS} FROM hub_event_guests WHERE event_id = $1 AND email = $2`, [eventId, email]);
     const row = existing.rows[0];
     if (row && row.invited_at && row.generation === generation) {
@@ -456,17 +496,27 @@ export async function addGuestsByEmail(
     }
     const token = newToken();
     let guestId: string;
-    if (row) {
-      guestId = row.id;
-      await db.query('UPDATE hub_event_guests SET guest_token_hash = $2, generation = $3, updated_at = $4 WHERE id = $1', [
-        guestId, hash(token), generation, now.toISOString(),
-      ]);
-    } else {
-      const ins = await db.query<{ id: string }>(
-        'INSERT INTO hub_event_guests (event_id, name, email, guest_token_hash, generation) VALUES ($1, $2, $3, $4, $5) RETURNING id',
-        [eventId, email, email, hash(token), generation],
-      );
-      guestId = ins.rows[0].id;
+    try {
+      if (row) {
+        guestId = row.id;
+        await db.query('UPDATE hub_event_guests SET guest_token_hash = $2, generation = $3, updated_at = $4 WHERE id = $1', [
+          guestId, hash(token), generation, now.toISOString(),
+        ]);
+      } else {
+        const ins = await db.query<{ id: string }>(
+          'INSERT INTO hub_event_guests (event_id, name, email, guest_token_hash, generation) VALUES ($1, $2, $3, $4, $5) RETURNING id',
+          [eventId, email, email, hash(token), generation],
+        );
+        guestId = ins.rows[0].id;
+      }
+    } catch (err) {
+      // A concurrent batch won the race for this address (unique index): the guest
+      // exists now — count it as skipped rather than failing the whole request.
+      if ((err as { code?: string }).code === '23505') {
+        result.skipped.push(email);
+        continue;
+      }
+      throw err;
     }
     try {
       await send({
@@ -476,6 +526,7 @@ export async function addGuestsByEmail(
       });
       await db.query('UPDATE hub_event_guests SET invited_at = $2, updated_at = $2 WHERE id = $1', [guestId, now.toISOString()]);
       result.sent.push(email);
+      dailyLeft--;
     } catch {
       result.failed.push(email);
     }
@@ -525,10 +576,18 @@ export async function remindNonResponders(
   );
   const result = { sent: 0, skipped: 0, failed: 0 };
   for (const row of due.rows) {
+    // Claim the guest atomically BEFORE sending (review finding L1: two reminder
+    // paths racing — host button vs worker — must not both mail the same guest).
+    const claim = await db.query(
+      `UPDATE hub_event_guests SET reminded_at = $2, updated_at = $2 WHERE id = $1
+       AND (reminded_at IS NULL OR reminded_at < $3) RETURNING id`,
+      [row.id, now.toISOString(), new Date(now.getTime() - GUEST_LIMITS.reminderCooldownMs).toISOString()],
+    );
+    if (claim.rowCount !== 1) {
+      result.skipped++;
+      continue;
+    }
     const token = newToken();
-    await db.query('UPDATE hub_event_guests SET guest_token_hash = $2, generation = $3, updated_at = $4 WHERE id = $1', [
-      row.id, hash(token), generation, now.toISOString(),
-    ]);
     try {
       await send({
         to: row.email!,
@@ -542,9 +601,16 @@ export async function remindNonResponders(
           `Let us know if you can make it: ${base}/family/rsvp/g/${token}/`,
         ].join('\n'),
       });
-      await db.query('UPDATE hub_event_guests SET reminded_at = $2, updated_at = $2 WHERE id = $1', [row.id, now.toISOString()]);
+      // The fresh token is persisted ONLY once the mail is on its way (review
+      // finding M4: rotating before the send meant a mail outage silently killed
+      // every reminded guest's only working link).
+      await db.query('UPDATE hub_event_guests SET guest_token_hash = $2, generation = $3 WHERE id = $1', [
+        row.id, hash(token), generation,
+      ]);
       result.sent++;
     } catch {
+      // Send failed: release the claim and leave the guest's existing link untouched.
+      await db.query('UPDATE hub_event_guests SET reminded_at = $2 WHERE id = $1', [row.id, row.reminded_at]);
       result.failed++;
     }
   }
@@ -569,6 +635,15 @@ const photoOf = (x: PhotoRow): Photo => ({
   hidden: x.hidden, createdAt: new Date(x.created_at), uploadedByGuest: x.uploaded_by_guest_id !== null,
 });
 const PHOTO_COLS = 'id, uploader_label, width, height, hidden, created_at, uploaded_by_guest_id';
+
+// How many photos an event's album already holds (hidden included — the cap is a
+// storage control). The upload handlers check this BEFORE decoding anything, so a
+// full album costs no sharp work; addPhotoRecord re-checks it under the event-row
+// lock, which is the race-safe enforcement.
+export async function countPhotos(db: Queryable, eventId: string): Promise<number> {
+  const r = await db.query<{ n: number }>('SELECT count(*)::int AS n FROM hub_event_photos WHERE event_id = $1', [eventId]);
+  return r.rows[0]?.n ?? 0;
+}
 
 // Insert the record for an already-stored file. The event row is locked so two
 // uploads racing at 49 photos cannot both pass: the loser is told 'full' and its

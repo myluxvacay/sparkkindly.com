@@ -370,8 +370,12 @@ export async function updateEvent(db: Db, circleId: string, actorId: string, eve
   if (!isUuid(eventId) || !(await memberRole(db, circleId, actorId))) return false;
   const p = parseEvent(input);
   if (!p) return false;
-  const before = await db.query<{ run_status: string | null }>('SELECT run_status FROM hub_events WHERE circle_id = $1 AND id = $2', [circleId, eventId]);
+  const before = await db.query<{ run_status: string | null; celebration_type: string | null }>(
+    'SELECT run_status, celebration_type FROM hub_events WHERE circle_id = $1 AND id = $2',
+    [circleId, eventId],
+  );
   const wasUncovered = before.rows[0]?.run_status === 'uncovered';
+  const wasCelebration = before.rows[0]?.celebration_type != null;
   const ok = await db.transaction(async (tx) => {
     if (!(await validatePeople(tx, circleId, p))) return false;
     const r = await tx.query(
@@ -388,6 +392,13 @@ export async function updateEvent(db: Db, circleId: string, actorId: string, eve
       ],
     );
     if (r.rowCount !== 1) return false;
+    // Turning a celebration back into a plain event retires its invite link for
+    // good (Phase 2.8 review finding L5): guest rows and photos stay on record,
+    // unreachable, and re-celebrating later starts with a fresh link — a host who
+    // "removed" the celebration is never surprised by the old link reviving.
+    if (wasCelebration && !p.celebrationType) {
+      await tx.query('DELETE FROM hub_event_invites WHERE event_id = $1', [eventId]);
+    }
     await writeParticipants(tx, eventId, p);
     return true;
   });
