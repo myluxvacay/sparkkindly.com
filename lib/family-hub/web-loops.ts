@@ -6,8 +6,9 @@ import { asAdult, back, f, type HubDeps } from './web';
 import {
   addGroceryItem, adjustPoints, createChore, createFavourite, createPlanEntry, createReward, decideCompletion,
   decideMealRequest, decideRedemption, deleteFavourite, deleteGroceryItem, deletePlanEntry, setChoreActive,
-  setGroceryChecked, setRewardActive, updateChore,
+  setGroceryChecked, setRewardActive, updateChore, updateFavourite,
 } from './loops';
+import { parseIngredients } from './rules';
 import { clearKidPin, lockKidView, setKidPin } from './kid-session';
 
 export const createChoreRequest = (request: Request, d: HubDeps, circleId: string) =>
@@ -65,8 +66,16 @@ export const redemptionDecideRequest = (request: Request, d: HubDeps, circleId: 
 
 export const createFavouriteRequest = (request: Request, d: HubDeps, circleId: string) =>
   asAdult(request, d, async (ctx, form) => {
-    const r = await createFavourite(d.db, circleId, ctx.account.id, form.get('title'));
+    const r = await createFavourite(d.db, circleId, ctx.account.id, form.get('title'), form.get('ingredients') ?? undefined);
     return back(circleId, 'meals/', r === null ? 'no' : r === 'invalid' ? 'invalid' : r === 'limit' ? 'limit' : 'fav-added');
+  });
+
+export const updateFavouriteRequest = (request: Request, d: HubDeps, circleId: string) =>
+  asAdult(request, d, async (ctx, form) => {
+    const r = await updateFavourite(d.db, circleId, ctx.account.id, f(form, 'favourite_id'), {
+      title: form.get('title'), ingredients: form.get('ingredients') ?? undefined,
+    });
+    return back(circleId, 'meals/', r === null ? 'no' : r === 'invalid' ? 'invalid' : 'fav-updated');
   });
 
 export const deleteFavouriteRequest = (request: Request, d: HubDeps, circleId: string) =>
@@ -75,11 +84,28 @@ export const deleteFavouriteRequest = (request: Request, d: HubDeps, circleId: s
     return back(circleId, 'meals/', ok ? 'fav-deleted' : 'no');
   });
 
+// Accept carries the Phase 2.9 extras when the form offered them: the ticked
+// checklist values (name="grocery") for a favourite meal, or — for a free-text
+// request — the typed ingredients (name="custom_ingredients", one per line), which
+// double as the grocery selection, plus the save-as-favourite tick. A form without
+// those fields decides exactly as the Phase 2 accept did.
 export const mealDecideRequest = (request: Request, d: HubDeps, circleId: string) =>
   asAdult(request, d, async (ctx, form) => {
     const accept = f(form, 'action') === 'accept';
+    let groceryItems: string[] | undefined;
+    let newFavouriteIngredients: string[] | undefined;
+    if (accept && form.has('custom_ingredients')) {
+      const typed = parseIngredients(form.get('custom_ingredients'));
+      if (typed === null) return back(circleId, 'meals/', 'invalid');
+      groceryItems = typed;
+      if (form.get('save_favourite') === 'on') newFavouriteIngredients = typed;
+    } else if (accept) {
+      const ticked = form.getAll('grocery').filter((v): v is string => typeof v === 'string');
+      if (ticked.length > 0) groceryItems = ticked;
+    }
     const r = await decideMealRequest(d.db, circleId, ctx.account.id, f(form, 'request_id'), {
       accept, dateStr: form.get('plan_date'), declineMessage: form.get('decline_message'),
+      groceryItems, newFavouriteIngredients,
     }, d.now);
     return back(circleId, 'meals/', r === 'accepted' ? 'meal-accepted' : r === 'declined' ? 'meal-declined' : r === 'limit' ? 'limit' : r === 'invalid' ? 'invalid' : 'no');
   });
