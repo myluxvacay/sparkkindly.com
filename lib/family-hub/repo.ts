@@ -13,6 +13,7 @@ export type Role = 'organizer' | 'member';
 export type Circle = { id: string; name: string; timeZone: string; role: Role; createdBy: string };
 export type Member = { userId: string; email: string; role: Role };
 export type Kid = { id: string; firstName: string; ageGroup: HubAgeGroup; avatarId: string; colour: string; phone: string | null; dietaryNotes: string | null; hasKidPin: boolean };
+export type CelebrationType = 'birthday' | 'graduation' | 'party' | 'other';
 export type HubEvent = {
   id: string;
   title: string;
@@ -25,6 +26,10 @@ export type HubEvent = {
   isRun: boolean;
   driverUserId: string | null;
   runStatus: 'covered' | 'uncovered' | 'done' | null;
+  celebrationType: CelebrationType | null;
+  guestNote: string | null;
+  autoRemind: boolean;
+  createdBy: string;
   memberIds: string[];
   kidIds: string[];
 };
@@ -249,6 +254,9 @@ export type EventInput = {
   driverUserId: unknown;
   memberIds: unknown;
   kidIds: unknown;
+  celebrationType?: unknown;
+  guestNote?: unknown;
+  autoRemind?: unknown;
 };
 
 type ParsedEvent = {
@@ -261,6 +269,9 @@ type ParsedEvent = {
   notes: string | null;
   isRun: boolean;
   driverUserId: string | null;
+  celebrationType: CelebrationType | null;
+  guestNote: string | null;
+  autoRemind: boolean;
   memberIds: string[];
   kidIds: string[];
 };
@@ -288,7 +299,24 @@ function parseEvent(input: EventInput): ParsedEvent | null {
   const notes = typeof input.notes === 'string' && input.notes.trim() !== '' ? input.notes.trim().slice(0, 500) : null;
   const isRun = input.isRun === true;
   const driverUserId = isRun && typeof input.driverUserId === 'string' && isUuid(input.driverUserId) ? input.driverUserId : null;
-  return { title, startsAt, endsAt, recurrence, recurrenceUntil, location, notes, isRun, driverUserId, memberIds: idList(input.memberIds), kidIds: idList(input.kidIds) };
+  // Phase 2.8: a celebration is a single occasion with guests — never a run, never a
+  // series. The web form normalises those inputs away; a caller that still combines
+  // them is invalid rather than silently reshaped. guest_note is the ONLY note a guest
+  // ever sees; the private notes column is untouched by the guest surfaces.
+  const celebrationType =
+    input.celebrationType === 'birthday' || input.celebrationType === 'graduation' ||
+    input.celebrationType === 'party' || input.celebrationType === 'other'
+      ? (input.celebrationType as CelebrationType)
+      : null;
+  if (input.celebrationType !== undefined && input.celebrationType !== null && input.celebrationType !== '' && celebrationType === null) return null;
+  if (celebrationType !== null && (isRun || recurrence !== null)) return null;
+  const guestNote = typeof input.guestNote === 'string' && input.guestNote.trim() !== '' ? input.guestNote.trim().slice(0, 500) : null;
+  if (celebrationType === null && guestNote !== null) return null;
+  const autoRemind = celebrationType !== null && input.autoRemind === true;
+  return {
+    title, startsAt, endsAt, recurrence, recurrenceUntil, location, notes, isRun, driverUserId,
+    celebrationType, guestNote, autoRemind, memberIds: idList(input.memberIds), kidIds: idList(input.kidIds),
+  };
 }
 
 // Participants and the driver must belong to the circle; anything else is dropped, and a
@@ -318,12 +346,13 @@ export async function createEvent(db: Db, circleId: string, actorId: string, inp
     const count = await tx.query<{ n: number }>('SELECT count(*)::int AS n FROM hub_events WHERE circle_id = $1', [circleId]);
     if ((count.rows[0]?.n ?? 0) >= LIMITS.eventsPerCircle) return 'limit' as const;
     const r = await tx.query<{ id: string }>(
-      `INSERT INTO hub_events (circle_id, title, starts_at, ends_at, recurrence, recurrence_until, location, notes, is_run, driver_user_id, run_status, created_by)
-       VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11, $12) RETURNING id`,
+      `INSERT INTO hub_events (circle_id, title, starts_at, ends_at, recurrence, recurrence_until, location, notes, is_run, driver_user_id, run_status, created_by, celebration_type, guest_note, auto_remind)
+       VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11, $12, $13, $14, $15) RETURNING id`,
       [
         circleId, p.title, p.startsAt.toISOString(), p.endsAt.toISOString(), p.recurrence,
         p.recurrenceUntil ? p.recurrenceUntil.toISOString().slice(0, 10) : null, p.location, p.notes,
         p.isRun, p.isRun ? p.driverUserId : null, p.isRun ? (p.driverUserId ? 'covered' : 'uncovered') : null, actorId,
+        p.celebrationType, p.guestNote, p.autoRemind,
       ],
     );
     await writeParticipants(tx, r.rows[0].id, p);
@@ -349,12 +378,13 @@ export async function updateEvent(db: Db, circleId: string, actorId: string, eve
       `UPDATE hub_events SET title = $3, starts_at = $4, ends_at = $5, recurrence = $6, recurrence_until = $7,
          location = $8, notes = $9, is_run = $10, driver_user_id = $11,
          run_status = CASE WHEN $10 THEN (CASE WHEN $11::uuid IS NOT NULL THEN 'covered' ELSE 'uncovered' END) ELSE NULL END,
+         celebration_type = $12, guest_note = $13, auto_remind = $14,
          updated_at = now()
        WHERE circle_id = $1 AND id = $2`,
       [
         circleId, eventId, p.title, p.startsAt.toISOString(), p.endsAt.toISOString(), p.recurrence,
         p.recurrenceUntil ? p.recurrenceUntil.toISOString().slice(0, 10) : null, p.location, p.notes,
-        p.isRun, p.isRun ? p.driverUserId : null,
+        p.isRun, p.isRun ? p.driverUserId : null, p.celebrationType, p.guestNote, p.autoRemind,
       ],
     );
     if (r.rowCount !== 1) return false;
@@ -379,12 +409,13 @@ type EventRow = {
   id: string; title: string; starts_at: string; ends_at: string; recurrence: 'weekly' | null;
   recurrence_until: string | null; location: string | null; notes: string | null; is_run: boolean;
   driver_user_id: string | null; run_status: 'covered' | 'uncovered' | 'done' | null;
+  celebration_type: CelebrationType | null; guest_note: string | null; auto_remind: boolean; created_by: string;
 };
 
 async function loadEvents(db: Queryable, circleId: string, from: Date, to: Date): Promise<HubEvent[]> {
   // Candidate series: started before the window ends and not (non-recurring and already over).
   const r = await db.query<EventRow>(
-    `SELECT id, title, starts_at, ends_at, recurrence, recurrence_until, location, notes, is_run, driver_user_id, run_status
+    `SELECT id, title, starts_at, ends_at, recurrence, recurrence_until, location, notes, is_run, driver_user_id, run_status, celebration_type, guest_note, auto_remind, created_by
      FROM hub_events WHERE circle_id = $1 AND starts_at < $3 AND (recurrence IS NOT NULL OR ends_at > $2)
      ORDER BY starts_at`,
     [circleId, from.toISOString(), to.toISOString()],
@@ -407,6 +438,10 @@ async function loadEvents(db: Queryable, circleId: string, from: Date, to: Date)
       isRun: x.is_run,
       driverUserId: x.driver_user_id,
       runStatus: x.run_status,
+      celebrationType: x.celebration_type,
+      guestNote: x.guest_note,
+      autoRemind: x.auto_remind,
+      createdBy: x.created_by,
       memberIds: parts.rows.map((p) => p.member_user_id).filter((v): v is string => v !== null),
       kidIds: parts.rows.map((p) => p.kid_profile_id).filter((v): v is string => v !== null),
     });

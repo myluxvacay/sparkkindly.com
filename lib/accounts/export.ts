@@ -63,6 +63,9 @@ export const EXCLUDED_TABLES: Readonly<Record<string, string>> = {
   hub_grocery_items: 'Family Hub data shared by the circle\u2019s members (the shared grocery list), not one account\u2019s own record',
   hub_push_subscriptions: 'Family Hub push subscription credentials (a device endpoint and its key material, bound to one account); handing them out would let a holder send pushes to that device as SparkKindly',
   hub_calendar_feeds: 'Family Hub phone-calendar feed credentials (a token hash, bound to one account and circle); handing out the hash would not help the holder, and the feed link itself is a live credential that reads the circle schedule',
+  hub_event_invites: 'Family Hub celebration invite credentials (a token hash, bound to one event in a circle); the invite link itself is a live credential that reads the celebration and its album',
+  hub_event_guests: 'Family Hub celebration guest data (names, emails and RSVP answers) belonging to the event host and to third-party guests, shared inside a circle like the other hub_* tables; a guest sees their own reply through their invite link',
+  hub_event_photos: 'Family Hub celebration album records shared by a circle and its guests, like the other hub_* tables; the image files live outside the database in the Hub media store, not in this export',
 };
 
 // Columns of the tables exported row by row: each is exported or deliberately excluded with its reason.

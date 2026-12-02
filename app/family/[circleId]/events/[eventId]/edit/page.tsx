@@ -20,6 +20,12 @@ export default async function EditEventPage({ params }: Props) {
   return (
     <>
       <h1>Edit event</h1>
+      {event.celebrationType ? (
+        <p>
+          🎉 This is a celebration — manage its invite link, guest list and photo album on the{' '}
+          <a href={`/family/${circle.id}/events/${event.id}/guests/`}>Guests &amp; photos page</a>.
+        </p>
+      ) : null}
       <p>
         <Link href={`/family/${circle.id}/calendar/`}>Back to the calendar</Link>
       </p>

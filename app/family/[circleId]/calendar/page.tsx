@@ -80,12 +80,19 @@ export default async function CalendarPage({ params, searchParams }: Props) {
                     {timeLabel(o.startsAt, circle.timeZone)}–{timeLabel(o.endsAt, circle.timeZone)}
                   </strong>{' '}
                   {o.event.title}
+                  {o.event.celebrationType ? ' 🎉' : ''}
                   {o.event.location ? ` · ${o.event.location}` : ''}
                   {o.event.kidIds.length > 0 ? ` · ${o.event.kidIds.map((id) => kidNames.get(id)).filter(Boolean).join(', ')}` : ''}
                   {o.event.isRun
                     ? ` · run: ${o.event.runStatus === 'done' ? 'done' : o.event.runStatus === 'covered' ? `driver ${memberNames.get(o.event.driverUserId ?? '') ?? ''}` : 'needs a driver'}`
                     : ''}{' '}
                   <Link href={`/family/${circle.id}/events/${o.event.id}/edit/`}>Edit</Link>
+                  {o.event.celebrationType ? (
+                    <>
+                      {' '}
+                      <Link href={`/family/${circle.id}/events/${o.event.id}/guests/`}>Guests &amp; photos</Link>
+                    </>
+                  ) : null}
                 </li>
               ))}
             </ul>

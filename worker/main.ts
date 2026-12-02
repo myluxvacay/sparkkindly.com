@@ -20,7 +20,8 @@ import { claimInactivitySweep, runInactivitySweep } from '@/lib/accounts/inactiv
 import { claimCirclesPurge, purgeClosedCircles } from '@/lib/jobs/circles-purge';
 import { purgeExpiredInvites } from '@/lib/circles/invites';
 import { claimCircleMail, runCircleMail } from '@/lib/jobs/circle-mail';
-import { circlesEnabled, contributorsEnabled } from '@/lib/config';
+import { claimHubRsvpReminders, runHubRsvpReminders } from '@/lib/jobs/hub-rsvp-reminders';
+import { circlesEnabled, contributorsEnabled, familyHubEnabled } from '@/lib/config';
 import { sendPublicationNotices } from '@/lib/contributors/notices';
 import { socialTick } from '@/lib/jobs/social';
 
@@ -67,6 +68,7 @@ export async function tick(db: Db, now: Date, env: EnvLike, send: Send, opts: Ti
   await inactivitySweep(db, now, env, send, log, opts);
   await circlesPurge(db, now, log, opts);
   await circleMail(db, now, env, send, log, opts);
+  await hubRsvpReminders(db, now, env, send, log, opts);
   // With SOCIAL_ENABLED on: daily selection, posting every 5 minutes, daily metrics (lib/jobs/social.ts).
   await socialTick(db, now, env, log, { fetch: opts.fetch ?? fetch, delayMs: opts.delayMs });
   return log;
@@ -172,6 +174,27 @@ async function circleMail(db: Db, now: Date, env: EnvLike, send: Send, log: stri
     async () => {
       const r = await runCircleMail(db, now, send, { env, dbNow });
       log.push(`circle mail: ${r.sent} sent, ${r.skipped} skipped, ${r.failed} failed`);
+    },
+    { delayMs },
+  );
+}
+
+// Once per UTC hour with the Family Hub on: the one automatic RSVP reminder round for
+// celebrations starting within three days whose host opted in (lib/jobs/hub-rsvp-reminders.ts).
+async function hubRsvpReminders(db: Db, now: Date, env: EnvLike, send: Send, log: string[], { delayMs, dbNow }: TickOpts): Promise<void> {
+  if (!familyHubEnabled()) return;
+  const claimed = await claimHubRsvpReminders(db, now).catch((err: Error) => {
+    log.push(`hub rsvp reminders: could not check (${err.message})`);
+    return null;
+  });
+  if (claimed === false) log.push('hub rsvp reminders: done this hour');
+  if (!claimed) return;
+  await runJob(
+    db,
+    'hub-rsvp-reminders',
+    async () => {
+      const r = await runHubRsvpReminders(db, now, send, { env, dbNow });
+      log.push(`hub rsvp reminders: ${r.events} event(s), ${r.sent} sent, ${r.failed} failed`);
     },
     { delayMs },
   );
