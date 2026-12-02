@@ -1,0 +1,69 @@
+{
+  "id": "kids-draft-2026-12-02-five-quiet-minutes-with-",
+  "slug": "five-quiet-minutes-with-a-picture-book",
+  "brand": "kids",
+  "contentType": "activity",
+  "title": "Five quiet minutes with a picture book: spot three things",
+  "description": "Open a favourite picture book and play the spotting game: find something red, something round and something hiding. Five quiet minutes, three good hunts, one much-loved book seen with fresh eyes.",
+  "publishedAt": "2026-12-02",
+  "updatedAt": "2026-12-02",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-02",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "ageGuidance": "Ages 3 to 6 with a grown-up; ages 7-8 can name the three hunt items and lead the game.",
+  "ageBands": [
+    "3-5",
+    "6-8"
+  ],
+  "hero": {
+    "src": "/images/kids.webp",
+    "alt": "School books with a red apple on top",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "picture books",
+    "spotting",
+    "quiet time"
+  ],
+  "sources": [
+    {
+      "title": "Picture book | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Picture_book",
+      "accessedAt": "2026-12-02"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-02",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 2 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "How the game works",
+      "paragraphs": [
+        "Choose a picture book the child already loves — familiar pictures are best, because the fun is in noticing new things in old friends. A grown-up names three things to hunt for across the whole book: something red, something round, and something that is hiding or peeking.",
+        "Turn the pages slowly together. Each time a hunter spots one of the three things, they point and say what it is. When all three are found, choose three new things and go again, or let the child be the one who names the hunt."
+      ]
+    },
+    {
+      "heading": "Why quiet looking matters",
+      "paragraphs": [
+        "Looking carefully at pictures is the first step of reading: children who study illustrations learn that pictures carry story too, and they practise pointing, naming and waiting for a turn — all in five calm minutes on a lap.",
+        "End while it is still fun. The book goes back on the shelf as a game as well as a story, ready for tomorrow's three new things."
+      ]
+    }
+  ],
+  "takeaway": "Pick three things to hunt — something red, something round, something hiding — and turn the pages slowly: a favourite book becomes new again.",
+  "fiction": false,
+  "materials": [
+    "One favourite picture book"
+  ],
+  "supervision": "A grown-up sits with the child, names the hunt items and reads any words the child asks about.",
+  "safetyNotes": [
+    "Choose a calm, comfortable spot with good light for looking at pictures.",
+    "Keep the session short and stop while the child is still enjoying it."
+  ],
+  "screenFreeExtension": "With no book handy, play the same game looking around the room: find something red, something round and something hiding."
+}

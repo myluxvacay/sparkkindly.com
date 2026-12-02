@@ -1,0 +1,59 @@
+{
+  "id": "discover-draft-2026-12-02-your-first-microscope-sl",
+  "slug": "your-first-microscope-slide-a-drop-of-pond-water",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "Your first microscope slide: a drop of pond water",
+  "description": "One drop of pond water under a microscope is a city: spinning specks, drifting green threads and creatures rowing with invisible oars. Preparing the slide well is what makes them visible.",
+  "publishedAt": "2026-12-02",
+  "updatedAt": "2026-12-02",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-02",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "hero": {
+    "src": "/images/science.webp",
+    "alt": "A microscope in a laboratory",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "microscope",
+    "pond life",
+    "science"
+  ],
+  "sources": [
+    {
+      "title": "Microscope slide | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Microscope_slide",
+      "accessedAt": "2026-12-02"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-02",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 2 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "One drop, lowered slowly",
+      "paragraphs": [
+        "Collect a little pond or puddle water in a clean jar, ideally with a strand of pond weed in it — the richest life clings to plants. Place one drop on the middle of a slide, then lower a coverslip at an angle, edge first, so air bubbles are pushed out instead of trapped. Bubbles are the beginner's great confusion: round, dark-rimmed and lifeless, they imitate cells perfectly.",
+        "Start on the lowest magnification and focus slowly. Sweep the slide in rows, the way you would mow a lawn, so you search the whole drop instead of staring at its emptiest patch."
+      ]
+    },
+    {
+      "heading": "What you are likely to meet",
+      "paragraphs": [
+        "Green threads are usually algae, making food from sunlight. Tiny darting specks may be paramecia or other single-celled swimmers, rowing with hair-like cilia too small to see individually. Slow, changing blobs that flow around their food are amoebae, in no hurry at all.",
+        "Draw the three strangest things you find, with the time and where the water came from. A dated drawing turns a fun look into the first page of a field notebook."
+      ]
+    }
+  ],
+  "takeaway": "One drop, coverslip lowered at an angle, lowest power first: a pond drop under a microscope is a whole city, if you search it in rows.",
+  "fiction": false
+}

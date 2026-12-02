@@ -1,0 +1,58 @@
+{
+  "id": "save-draft-2026-12-02-the-free-trial-calendar-",
+  "slug": "the-free-trial-calendar-trick",
+  "brand": "save",
+  "contentType": "article",
+  "title": "The free-trial calendar trick: mark the end date the day you start",
+  "description": "Free trials are only free if they end on time. The trick is embarrassingly small: the moment you start a trial, put its last day on the calendar with an alert — before you have even opened the app.",
+  "publishedAt": "2026-12-02",
+  "updatedAt": "2026-12-02",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-02",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "ageBands": [
+    "family"
+  ],
+  "hero": {
+    "src": "/images/money.webp",
+    "alt": "A pink piggy bank for saving coins",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "free trials",
+    "subscriptions",
+    "calendar"
+  ],
+  "sources": [
+    {
+      "title": "Free trial | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Free_trial",
+      "accessedAt": "2026-12-02"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-02",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 2 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "The business model is your memory",
+      "paragraphs": [
+        "Trials convert to paid subscriptions mostly through forgetting, not through love of the product: the card details were handed over at the start, the end date was never written anywhere the future self would look, and the first charge is small enough to slip past. The seller is not hiding the date — they are simply relying on you not recording it.",
+        "Recording it takes twenty seconds at the one moment you definitely know it: the sign-up screen shows the trial length and often the first charge date. That is the moment the calendar entry must be made — not 'later', which is the forgetting the model is built on."
+      ]
+    },
+    {
+      "heading": "Make the alert do the deciding",
+      "paragraphs": [
+        "Set the calendar alert for the day before the trial ends, and title it with the decision, not the fact: 'Cancel or keep StreamBox — decide today.' When it fires, apply the only test that matters: have you used it in the last week, unprompted? If the trial needed the alert to remind you it exists, it has answered its own question.",
+        "Keep a running list of trials tried and their verdicts. Households that trial the same service every year, and pay for a month each time, are buying an annual subscription at the forgetful rate — the list makes the pattern visible and slightly embarrassing, which is exactly what ends it."
+      ]
+    }
+  ],
+  "takeaway": "Twenty seconds at sign-up — last day on the calendar, alert the day before — defeats the entire free-trial business model, which runs on forgetting.",
+  "fiction": false
+}

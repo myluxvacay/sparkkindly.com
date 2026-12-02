@@ -1,0 +1,59 @@
+{
+  "id": "discover-draft-2026-12-02-what-makes-a-rainbow-an-",
+  "slug": "what-makes-a-rainbow-an-arc",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "What makes a rainbow an arc instead of a straight band",
+  "description": "A rainbow is not an object in the sky but a pattern your eyes collect from millions of raindrops at one exact angle — and geometry at a fixed angle always draws a circle, of which we usually see an arc.",
+  "publishedAt": "2026-12-02",
+  "updatedAt": "2026-12-02",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-02",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "hero": {
+    "src": "/images/weather.webp",
+    "alt": "Clouds and weather moving across the sky",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "rainbows",
+    "light",
+    "weather"
+  ],
+  "sources": [
+    {
+      "title": "Rainbow | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Rainbow",
+      "accessedAt": "2026-12-02"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-02",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 2 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "One angle, millions of drops",
+      "paragraphs": [
+        "Sunlight entering a raindrop bends, bounces off the drop's inner back wall, and bends again on the way out, splitting into colours on the journey. The light that reaches your eye leaves each drop at about 42 degrees from the direction opposite the Sun — so you only receive rainbow light from drops sitting on a cone at that angle, and a cone's rim is a circle.",
+        "That is why the Sun must be low and behind you, and the rain in front: move the Sun higher than about 42 degrees and the circle sinks below the horizon entirely, which is why midday summer rainbows are rare."
+      ]
+    },
+    {
+      "heading": "Why you see an arc, and pilots see a circle",
+      "paragraphs": [
+        "The ground cuts the circle: from a field you see only the part above the horizon, an arc. From an aircraft with rain below, the full circle can appear — a complete rainbow ring around the shadow of the plane.",
+        "Your rainbow is also yours alone. The drops sending light to your eyes are different from the drops serving the person beside you, so no two people ever see quite the same rainbow, even standing shoulder to shoulder."
+      ]
+    }
+  ],
+  "takeaway": "Rainbow light reaches you only at about 42 degrees, and a fixed angle draws a circle — the ground hides the rest, leaving the arc.",
+  "fiction": false
+}

@@ -1,0 +1,59 @@
+{
+  "id": "grow-draft-2026-12-02-decision-fatigue-why-eve",
+  "slug": "decision-fatigue-why-evenings-decide-worse",
+  "brand": "grow",
+  "contentType": "article",
+  "title": "Decision fatigue: why your evenings decide worse than your mornings",
+  "description": "By evening, the day's thousand small decisions have spent something real. Decision fatigue explains the takeaway ordered, the purchase made and the promise skipped — and it can be designed around.",
+  "publishedAt": "2026-12-02",
+  "updatedAt": "2026-12-02",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-02",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "hero": {
+    "src": "/images/grow.webp",
+    "alt": "A plant growing taller in stages",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "decisions",
+    "energy",
+    "routines"
+  ],
+  "sources": [
+    {
+      "title": "Decision fatigue | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Decision_fatigue",
+      "accessedAt": "2026-12-02"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-02",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 2 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Every decision spends from one purse",
+      "paragraphs": [
+        "Choosing is work. Research on decision fatigue finds that after long runs of decisions, people default to the easiest option — saying yes to whatever is proposed, postponing, or choosing the familiar over the better. Judges, shoppers and tired parents all show the pattern; it is a feature of the equipment, not a weakness of the person.",
+        "The day's big decisions deserve the morning's fresh budget, yet modern life schedules them backwards: work's choices all day, then the household's — food, money, children, plans — in the depleted evening hours."
+      ]
+    },
+    {
+      "heading": "Design around the dip",
+      "paragraphs": [
+        "Three defences work. Decide recurring things once: a standing weekday menu, a default outfit formula, a fixed weekly shop. Move important decisions earlier or to a set weekly slot. And treat an evening urge to decide something big as information — sleep on it is not procrastination when the decider is measurably worse after dark.",
+        "Talking point for the family: which decision in this house is always made at the worst possible hour, and what would deciding it on Sunday morning look like?"
+      ]
+    }
+  ],
+  "takeaway": "Decisions spend a daily budget: automate the recurring ones, move the big ones to the morning, and let tired evenings inherit decisions already made.",
+  "fiction": false
+}

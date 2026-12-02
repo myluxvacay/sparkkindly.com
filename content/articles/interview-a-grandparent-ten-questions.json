@@ -1,0 +1,70 @@
+{
+  "id": "together-draft-2026-12-02-interview-a-grandparent-",
+  "slug": "interview-a-grandparent-ten-questions",
+  "brand": "together",
+  "contentType": "activity",
+  "title": "Interview a grandparent: ten questions that unlock stories",
+  "description": "Grandparents hold stories nobody else can tell — the games of their childhood, the price of things, the journey to where the family lives now. A recorded half-hour interview keeps them for good.",
+  "publishedAt": "2026-12-02",
+  "updatedAt": "2026-12-02",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-02",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "hero": {
+    "src": "/images/family.webp",
+    "alt": "A family spending time together outdoors",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "family history",
+    "interviews",
+    "stories"
+  ],
+  "sources": [
+    {
+      "title": "Oral history | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Oral_history",
+      "accessedAt": "2026-12-02"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-02",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 2 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Questions that open doors",
+      "paragraphs": [
+        "Skip yes-or-no questions; ask ones that start with a scene: 'What did your street smell like?' 'What game did every child on your street know?' 'What was your first job, and what did you buy with the first pay?' 'Who taught you to cook, and what did they make best?' 'What did a celebration day look like when you were ten?'",
+        "Follow the surprise. When an answer mentions something unexpected — a nickname, a journey, a lost object — your next question is simply 'tell me more about that'. Interviewers call it the thread; pulling it gently is the whole skill."
+      ]
+    },
+    {
+      "heading": "Record it properly",
+      "paragraphs": [
+        "Ask permission, then record on a phone placed between you, and say the date and both names at the start — future listeners will thank you. Photograph any objects or photos your grandparent fetches mid-story; the fetching is part of the interview.",
+        "Afterwards, write the three best stories in a notebook in your own words and share the recording with family. One half-hour, done once, becomes the most replayed thing the family owns."
+      ]
+    }
+  ],
+  "takeaway": "Scene-starting questions, one recorded half-hour, names and date spoken first: a grandparent interview is family history rescued in an afternoon.",
+  "fiction": false,
+  "materials": [
+    "A phone or recorder",
+    "A notebook and pen",
+    "The ten questions written out in advance",
+    "Optional: family photos or objects to prompt stories"
+  ],
+  "supervision": "A grown-up arranges the visit or call and checks the grandparent is happy to be recorded before starting.",
+  "safetyNotes": [
+    "Always ask permission before recording, and stop the recording at any point the grandparent asks.",
+    "Some memories may be sad ones — let the grandparent steer away from anything they do not wish to discuss."
+  ]
+}

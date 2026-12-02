@@ -1,0 +1,60 @@
+{
+  "id": "play-draft-2026-12-02-reading-a-chess-diagram-",
+  "slug": "reading-a-chess-diagram-coordinates",
+  "brand": "play",
+  "contentType": "article",
+  "title": "Reading a chess diagram: files, ranks and coordinates",
+  "description": "Every square on a chessboard has a name made of a letter and a number. Once you can read coordinates, every chess book, video and puzzle in the world becomes readable.",
+  "publishedAt": "2026-12-02",
+  "updatedAt": "2026-12-02",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-02",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "hero": {
+    "src": "/images/games.webp",
+    "alt": "Wooden chess pieces arranged on a chessboard",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "chess",
+    "coordinates",
+    "puzzles"
+  ],
+  "sources": [
+    {
+      "title": "Chess notation | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Chess_notation",
+      "accessedAt": "2026-12-02"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-02",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 2 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "A letter across, a number up",
+      "paragraphs": [
+        "The eight columns of the board, called files, are lettered a to h from White's left. The eight rows, called ranks, are numbered 1 to 8 from White's side. A square's name is its file letter plus its rank number: the square in front of White's king starts life as e2, and the corner square nearest White's right hand is h1.",
+        "That is the whole system — a map grid laid over the board. When a book says a knight 'lands on f3', you can now find the exact square in seconds instead of counting from a picture."
+      ]
+    },
+    {
+      "heading": "Practise by calling squares",
+      "paragraphs": [
+        "Play a two-minute game with a partner: one person calls a coordinate, the other points to the square, then swap. Start with the centre squares — d4, e4, d5, e5 — because so many openings fight over them that their names will recur in everything you read.",
+        "Next, describe one of your own finished games in coordinates: where each piece ended up. You have just written your first line of chess notation without noticing."
+      ]
+    }
+  ],
+  "takeaway": "Files a–h across, ranks 1–8 up: a square's name is its letter plus its number, and that tiny grid unlocks every chess book ever printed.",
+  "fiction": false
+}

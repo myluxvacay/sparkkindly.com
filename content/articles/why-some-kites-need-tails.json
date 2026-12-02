@@ -1,0 +1,59 @@
+{
+  "id": "play-draft-2026-12-02-why-some-kites-need-tail",
+  "slug": "why-some-kites-need-tails",
+  "brand": "play",
+  "contentType": "article",
+  "title": "Why some kites need tails — and some fly better without",
+  "description": "A kite's tail is not decoration: it is drag and weight placed exactly where they calm a kite down. Knowing what a tail does tells you when to add one, lengthen one, or take one off.",
+  "publishedAt": "2026-12-02",
+  "updatedAt": "2026-12-02",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-02",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "hero": {
+    "src": "/images/kite.webp",
+    "alt": "A red-and-yellow kite flying over a green meadow",
+    "width": 1600,
+    "height": 1067,
+    "credit": "AI-generated image · SparkKindly",
+    "rights": "Generated for SparkKindly; owner-approved for publication on 2026-11-16"
+  },
+  "tags": [
+    "kites",
+    "flight",
+    "outdoors"
+  ],
+  "sources": [
+    {
+      "title": "Kite | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kite",
+      "accessedAt": "2026-12-02"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-02",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 2 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "A tail is a steadying drag",
+      "paragraphs": [
+        "A kite that darts, loops or dives is usually unstable: gusts push its nose around faster than the bridle can correct. A tail adds drag behind and below the kite, and drag pulls the tail end downwind and down, which keeps the kite's nose pointed up and into the wind — the flying equivalent of the feathers on an arrow.",
+        "That is why simple flat and diamond kites, which have little built-in stability, are sold with tails, and why adding tail length is the first fix every kite flyer tries for a looping kite."
+      ]
+    },
+    {
+      "heading": "When a tail hurts instead",
+      "paragraphs": [
+        "Some kites are stable by design — their shape, spars and bridle already hold them steady — and for those, a tail is only extra weight the wind must lift. On a light-wind day a needless tail can keep a stable kite on the ground entirely.",
+        "The field test is simple: fly without, watch for a full minute, then add the tail and watch again. Steadier and only slightly lower is a good trade; no steadier and much lower means the tail comes back off."
+      ]
+    }
+  ],
+  "takeaway": "A tail steadies an unstable kite by adding drag behind it — but on a stable kite in light wind it is just weight, so test with and without.",
+  "fiction": false
+}

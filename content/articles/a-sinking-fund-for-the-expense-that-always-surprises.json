@@ -1,0 +1,58 @@
+{
+  "id": "save-draft-2026-12-02-a-sinking-fund-for-the-e",
+  "slug": "a-sinking-fund-for-the-expense-that-always-surprises",
+  "brand": "save",
+  "contentType": "article",
+  "title": "A sinking fund for the expense that 'always surprises' you",
+  "description": "The car service, the school trip, the boiler check: they arrive on a schedule, yet land like ambushes. A sinking fund — small monthly amounts saved toward a known future bill — turns ambushes back into appointments.",
+  "publishedAt": "2026-12-02",
+  "updatedAt": "2026-12-02",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-02",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "ageBands": [
+    "family"
+  ],
+  "hero": {
+    "src": "/images/money.webp",
+    "alt": "A pink piggy bank for saving coins",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "budgeting",
+    "saving",
+    "planning"
+  ],
+  "sources": [
+    {
+      "title": "Sinking fund | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sinking_fund",
+      "accessedAt": "2026-12-02"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-02",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 2 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Surprise is a calendar problem",
+      "paragraphs": [
+        "List every bill that is not monthly: annual insurances, car servicing and tyres, school costs, festive spending, appliance replacements. Beside each, write its rough cost and its month. Most households find the list totals a startling amount — spread unevenly through the year, which is exactly why individual items keep feeling like shocks.",
+        "Divide each cost by the months until it lands. Those small monthly slices are the sinking fund: money moved aside steadily so the bill's arrival is a non-event."
+      ]
+    },
+    {
+      "heading": "One pot or several?",
+      "paragraphs": [
+        "A single 'future bills' pot with a written list works for most households — simpler beats perfect. Separate labelled pots suit people who find one pot too easy to raid for other purposes; the labels do the protecting.",
+        "Review the list twice a year and adjust slices when costs change. The fund's real product is not the money — it is the feeling, the first time a big bill lands and the household shrugs, that money has stopped being a series of emergencies."
+      ]
+    }
+  ],
+  "takeaway": "List the non-monthly bills, divide each by the months remaining, save the slices monthly: a sinking fund turns scheduled ambushes into non-events.",
+  "fiction": false
+}

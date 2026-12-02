@@ -1,0 +1,43 @@
+{
+  "id": "play-quiz-play-quiz-bishop-diagonal-732",
+  "scheduledDate": "2031-03-31",
+  "brand": "play",
+  "prompt": "In chess, a bishop is famous for moving in only one kind of line. Which line is it?",
+  "options": [
+    {
+      "id": "a",
+      "text": "Straight lines only"
+    },
+    {
+      "id": "b",
+      "text": "Diagonal lines only"
+    },
+    {
+      "id": "c",
+      "text": "L-shaped jumps"
+    },
+    {
+      "id": "d",
+      "text": "Any direction, one square"
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": "Bishops move only diagonally, any number of squares, which is why each bishop spends its whole game on squares of one colour — the bishop you start with on light squares can never visit a dark square.",
+  "difficulty": "easy",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "sources": [
+    {
+      "title": "Bishop (chess) | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bishop_(chess)",
+      "accessedAt": "2026-12-02"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-02",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

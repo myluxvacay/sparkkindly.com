@@ -1,0 +1,71 @@
+{
+  "id": "play-draft-2026-12-02-a-woodland-texture-hunt",
+  "slug": "a-woodland-texture-hunt",
+  "brand": "play",
+  "contentType": "activity",
+  "title": "A woodland texture hunt: find five things to feel",
+  "description": "Smooth bark, rough bark, a velvet leaf, a cold stone, crumbly moss: a texture hunt turns a familiar woodland path into a trail your hands read like a book.",
+  "publishedAt": "2026-12-02",
+  "updatedAt": "2026-12-02",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-02",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "hero": {
+    "src": "/images/focus.webp",
+    "alt": "A sunlit path through a quiet forest",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "textures",
+    "woodland",
+    "senses"
+  ],
+  "sources": [
+    {
+      "title": "Bark (botany) | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bark_(botany)",
+      "accessedAt": "2026-12-02"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-02",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 2 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "The five-texture list",
+      "paragraphs": [
+        "Before you set off, write the hunt list together: something smooth, something rough, something soft, something cold and something crumbly. Every item must be found on the ground or on a surface you may touch — fallen bark and leaves, stones, moss on a wall — never by pulling anything off a living plant.",
+        "Walk slowly. Texture hunting reverses the usual walk: instead of covering distance, you cover detail, and a hundred-metre path can honestly take half an hour."
+      ]
+    },
+    {
+      "heading": "Score it like a naturalist",
+      "paragraphs": [
+        "At each find, describe the texture in one precise word before moving on — waxy, ridged, spongy, gritty. Precise words are the real trophy of the game; by the fifth find, everyone's vocabulary has quietly sharpened.",
+        "Finish by choosing the texture of the day and drawing it from memory back home: the patterns your fingers found, drawn by the hand that found them."
+      ]
+    }
+  ],
+  "takeaway": "Five textures, found without picking anything living, each described in one precise word: a slow walk that teaches hands to read.",
+  "fiction": false,
+  "materials": [
+    "A written list of the five textures",
+    "A pencil to tick off finds",
+    "Optional: a notebook for the drawing afterwards"
+  ],
+  "supervision": "A grown-up walks with younger players, chooses a safe path and supervises throughout.",
+  "safetyNotes": [
+    "Stay on paths and watch footing on roots and wet leaves.",
+    "Touch gently and leave everything as found — no picking from living plants.",
+    "Wash hands after handling soil, bark and moss."
+  ]
+}

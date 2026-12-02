@@ -1,0 +1,74 @@
+{
+  "id": "kids-draft-2026-12-02-leaf-printing-with-paint",
+  "slug": "leaf-printing-with-paint",
+  "brand": "kids",
+  "contentType": "activity",
+  "title": "Leaf printing: paint a leaf, press it, peel it back",
+  "description": "A leaf is a ready-made printing stamp, veins and all. Paint its bumpy underside, press it onto paper, and peel it back slowly — the print shows every vein the leaf ever grew.",
+  "publishedAt": "2026-12-02",
+  "updatedAt": "2026-12-02",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-02",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "ageGuidance": "Ages 3 to 8 with a grown-up; younger children need help with the painting step.",
+  "ageBands": [
+    "3-5",
+    "6-8"
+  ],
+  "hero": {
+    "src": "/images/art.webp",
+    "alt": "Art materials and colourful artwork",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "leaves",
+    "printing",
+    "painting"
+  ],
+  "sources": [
+    {
+      "title": "Leaf | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Leaf",
+      "accessedAt": "2026-12-02"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-02",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 2 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Pick your leaves",
+      "paragraphs": [
+        "Collect a few fallen leaves of different shapes — round ones, pointy ones, long thin ones. Fallen leaves are best: the tree has finished with them, and no growing leaf is harmed. Back home, lay them flat and look at the underside, where the veins stand up like tiny ropes. That bumpy side is your printing side.",
+        "Brush a thin coat of paint over the bumpy side. Too much paint hides the veins in a blob; a thin coat keeps every line. This is the one tricky part, and it takes two tries to learn — which is fine."
+      ]
+    },
+    {
+      "heading": "Press, wait, peel",
+      "paragraphs": [
+        "Lay the leaf paint-side down on paper, cover it with a spare sheet, and press all over with flat hands, counting slowly to ten. Peel the leaf back by its stem, slowly, and there is your print: the leaf's whole skeleton in colour.",
+        "Print a row of different leaves and you have a leaf parade. Print the same leaf in three colours and you have autumn in July. Write the tree's name under each print if you know it — a grown-up can help you look it up."
+      ]
+    }
+  ],
+  "takeaway": "Thin paint on the bumpy underside, press and count to ten, peel slowly by the stem: every leaf prints its own skeleton.",
+  "fiction": false,
+  "materials": [
+    "Fallen leaves of different shapes",
+    "Washable paint",
+    "Paper, plus a spare sheet for pressing",
+    "A paintbrush",
+    "Old clothes or an apron"
+  ],
+  "supervision": "A grown-up supervises painting and pressing, and helps identify leaves afterwards.",
+  "safetyNotes": [
+    "Collect only fallen leaves, and only where collecting is allowed; wash hands after handling leaves and soil.",
+    "Use washable, non-toxic paint; keep paint away from eyes and mouths.",
+    "Do not pick or use leaves from plants a grown-up cannot identify."
+  ],
+  "screenFreeExtension": "Press a favourite printed page inside a heavy book overnight to keep it flat, then use it as a card for someone kind."
+}

@@ -1,0 +1,43 @@
+{
+  "id": "together-quiz-together-quiz-fair-turns-732",
+  "scheduledDate": "2031-03-27",
+  "brand": "together",
+  "prompt": "Two siblings both want the last slice of cake, and a parent suggests flipping a coin to decide. Why is a coin flip considered a fair way to choose?",
+  "options": [
+    {
+      "id": "a",
+      "text": "The older child usually wins it"
+    },
+    {
+      "id": "b",
+      "text": "Each person has an equal chance of winning"
+    },
+    {
+      "id": "c",
+      "text": "Coins always land on heads"
+    },
+    {
+      "id": "d",
+      "text": "The parent secretly controls it"
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": "A fair coin gives heads and tails equal chances, so neither sibling is favoured — that equal chance for everyone is exactly what makes a method fair, whether it is a coin flip, drawing straws or rock-paper-scissors.",
+  "difficulty": "easy",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "sources": [
+    {
+      "title": "Coin flipping | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Coin_flipping",
+      "accessedAt": "2026-12-02"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-02",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

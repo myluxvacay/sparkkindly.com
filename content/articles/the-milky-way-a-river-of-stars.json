@@ -1,0 +1,59 @@
+{
+  "id": "discover-draft-2026-12-02-the-milky-way-a-river-of",
+  "slug": "the-milky-way-a-river-of-stars",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "The Milky Way: the river of stars you live inside",
+  "description": "On a dark night a pale band crosses the whole sky. That band is our own galaxy seen from inside — billions of stars too far and faint to separate, blending into one river of light.",
+  "publishedAt": "2026-12-02",
+  "updatedAt": "2026-12-02",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-02",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "hero": {
+    "src": "/images/space.webp",
+    "alt": "A starry sky above mountain silhouettes",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "milky way",
+    "galaxy",
+    "stars"
+  ],
+  "sources": [
+    {
+      "title": "Milky Way | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Milky_Way",
+      "accessedAt": "2026-12-02"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-02",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 2 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Seeing a disc from inside the disc",
+      "paragraphs": [
+        "Our galaxy is a vast flat disc of stars, and we sit inside it, roughly halfway out from the centre. Looking along the disc's plane, your line of sight passes through star after crowded star, and their light merges into the pale band. Looking away from the plane — up out of the disc — the stars thin out, which is why the band has darker sky on either side.",
+        "The dark patches inside the band are not empty space: they are clouds of dust between us and the stars behind, blocking their light the way smoke blocks a streetlamp."
+      ]
+    },
+    {
+      "heading": "How to see it properly",
+      "paragraphs": [
+        "The Milky Way needs real darkness: a moonless night, an hour away from town lights, and fifteen minutes for your eyes to adapt — phone screens reset that adaptation, so the hardest part is patience. Summer evenings show the brightest stretch, toward the galaxy's centre.",
+        "Once seen properly it never looks faint again: a structured river with bright clouds and dark rifts, the architecture of home at the largest scale there is."
+      ]
+    }
+  ],
+  "takeaway": "The pale band is our galaxy's disc seen edge-on from inside: crowd along the plane makes the river, dust clouds carve its dark rifts.",
+  "fiction": false
+}

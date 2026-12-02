@@ -1,0 +1,59 @@
+{
+  "id": "grow-draft-2026-12-02-why-your-heart-beats-fas",
+  "slug": "why-your-heart-beats-faster-when-you-run",
+  "brand": "grow",
+  "contentType": "article",
+  "title": "Why your heart beats faster when you run",
+  "description": "Your heart is a delivery service speeding up for a rush order: running muscles burn oxygen faster, so the pump works harder to keep the deliveries coming. The thumping is logistics, not panic.",
+  "publishedAt": "2026-12-02",
+  "updatedAt": "2026-12-02",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-02",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "hero": {
+    "src": "/images/body.webp",
+    "alt": "A simple illustration of the human body",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "heart",
+    "exercise",
+    "body"
+  ],
+  "sources": [
+    {
+      "title": "Heart rate | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Heart_rate",
+      "accessedAt": "2026-12-02"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-02",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 2 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Muscles order, the heart delivers",
+      "paragraphs": [
+        "Blood carries oxygen to your muscles and carries their waste away. At rest the orders are modest and a resting heart beats roughly 60 to 100 times a minute in adults, slower in fit people and faster in children. The moment you run, muscles multiply their oxygen order — and the heart answers by beating faster and squeezing harder, raising delivery within seconds.",
+        "The signal is automatic: sensors tracking blood chemistry and pressure tell the brain demand has risen, and the brain adjusts the heart like a thermostat adjusting a boiler. You never have to remember to do it."
+      ]
+    },
+    {
+      "heading": "Why fitness slows the resting beat",
+      "paragraphs": [
+        "A trained heart grows stronger and ejects more blood per beat, so it needs fewer beats to do the same resting job — which is why athletes often have strikingly slow resting pulses. The recovery tells the story too: the fitter you are, the sooner after stopping your heart settles back down.",
+        "Try it: count your pulse for 15 seconds at rest, multiply by four, then repeat a minute after climbing stairs briskly. The two numbers, and how fast the second falls back to the first, are your heart's own progress report."
+      ]
+    }
+  ],
+  "takeaway": "Running multiplies the muscles' oxygen orders, so the heart beats faster and harder to deliver — and fitness shows in how quickly it settles afterwards.",
+  "fiction": false
+}

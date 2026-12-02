@@ -1,0 +1,72 @@
+{
+  "id": "together-draft-2026-12-02-a-family-handprint-mural",
+  "slug": "a-family-handprint-mural-that-grows",
+  "brand": "together",
+  "contentType": "activity",
+  "title": "A family handprint mural that grows every year",
+  "description": "One long sheet of paper, one handprint per person per year, dated underneath: within three years the mural becomes the family's growth chart and its happiest argument about who has changed most.",
+  "publishedAt": "2026-12-02",
+  "updatedAt": "2026-12-02",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-02",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "hero": {
+    "src": "/images/art.webp",
+    "alt": "Art materials and colourful artwork",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "handprints",
+    "family",
+    "art"
+  ],
+  "sources": [
+    {
+      "title": "Handprint | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Handprint",
+      "accessedAt": "2026-12-02"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-02",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 2 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Start the mural",
+      "paragraphs": [
+        "Tape a long roll of paper along a hallway wall or lay it on a table. Each person coats one palm in washable paint, presses firmly without wiggling, and lifts straight up. Write the name, age and date under each print in pencil before the paint dries and the evidence becomes anonymous.",
+        "Choose a colour per person and keep it for life — in five years you will read the mural by colour before you read the names. Babies contribute a footprint, which reliably steals the show."
+      ]
+    },
+    {
+      "heading": "The yearly ritual",
+      "paragraphs": [
+        "Repeat on the same date each year — a birthday, New Year's Day, the first day of school — adding a fresh column of prints beside the last. Hands stop growing; the mural's story changes from size to style, as small children start signing their own names.",
+        "Photograph the mural each year before storing it rolled in a tube. Paper fades and tears; the photograph is the backup of the family archive."
+      ]
+    }
+  ],
+  "takeaway": "One dated handprint per person per year, one colour each for life: a mural that turns growing up into something you can see on a wall.",
+  "fiction": false,
+  "materials": [
+    "A long roll of paper",
+    "Washable paints in one colour per person",
+    "Pencils for names and dates",
+    "Tape, and a tube for storage",
+    "Old clothes or aprons, and a bowl of water and towel for hands"
+  ],
+  "supervision": "A grown-up supervises painting, protects walls and floors, and does the lifting of very small children to the paper.",
+  "safetyNotes": [
+    "Use washable, non-toxic paints only, and check for skin sensitivities first.",
+    "Wipe paint off hands promptly; keep paint away from eyes and mouths."
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "grow-quiz-grow-quiz-pulse-count-732",
+  "scheduledDate": "2031-03-28",
+  "brand": "grow",
+  "prompt": "You count your pulse and feel 18 beats in 15 seconds. What is your heart rate in beats per minute?",
+  "options": [
+    {
+      "id": "a",
+      "text": "18 beats per minute"
+    },
+    {
+      "id": "b",
+      "text": "36 beats per minute"
+    },
+    {
+      "id": "c",
+      "text": "72 beats per minute"
+    },
+    {
+      "id": "d",
+      "text": "90 beats per minute"
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": "Fifteen seconds is a quarter of a minute, so multiply the count by four: 18 × 4 = 72 beats per minute — a perfectly ordinary resting heart rate.",
+  "difficulty": "easy",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "sources": [
+    {
+      "title": "Heart rate | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Heart_rate",
+      "accessedAt": "2026-12-02"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-02",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}
