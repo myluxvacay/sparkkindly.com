@@ -697,16 +697,25 @@ export async function remindNonResponders(
           `Let us know if you can make it: ${base}/family/rsvp/g/${token}/`,
         ].join('\n'),
       });
-      // The mail is on its way: stamp the derived hash (a no-op for current rows,
-      // the one-time repair for pre-derivation rows — see the header comment).
-      await db.query('UPDATE hub_event_guests SET guest_token_hash = $2, generation = $3 WHERE id = $1', [
-        row.id, hash(token), generation,
-      ]);
-      result.sent++;
     } catch {
       // Send failed: release the claim and leave the guest's existing link untouched.
       await db.query('UPDATE hub_event_guests SET reminded_at = $2 WHERE id = $1', [row.id, row.reminded_at]);
       result.failed++;
+      continue;
+    }
+    result.sent++;
+    // The mail is on its way: stamp the derived hash (a no-op for current rows,
+    // the one-time repair for pre-derivation rows — see the header comment). The
+    // generation guard keeps a concurrent regeneration + re-invitation (which
+    // moved the row to a newer generation during the send) as the last write,
+    // and a stamp failure is only logged — the reminder itself already landed,
+    // and the next reminder re-stamps.
+    try {
+      await db.query('UPDATE hub_event_guests SET guest_token_hash = $2, generation = $3 WHERE id = $1 AND generation = $3', [
+        row.id, hash(token), generation,
+      ]);
+    } catch (err) {
+      console.error('celebration reminder link stamp failed:', (err as Error).message);
     }
   }
   return result;
