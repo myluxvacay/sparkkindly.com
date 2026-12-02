@@ -393,11 +393,14 @@ export async function updateEvent(db: Db, circleId: string, actorId: string, eve
     );
     if (r.rowCount !== 1) return false;
     // Turning a celebration back into a plain event retires its invite link for
-    // good (Phase 2.8 review finding L5): guest rows and photos stay on record,
-    // unreachable, and re-celebrating later starts with a fresh link — a host who
-    // "removed" the celebration is never surprised by the old link reviving.
+    // good (Phase 2.8 review finding L5): the invite row goes AND every guest's
+    // personal token is wiped — otherwise re-celebrating later would revive the
+    // old emailed links (a fresh invite restarts at generation 1, matching the
+    // surviving rows). Guest rows and photos stay on record, unreachable, and
+    // re-celebrating starts with fresh links throughout.
     if (wasCelebration && !p.celebrationType) {
       await tx.query('DELETE FROM hub_event_invites WHERE event_id = $1', [eventId]);
+      await tx.query('UPDATE hub_event_guests SET guest_token_hash = NULL WHERE event_id = $1', [eventId]);
     }
     await writeParticipants(tx, eventId, p);
     return true;
