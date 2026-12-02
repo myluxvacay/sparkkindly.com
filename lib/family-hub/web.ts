@@ -121,6 +121,11 @@ async function eventInput(d: HubDeps, circleId: string, ctx: AdultContext, form:
     driverUserId: form.get('driver') || null,
     memberIds: form.getAll('member'),
     kidIds: form.getAll('kid'),
+    // Phase 2.8: the celebration section. parseEvent refuses celebration+run and
+    // celebration+recurrence combinations, and ignores these on plain events.
+    celebrationType: form.get('celebration_type') || null,
+    guestNote: form.get('guest_note'),
+    autoRemind: form.get('auto_remind') === 'on' || form.get('auto_remind') === 'true',
   };
 }
 

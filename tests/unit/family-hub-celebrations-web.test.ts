@@ -13,7 +13,8 @@ import { signUp } from '@/lib/accounts/signup';
 import { consumeAccountLink, requestAccountLink } from '@/lib/accounts/sessions';
 import { createCircle, createEvent } from '@/lib/family-hub/repo';
 import { guestsActRequest, hostPhotoUploadRequest, respondSharedRequest, guestPhotoUploadRequest, GUEST_COOKIE } from '@/lib/family-hub/celebration-web';
-import { issueInvite, listGuests, listPhotosForGuest, listPhotosForMember } from '@/lib/family-hub/celebrations';
+import { createEventRequest } from '@/lib/family-hub/web';
+import { getCelebration, issueInvite, listGuests, listPhotosForGuest, listPhotosForMember } from '@/lib/family-hub/celebrations';
 import { readPhoto, storePhoto } from '@/lib/family-hub/photos';
 
 type TestDb = Awaited<ReturnType<typeof newTestDb>>;
@@ -105,6 +106,28 @@ describe('host actions', () => {
     expect(r.headers.get('location')).toContain('r=no');
     const rows = await db.query('SELECT 1 FROM hub_event_invites WHERE event_id = $1', [eventId]);
     expect(rows.rows.length).toBe(0);
+  });
+});
+
+describe('creating a celebration through the event form', () => {
+  it('the celebration fields survive the form; a celebration+run form is refused', async () => {
+    const host = await account();
+    const circle = await createCircle(db, host.id, 'Form Family', 'UTC');
+    if (typeof circle !== 'object' || circle === null) throw new Error('circle failed');
+    const form = {
+      title: 'Form birthday', starts_at: '2026-12-20T15:00', ends_at: '2026-12-20T18:00', recurrence: '',
+      recurrence_until: '', location: 'Park', notes: 'private', celebration_type: 'birthday',
+      guest_note: 'Cake at 4!', auto_remind: 'on',
+    };
+    const ok = await createEventRequest(post(form, { cookie: host.session }), { db, now: NOW }, circle.id);
+    expect(ok.headers.get('location')).toContain('r=added');
+    const rows = await db.query<{ id: string }>('SELECT id FROM hub_events WHERE circle_id = $1', [circle.id]);
+    const ev = await getCelebration(db, circle.id, host.id, rows.rows[0].id);
+    expect(ev?.celebrationType).toBe('birthday');
+    expect(ev?.guestNote).toBe('Cake at 4!');
+    expect(ev?.autoRemind).toBe(true);
+    const bad = await createEventRequest(post({ ...form, title: 'Bad combo', is_run: 'on' }, { cookie: host.session }), { db, now: NOW }, circle.id);
+    expect(bad.headers.get('location')).toContain('r=invalid');
   });
 });
 
