@@ -35,4 +35,15 @@ describe('Header account link', () => {
       expect(html).not.toContain('header-signin');
     }
   });
+
+  // The age-band control moved into the header's world row (owner, 2 Dec 2026), ending the
+  // row immediately left of the More button; it used to be a standalone strip under the
+  // header. Server markup shows the no-band invitation (the stored band is read on mount).
+  it('the age-band control sits in the world row, immediately before More', () => {
+    const html = renderToStaticMarkup(<Header worlds={[]} signIn={false} signedIn={false} />);
+    expect(html).toContain('band-control-header');
+    expect(html).toContain('Who’s exploring?');
+    expect(html).toContain('Pick an age band');
+    expect(html.indexOf('band-control-header')).toBeLessThan(html.indexOf('nav-more'));
+  });
 });

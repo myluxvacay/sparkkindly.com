@@ -4,6 +4,7 @@ import { usePathname } from 'next/navigation';
 import { useEffect, useRef, useState } from 'react';
 import type { World } from '@/lib/public/worlds';
 import WorldIcon from '@/components/WorldIcon';
+import BandControl from '@/components/BandControl';
 
 // Header — Concept A (owner-approved, 2 Dec 2026). Two rows inside a warm cream card:
 // row 1 is the brand (real logo + wordmark + tagline) and the actions (search, theme,
@@ -229,6 +230,10 @@ export default function Header({ worlds, signIn = false, signedIn = false, accou
                   )
                 : worldLink(w),
             )}
+            {/* The age-band control ends the row, immediately left of More (owner, 2 Dec 2026):
+                it used to be a standalone strip under the header. On mobile it becomes a row
+                of the nav panel. It shares the one band state with the footer control. */}
+            <BandControl variant="header" />
             <div
               className="nav-more"
               ref={moreWrap}
