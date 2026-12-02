@@ -356,6 +356,64 @@ describe('invitations and reminders', () => {
     expect(await guestByToken(db, fresh!)).toBeNull();
   });
 
+  it('a pre-derivation (random-token) guest keeps their link through a failed reminder; a sent one repairs the row', async () => {
+    const { host, circleId, eventId } = await celebration();
+    await issueInvite(db, circleId, host.id, eventId, false);
+    // A guest row as the pre-fix code wrote it: a random token, only its hash stored.
+    const legacyToken = 'a1b2c3d4'.repeat(8);
+    await db.query(
+      `INSERT INTO hub_event_guests (event_id, name, email, guest_token_hash, generation, invited_at)
+       VALUES ($1, 'legacy@example.test', 'legacy@example.test', $2, 1, $3)`,
+      [eventId, hash(legacyToken), NOW.toISOString()],
+    );
+    expect((await guestByToken(db, legacyToken))?.guest.email).toBe('legacy@example.test');
+    // Failed send: the claim must not have stamped anything — the old link survives.
+    const failing = async () => { throw new Error('mailer down'); };
+    const r = await remindGuests(db, circleId, host.id, eventId, 'https://x', failing, NOW, ENV);
+    expect(r?.failed).toBe(1);
+    expect((await guestByToken(db, legacyToken))?.guest.email).toBe('legacy@example.test');
+    // Successful send: the reminder carries the derived link, which resolves, and
+    // the row's stored hash is now the derived one (the one-time repair).
+    const ok = mail();
+    const r2 = await remindGuests(db, circleId, host.id, eventId, 'https://x', ok.send, new Date(NOW.getTime() + 60_000), ENV);
+    expect(r2?.sent).toBe(1);
+    const carried = /\/family\/rsvp\/g\/([0-9a-f]{64})\//.exec(ok.sent[0].text)?.[1];
+    expect(carried).toBeTruthy();
+    expect(carried).not.toBe(legacyToken);
+    expect((await guestByToken(db, carried!))?.guest.email).toBe('legacy@example.test');
+    // From here the guest is a derived guest: the next reminder carries the same link.
+    const ok2 = mail();
+    const r3 = await remindGuests(db, circleId, host.id, eventId, 'https://x', ok2.send, new Date(NOW.getTime() + 25 * 60 * 60 * 1000), ENV);
+    expect(r3?.sent).toBe(1);
+    expect(/\/family\/rsvp\/g\/([0-9a-f]{64})\//.exec(ok2.sent[0].text)?.[1]).toBe(carried);
+  });
+
+  it('a guest left behind by a regeneration is not silently re-issued a link by a reminder', async () => {
+    const { host, circleId, eventId } = await celebration();
+    await issueInvite(db, circleId, host.id, eventId, false);
+    const inv = mail();
+    await addGuestsByEmail(db, circleId, host.id, eventId, 'old@example.test', 'https://x', inv.send, NOW, ENV);
+    await issueInvite(db, circleId, host.id, eventId, true); // generation 2 — the guest was never re-invited
+    const { send, sent } = mail();
+    const r = await remindGuests(db, circleId, host.id, eventId, 'https://x', send, NOW, ENV);
+    expect(r?.sent).toBe(0);
+    expect(sent.length).toBe(0);
+  });
+
+  it('without a usable secret, reminders and invitations fail closed and send nothing', async () => {
+    const { host, circleId, eventId } = await celebration();
+    await issueInvite(db, circleId, host.id, eventId, false);
+    const noSecret = { UNSUBSCRIBE_SECRET: 'too-short' };
+    const inv = mail();
+    const r = await addGuestsByEmail(db, circleId, host.id, eventId, 'a@example.test', 'https://x', inv.send, NOW, noSecret);
+    expect(r?.failed).toContain('a@example.test');
+    expect(inv.sent.length).toBe(0);
+    const rem = mail();
+    const rr = await remindGuests(db, circleId, host.id, eventId, 'https://x', rem.send, NOW, noSecret);
+    expect(rr?.sent).toBe(0);
+    expect(rem.sent.length).toBe(0);
+  });
+
   it('the per-account daily invitation budget stops relay batches (M2)', async () => {
     const { host, circleId, eventId } = await celebration();
     // Seed the host's day: 200 invitations already sent today (direct rows).
