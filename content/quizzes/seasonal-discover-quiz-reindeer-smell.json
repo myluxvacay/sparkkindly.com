@@ -1,0 +1,43 @@
+{
+  "id": "discover-quiz-seasonal-2026-12-02-reindeer-smell",
+  "scheduledDate": "2031-04-01",
+  "brand": "discover",
+  "prompt": "Reindeer dig through deep snow to find lichen, their favourite winter food, hidden underneath. Which sense mainly helps a reindeer find food it cannot see under the snow?",
+  "options": [
+    {
+      "id": "a",
+      "text": "Hearing — listening for the lichen growing"
+    },
+    {
+      "id": "b",
+      "text": "Smell — sniffing out the lichen through the snow"
+    },
+    {
+      "id": "c",
+      "text": "Sight — seeing through the snow like X-ray eyes"
+    },
+    {
+      "id": "d",
+      "text": "Taste — licking the snow until it finds some"
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": "Reindeer have an excellent sense of smell, which helps them locate lichen (often called reindeer moss) buried under snow. They then dig with their hooves and antlers to reach it — a winter skill their whole survival depends on.",
+  "difficulty": "medium",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "sources": [
+    {
+      "title": "Reindeer | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Reindeer",
+      "accessedAt": "2026-12-02"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-02",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

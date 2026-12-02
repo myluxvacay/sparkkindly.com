@@ -1,0 +1,43 @@
+{
+  "id": "together-quiz-seasonal-2026-12-02-silent-night",
+  "scheduledDate": "2031-04-02",
+  "brand": "together",
+  "prompt": "One of the world's most loved carols was first sung on Christmas Eve 1818 in a small Austrian village church, with words by Joseph Mohr and music by Franz Gruber. Which carol was it?",
+  "options": [
+    {
+      "id": "a",
+      "text": "Jingle Bells"
+    },
+    {
+      "id": "b",
+      "text": "Silent Night"
+    },
+    {
+      "id": "c",
+      "text": "Away in a Manger"
+    },
+    {
+      "id": "d",
+      "text": "Deck the Halls"
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": "It was 'Silent Night' (in German, 'Stille Nacht'), first performed on Christmas Eve 1818 in Oberndorf, Austria, with Joseph Mohr's words and Franz Xaver Gruber's music, accompanied by guitar. It has since been translated into hundreds of languages.",
+  "difficulty": "medium",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "sources": [
+    {
+      "title": "Silent Night | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Silent_Night",
+      "accessedAt": "2026-12-02"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-02",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

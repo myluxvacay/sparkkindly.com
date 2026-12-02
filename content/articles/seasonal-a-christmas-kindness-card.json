@@ -1,0 +1,82 @@
+{
+  "id": "together-seasonal-2026-12-02-kindness-card",
+  "slug": "a-christmas-kindness-card-for-a-neighbour",
+  "brand": "together",
+  "contentType": "activity",
+  "title": "A Christmas kindness card for a neighbour",
+  "description": "The very first Christmas cards were printed in 1843 — this year, make one by hand for a neighbour. One card, one kind sentence, one doorstep delivery: a small tradition worth restarting.",
+  "ageBands": [
+    "3-5",
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-02",
+  "updatedAt": "2026-12-02",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-02",
+  "hero": {
+    "src": "/images/kindness.webp",
+    "alt": "Friends stacking their hands together",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "christmas",
+    "kindness",
+    "cards",
+    "giving",
+    "christmas-seasonal-2026"
+  ],
+  "sources": [
+    {
+      "title": "Christmas card | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Christmas_card",
+      "accessedAt": "2026-12-02"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-02",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 2 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "A tradition from 1843",
+      "paragraphs": [
+        "The first printed Christmas card was made in London in 1843 for Sir Henry Cole, who had too many letters to answer by hand. Cards soon became a Christmas habit around the world — a small piece of kindness that travels through the post.",
+        "A handmade card does the same job with one extra ingredient: time. Choosing one neighbour and writing one true, kind sentence is the whole activity."
+      ]
+    },
+    {
+      "heading": "Make the card",
+      "paragraphs": [
+        "Fold a sheet of card in half. On the front, draw one simple winter picture — a star, a fox, a tree, a candle in a window. Inside, write the neighbour's name, one kind sentence about something real (their garden, their smile, the help they gave this year), and who it is from.",
+        "Younger children can add a handprint or a drawing and dictate their sentence to a grown-up, who writes it exactly as said — dictated sentences are usually the best ones."
+      ]
+    },
+    {
+      "heading": "Deliver it together",
+      "paragraphs": [
+        "Walk the card round together and post it through the letterbox, or knock and hand it over with a 'Happy Christmas'. If your neighbour celebrates a different festival — or none — a card that simply says you are glad they are your neighbour is welcome all the same."
+      ]
+    }
+  ],
+  "takeaway": "One handmade card, one true kind sentence, delivered together: the 1843 Christmas-card tradition at its simplest and best.",
+  "fiction": false,
+  "materials": [
+    "A sheet of card or thick paper",
+    "Crayons, pencils or paints",
+    "An envelope (optional)",
+    "A grown-up to walk with"
+  ],
+  "supervision": "A grown-up helps with writing for younger children and walks with the child to deliver the card.",
+  "safetyNotes": [
+    "Deliver in daylight or with a grown-up after dark.",
+    "Post through the letterbox if nobody answers — never open a stranger's door or go inside.",
+    "Use washable art materials and protect clothes and tables."
+  ],
+  "screenFreeExtension": "Make one extra card for someone far away and post it — then mark the delivery day on the calendar and wait for the reply the old-fashioned way.",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

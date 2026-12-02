@@ -1,0 +1,60 @@
+{
+  "id": "discover-seasonal-2026-12-02-fact-wise-men-number",
+  "slug": "fact-the-bible-never-says-three-wise-men",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "Fact: the Bible never says there were three wise men",
+  "description": "Three kings ride across a million Christmas cards — but Matthew's Gospel never gives the wise men a number. It names three gifts, and tradition did the counting. A short, sourced fact card.",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-02",
+  "updatedAt": "2026-12-02",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-02",
+  "hero": {
+    "src": "/images/words.webp",
+    "alt": "A grand library hall glowing warmly",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "christmas",
+    "bible-fact",
+    "wise-men",
+    "christmas-seasonal-2026"
+  ],
+  "sources": [
+    {
+      "title": "Biblical Magi | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Biblical_Magi",
+      "accessedAt": "2026-12-02"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-02",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 2 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "The fact",
+      "paragraphs": [
+        "Read Matthew's account closely and you will not find the number three. The Gospel says wise men (magi) came from the east and brought three gifts — gold, frankincense and myrrh — but it never says how many men carried them.",
+        "Over the centuries, tradition counted the gifts and pictured three visitors, later giving them names and crowns. It is a lovely tradition — it just is not a number the Bible itself gives."
+      ]
+    },
+    {
+      "heading": "Tell it at the table",
+      "paragraphs": [
+        "Next time you see a nativity scene, count the wise men, then count the gifts in Matthew's story. Tradition and text are both worth knowing — and now you know which is which."
+      ]
+    }
+  ],
+  "takeaway": "Fact: Matthew names three gifts — gold, frankincense and myrrh — but never says there were three wise men; the number came from tradition counting the gifts.",
+  "fiction": false,
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

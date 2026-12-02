@@ -1,0 +1,51 @@
+{
+  "id": "kids-quiz-seasonal-2026-12-02-snow-falls",
+  "scheduledDate": "2031-04-03",
+  "brand": "kids",
+  "prompt": "In winter, soft white flakes fall from the sky and cover the ground. What are the flakes made of?",
+  "options": [
+    {
+      "id": "a",
+      "text": "Frozen water — tiny ice crystals"
+    },
+    {
+      "id": "b",
+      "text": "White feathers from the clouds"
+    },
+    {
+      "id": "c",
+      "text": "Tiny pieces of white paper"
+    },
+    {
+      "id": "d",
+      "text": "Cold white sand"
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": "Snowflakes are tiny crystals of frozen water. High in a cold cloud, water vapour freezes onto specks of dust and grows into a crystal — and every snowflake grows with six sides.",
+  "difficulty": "easy",
+  "ageBands": [
+    "3-5",
+    "6-8"
+  ],
+  "sources": [
+    {
+      "title": "Snow | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Snow",
+      "accessedAt": "2026-12-02"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-02",
+  "ageGuidance": "Ages 3 to 8, answering with a grown-up.",
+  "materials": [
+    "No materials needed"
+  ],
+  "supervision": "A grown-up reads the question and the answers aloud with the child.",
+  "safetyNotes": [
+    "No safety concerns — this is a read-aloud winter quiz."
+  ],
+  "screenFreeExtension": "On the next snowy day, catch snowflakes on a cold dark glove and look for their six-sided shapes with a magnifying glass, with a grown-up.",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

@@ -1,0 +1,60 @@
+{
+  "id": "discover-seasonal-2026-12-02-fact-electric-lights",
+  "slug": "fact-the-first-electric-christmas-lights",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "Fact: the first electric Christmas lights lit up in 1882",
+  "description": "Before fairy lights, Christmas trees held real candles. In 1882 Edward Johnson, who worked with Thomas Edison, wired 80 red, white and blue bulbs around his tree — and it rotated. A short, sourced fact card.",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-02",
+  "updatedAt": "2026-12-02",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-02",
+  "hero": {
+    "src": "/images/fireflies.webp",
+    "alt": "Fireflies glowing over a meadow at dusk",
+    "width": 1200,
+    "height": 800,
+    "credit": "AI-generated image · SparkKindly",
+    "rights": "Generated for SparkKindly; owner-approved for publication on 2026-11-16"
+  },
+  "tags": [
+    "christmas",
+    "lights",
+    "history",
+    "christmas-seasonal-2026"
+  ],
+  "sources": [
+    {
+      "title": "Christmas lights | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Christmas_lights",
+      "accessedAt": "2026-12-02"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-02",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 2 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "The fact",
+      "paragraphs": [
+        "For centuries, Christmas trees were lit with real candles — beautiful, and a real fire risk. In 1882, just a few years after the practical light bulb arrived, Edward H. Johnson, a colleague of Thomas Edison, hand-wired 80 red, white and blue electric bulbs around the Christmas tree in his New York home and set the tree slowly turning.",
+        "Electric tree lights were far too expensive for most families at first, so candles stayed on trees for decades. Today the descendants of Johnson's 80 bulbs outline whole streets each December."
+      ]
+    },
+    {
+      "heading": "Tell it at the table",
+      "paragraphs": [
+        "Johnson's tree had 80 bulbs. Count the lights on your tree or in your window this year — most modern strings pass 80 before you reach the second branch."
+      ]
+    }
+  ],
+  "takeaway": "Fact: the first electric Christmas tree lights were Edward Johnson's 80 hand-wired red, white and blue bulbs in 1882 — on a tree that slowly rotated.",
+  "fiction": false,
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

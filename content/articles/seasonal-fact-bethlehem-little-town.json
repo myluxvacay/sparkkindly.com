@@ -1,0 +1,60 @@
+{
+  "id": "discover-seasonal-2026-12-02-fact-bethlehem",
+  "slug": "fact-bethlehem-the-little-town",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "Fact: Bethlehem, the little town of the Christmas story",
+  "description": "Both Matthew and Luke place Jesus' birth in Bethlehem — a small town that the prophet Micah had named hundreds of years earlier. A short, sourced fact card.",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-02",
+  "updatedAt": "2026-12-02",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-02",
+  "hero": {
+    "src": "/images/history.webp",
+    "alt": "An ancient stone pillar in grass",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "christmas",
+    "bible-fact",
+    "bethlehem",
+    "christmas-seasonal-2026"
+  ],
+  "sources": [
+    {
+      "title": "Bethlehem | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bethlehem",
+      "accessedAt": "2026-12-02"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-02",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 2 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "The fact",
+      "paragraphs": [
+        "The Christmas story names a very small town. In Luke's Gospel, Mary and Joseph travel to Bethlehem because Joseph's family line came from there, and Jesus is born in that town. Matthew's Gospel also places the birth in Bethlehem.",
+        "Hundreds of years earlier, the prophet Micah had written of Bethlehem as the place a ruler for Israel would come from — which is why this little town, rather than a great city, sits at the centre of the Christmas story. Bethlehem lies about 10 kilometres south of Jerusalem, and its name is often explained as 'house of bread' in Hebrew."
+      ]
+    },
+    {
+      "heading": "Tell it at the table",
+      "paragraphs": [
+        "Ask your family: why do you think the Christmas story's most important birth happens in a small town instead of a palace city? There is no single right answer — small places mattering is one of the story's favourite surprises."
+      ]
+    }
+  ],
+  "takeaway": "Fact: Matthew and Luke both place Jesus' birth in Bethlehem, the small town Micah had named long before — 'house of bread', about 10 km from Jerusalem.",
+  "fiction": false,
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

@@ -1,0 +1,67 @@
+{
+  "id": "discover-seasonal-2026-12-02-christmas-star",
+  "slug": "the-star-that-guided-the-wise-men",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "The star that guided the wise men",
+  "description": "Matthew's Gospel tells of a star that led wise men from the east to Bethlehem. What might they have seen in the winter sky? A gentle look at the story and the stars above it.",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-02",
+  "updatedAt": "2026-12-02",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-02",
+  "hero": {
+    "src": "/images/space.webp",
+    "alt": "A starry sky over snowy mountains",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "christmas",
+    "stars",
+    "bible-story",
+    "christmas-seasonal-2026"
+  ],
+  "sources": [
+    {
+      "title": "Star of Bethlehem | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Star_of_Bethlehem",
+      "accessedAt": "2026-12-02"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-02",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 2 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "A star in the story",
+      "paragraphs": [
+        "In the Christmas story in Matthew's Gospel, wise men from the east say they saw a star rise, and they followed it until it rested over the place where the child Jesus was. For the storytellers of the time, a special star was a sign that someone important had arrived.",
+        "The Bible does not describe the star like a science report — it tells where the star led, not what it was made of. That is why people have wondered about it for nearly two thousand years."
+      ]
+    },
+    {
+      "heading": "What could it have been?",
+      "paragraphs": [
+        "Star-watchers have suggested several natural sights: two planets passing very close together so they looked like one bright light, a comet with a shining tail, or a brand-new star appearing where none had been seen before. Each idea fits part of the story, and none can be proved — which is part of why the star is still talked about.",
+        "What we can do is what the wise men did: go outside on a clear winter night and look up. Winter skies in the northern hemisphere are often the clearest of the year, because cold air holds less haze."
+      ]
+    },
+    {
+      "heading": "Try it: a Christmas star walk",
+      "paragraphs": [
+        "On the next clear evening, wrap up warm, take a grown-up, and find the brightest 'star' in the sky — it may actually be a planet such as Jupiter or Venus, shining steadily instead of twinkling. Talk about the journey the wise men made, following their light a little further each night."
+      ]
+    }
+  ],
+  "takeaway": "The Christmas star is a signpost in a story, not a science puzzle with one answer — and a clear winter night is still the best place to wonder about it.",
+  "fiction": false,
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}
