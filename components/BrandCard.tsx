@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { brands, isBrand } from '@/lib/config';
 import type { World } from '@/lib/public/worlds';
+import WorldIcon from '@/components/WorldIcon';
 
 // Worlds defined in lib/config.ts keep their written blurb; any other world uses its stored description.
 export default function BrandCard({ world, index }: { world: World; index: number }) {
@@ -8,8 +9,8 @@ export default function BrandCard({ world, index }: { world: World; index: numbe
   return (
     <Link className={`world-card world-${world.color ?? 'gold'}`} href={`/${world.slug}/`}>
       <div className="world-top">
-        <span className="world-number">0{index + 1}</span>
-        <span className="world-icon" aria-hidden="true">{world.icon}</span>
+        <span className="world-number">{index + 1}</span>
+        <span className="world-icon" aria-hidden="true"><WorldIcon slug={world.slug} fallback={world.icon} /></span>
       </div>
       <h3>{world.name}</h3>
       <p>{blurb}</p>

@@ -779,3 +779,68 @@ html[data-theme="dark"] .band-control-top{color:var(--muted)}
 .hub-group h2{margin-bottom:8px}
 @media(max-width:800px){.hub-topic-cards{grid-template-columns:1fr}}
 html[data-theme="dark"] .hub-topic-card p:last-child{color:var(--muted)}
+
+/* Unslop polish pass — homepage (owner-approved direction, 2 Dec 2026).
+   Warm, bookish, unhurried: a well-loved children's library. The cream/plum neutrals stay;
+   only two moments carry the colour — the dark-plum Daily Spark panel and the warm Together
+   photograph. Rules are scoped to the homepage's own sections and components so other pages
+   keep their chrome. Pass order follows the skill: spacing, colour, icons, copy, type,
+   layout, details, visuals, motion. */
+
+/* 1. Spacing — the homepage rhythm returns to the 4px grid. */
+.world-grid{gap:16px}
+.world-card{padding:24px}
+.world-top{margin-bottom:16px}
+.world-card p{margin-bottom:16px}
+.section-heading .eyebrow{margin-bottom:12px}
+.story-copy .eyebrow{margin-bottom:16px}
+.hero .hero-actions{margin-top:32px}
+.together-feature{padding-inline:96px}
+.spark-hero h1{margin-bottom:16px}
+@media(max-width:1100px){.together-feature{padding-inline:48px}}
+@media(max-width:800px){.together-feature{padding-inline:0}}
+
+/* 2. Colour — world tints leave the chrome. World cards sit on quiet paper, the story-card
+   world chips go neutral (the name still says the world), and the card shadow turns neutral.
+   The six hues now live in the content, and in the two moments above. */
+.world-card,.world-sage,.world-coral,.world-sky{background:var(--paper);border-color:var(--line)}
+.world-card:hover{transform:none;box-shadow:0 2px 12px #30243814;border-color:var(--plum)}
+.latest-section .brand-label{background:#f1e8d8;color:#302438}
+.latest-section .card-tile{background:#f3ecdf;color:var(--plum)}
+html[data-theme="dark"] .world-card:hover{background:#342344}
+html[data-theme="dark"] .latest-section .card-tile{background:#342344;color:var(--gold)}
+
+/* 3. Icons — one drawn set (components/WorldIcon.tsx), ink-coloured, no filled circles.
+   The glyph fallback for non-brand worlds keeps the old size so it never shouts. */
+.world-icon{width:auto;height:auto;background:transparent;border-radius:0;color:var(--plum)}
+.world-sage .world-icon,.world-coral .world-icon,.world-sky .world-icon{background:transparent}
+.world-icon svg{width:30px;height:30px;display:block}
+.latest-section .card-tile svg{width:28px;height:28px;display:block}
+
+/* 4/5. Copy and type — labels speak in sentence case at a readable size, headings take
+   their hierarchy from size rather than weight, and emphasis is colour, not italic.
+   (The sentence-case strings themselves live in app/page.tsx.) */
+.spark-hero .eyebrow,.section-heading .eyebrow,.circles-feature .eyebrow,.story-copy .eyebrow,.mission .eyebrow,.hero .eyebrow{text-transform:none;letter-spacing:.4px;font-weight:500;font-size:12px}
+.poster-label{font-size:11px;letter-spacing:.4px}
+.hero-bottom span:first-child{font-size:11px;letter-spacing:.4px}
+.hero-bottom span:last-child{font-style:normal}
+.hero h1 em{font-style:normal}
+.spark-hero h1,.spark-hero-title,.section-heading h2,.circles-feature h2,.latest-section .content-card h3{font-weight:500}
+.hero h1{font-family:var(--serif);font-weight:500}
+.world-card h3{font-family:var(--serif);font-weight:500}
+.world-number{font-size:11px;letter-spacing:.5px;font-variant-numeric:tabular-nums;color:var(--muted)}
+
+/* 6. Layout — the worlds become a library index, two rows of three with room to breathe,
+   instead of six matching feature cards in a row. */
+.world-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:580px){.world-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.world-card{padding:20px}}
+
+/* 9. Motion — hover is a surface or border change on the homepage; nothing lifts or zooms. */
+.spark-hero .button:hover,.hero .button:hover,.circles-feature .button:hover,.story-copy .button:hover{transform:none}
+.latest-section .content-card:hover img{transform:none}
+
+/* Signature — the librarian's date-stamp on the Daily Spark card, rotated a few degrees
+   the way a real stamp lands. It never takes clicks from the quiz beneath it. */
+.spark-panel-wrap{position:relative}
+.date-stamp{position:absolute;top:14px;right:16px;z-index:2;transform:rotate(-4deg);padding:6px 10px;border:1.5px solid var(--gold);border-radius:4px;background:#241529;color:var(--gold);font-family:ui-monospace,'Courier New',monospace;font-size:11px;letter-spacing:1px;text-transform:uppercase;pointer-events:none}
+@media(max-width:580px){.date-stamp{top:12px;right:12px;font-size:10px;padding:5px 8px}}

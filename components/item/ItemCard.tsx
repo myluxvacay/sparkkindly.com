@@ -4,6 +4,7 @@ import { cardHref } from '@/lib/items/card-href';
 import type { World } from '@/lib/public/worlds';
 import { readImage } from '@/lib/public/body';
 import { bandChipLabel } from '@/lib/age-bands';
+import WorldIcon from '@/components/WorldIcon';
 
 const KIND_LABEL: Record<string, string> = { article: 'Read', quiz: 'Quiz', game: 'Game' };
 
@@ -59,7 +60,7 @@ export default function ItemCard({ item, world, headingLevel = 3, variant = 'row
             <img src={image.src} alt="" width={208} height={156} loading="lazy" />
           </span>
         ) : (
-          <span className={`card-tile ${world?.color ?? 'gold'}`} aria-hidden="true">{world?.icon ?? '✦'}</span>
+          <span className={`card-tile ${world?.color ?? 'gold'}`} aria-hidden="true"><WorldIcon slug={world?.slug} fallback={world?.icon ?? '✦'} /></span>
         )}
         <div className="card-body">
           {meta}
@@ -71,7 +72,7 @@ export default function ItemCard({ item, world, headingLevel = 3, variant = 'row
   }
   return (
     <article className="content-card" data-bands={item.ageBands.join(',')}>
-      <span className={`card-tile ${world?.color ?? 'gold'}`} aria-hidden="true">{world?.icon ?? '✦'}</span>
+      <span className={`card-tile ${world?.color ?? 'gold'}`} aria-hidden="true"><WorldIcon slug={world?.slug} fallback={world?.icon ?? '✦'} /></span>
       <div className="card-body">
         {meta}
         {heading}
