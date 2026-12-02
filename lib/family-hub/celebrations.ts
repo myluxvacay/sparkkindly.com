@@ -635,10 +635,14 @@ export async function remindGuests(
 // reminder is the same string the invitation carried — following it after any
 // number of reminders lands on the guest's page, never a dead link (owner fix,
 // Dec 1, 2026; reminders previously minted a fresh token per send, retiring the
-// invitation's link). The claim UPDATE also re-stamps the row's stored hash with
-// the derived value under the current generation: a no-op for any row emailed
-// since derivation shipped, and a one-time repair for older rows — it cannot
-// retire a working link, because the derived token IS the working link.
+// invitation's link). Only guests whose link is still of the CURRENT generation
+// are reminded: a guest the host left behind at a regeneration is re-issued a
+// link only by the deliberate re-invitation path, never silently by a reminder.
+// After a successful send the row's stored hash is stamped with the derived
+// value under the current generation — a no-op for any row emailed since
+// derivation shipped, and a one-time repair for older rows, landed only once
+// the replacement link is actually on its way (the M4 ordering: a failed send
+// changes nothing about any guest's link).
 export async function remindNonResponders(
   db: Db,
   eventId: string,
@@ -654,9 +658,10 @@ export async function remindNonResponders(
   const due = await db.query<GuestRow>(
     `SELECT ${GUEST_COLS} FROM hub_event_guests
      WHERE event_id = $1 AND status = 'invited' AND email IS NOT NULL AND invited_at IS NOT NULL
+       AND generation = $4
        AND (reminded_at IS NULL OR reminded_at < $2)
      ORDER BY created_at LIMIT $3`,
-    [eventId, new Date(now.getTime() - GUEST_LIMITS.reminderCooldownMs).toISOString(), GUEST_LIMITS.remindersPerAction],
+    [eventId, new Date(now.getTime() - GUEST_LIMITS.reminderCooldownMs).toISOString(), GUEST_LIMITS.remindersPerAction, generation],
   );
   const result = { sent: 0, skipped: 0, failed: 0 };
   for (const row of due.rows) {
@@ -668,12 +673,12 @@ export async function remindNonResponders(
     }
     // Claim the guest atomically BEFORE sending (review finding L1: two reminder
     // paths racing — host button vs worker — must not both mail the same guest).
-    // Nothing about the claim can break the guest's link: the stamped hash is the
-    // derived token's, which is the link every email for this guest carries.
+    // The claim touches only the cooldown stamp: a send that then fails leaves
+    // every link exactly as it was (finding M4).
     const claim = await db.query(
-      `UPDATE hub_event_guests SET reminded_at = $2, updated_at = $2, guest_token_hash = $4, generation = $5 WHERE id = $1
+      `UPDATE hub_event_guests SET reminded_at = $2, updated_at = $2 WHERE id = $1
        AND (reminded_at IS NULL OR reminded_at < $3) RETURNING id`,
-      [row.id, now.toISOString(), new Date(now.getTime() - GUEST_LIMITS.reminderCooldownMs).toISOString(), hash(token), generation],
+      [row.id, now.toISOString(), new Date(now.getTime() - GUEST_LIMITS.reminderCooldownMs).toISOString()],
     );
     if (claim.rowCount !== 1) {
       result.skipped++;
@@ -692,10 +697,14 @@ export async function remindNonResponders(
           `Let us know if you can make it: ${base}/family/rsvp/g/${token}/`,
         ].join('\n'),
       });
+      // The mail is on its way: stamp the derived hash (a no-op for current rows,
+      // the one-time repair for pre-derivation rows — see the header comment).
+      await db.query('UPDATE hub_event_guests SET guest_token_hash = $2, generation = $3 WHERE id = $1', [
+        row.id, hash(token), generation,
+      ]);
       result.sent++;
     } catch {
-      // Send failed: release the claim. The guest's link is untouched either way —
-      // it is derived, not rotated, so there is nothing to roll back.
+      // Send failed: release the claim and leave the guest's existing link untouched.
       await db.query('UPDATE hub_event_guests SET reminded_at = $2 WHERE id = $1', [row.id, row.reminded_at]);
       result.failed++;
     }
