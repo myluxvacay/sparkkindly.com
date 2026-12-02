@@ -28,8 +28,12 @@ import type { Db, Queryable } from '@/lib/db';
 import { isUuid } from '@/lib/accounts/pin';
 import { hash, newToken } from '@/lib/tokens';
 import type { EmailMessage } from '@/lib/email';
-import { getEvent, type CelebrationType, type HubEvent } from './repo';
 import { cleanName } from './rules';
+
+// The celebration kinds (mirrors the union in ./repo — defined here too because
+// this module must not import repo.ts: repo pulls in the push stack, whose
+// dependencies import bare Node builtins and would break the worker bundle).
+export type CelebrationType = 'birthday' | 'graduation' | 'party' | 'other';
 
 export type SendFn = (m: EmailMessage) => Promise<unknown>;
 
@@ -94,10 +98,40 @@ export const formatWhen = (startsAt: Date, endsAt: Date, tz: string): string => 
 // ---- Member-side gate ----
 
 // The celebration behind a member-scoped call, or null: non-member, missing event and
-// "not a celebration" all read the same.
-export async function getCelebration(db: Queryable, circleId: string, userId: string, eventId: string): Promise<HubEvent | null> {
-  const e = await getEvent(db, circleId, userId, eventId);
-  return e && e.celebrationType !== null ? e : null;
+// "not a celebration" all read the same. Implemented directly (not via repo.ts) for
+// the worker-bundle reason noted at the CelebrationType definition.
+export type Celebration = {
+  id: string;
+  circleId: string;
+  createdBy: string;
+  title: string;
+  startsAt: Date;
+  endsAt: Date;
+  location: string | null;
+  celebrationType: CelebrationType;
+  guestNote: string | null;
+  autoRemind: boolean;
+};
+
+export async function getCelebration(db: Queryable, circleId: string, userId: string, eventId: string): Promise<Celebration | null> {
+  if (!isUuid(eventId)) return null;
+  const member = await db.query('SELECT 1 FROM hub_circle_members WHERE circle_id = $1 AND user_id = $2', [circleId, userId]);
+  if (!member.rows[0]) return null;
+  const r = await db.query<{
+    id: string; circle_id: string; created_by: string; title: string; starts_at: string; ends_at: string;
+    location: string | null; celebration_type: CelebrationType; guest_note: string | null; auto_remind: boolean;
+  }>(
+    `SELECT id, circle_id, created_by, title, starts_at, ends_at, location, celebration_type, guest_note, auto_remind
+     FROM hub_events WHERE circle_id = $1 AND id = $2 AND celebration_type IS NOT NULL`,
+    [circleId, eventId],
+  );
+  const x = r.rows[0];
+  if (!x) return null;
+  return {
+    id: x.id, circleId: x.circle_id, createdBy: x.created_by, title: x.title,
+    startsAt: new Date(x.starts_at), endsAt: new Date(x.ends_at), location: x.location,
+    celebrationType: x.celebration_type, guestNote: x.guest_note, autoRemind: x.auto_remind,
+  };
 }
 
 async function hostEmail(db: Queryable, userId: string): Promise<string | null> {
