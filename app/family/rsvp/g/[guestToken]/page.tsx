@@ -6,6 +6,7 @@ import { notFound } from 'next/navigation';
 import RsvpPage from '@/components/family-hub/RsvpPage';
 import { getDb } from '@/lib/db';
 import { guestByToken, listPhotosForGuest } from '@/lib/family-hub/celebrations';
+import { circleHomeZip, giftCards, occasionForCelebration } from '@/lib/family-hub/deals';
 
 export const metadata = { robots: { index: false, follow: false } };
 export const dynamic = 'force-dynamic';
@@ -23,5 +24,11 @@ export default async function PersonalRsvpPage({
   const resolved = await guestByToken(database, guestToken);
   if (!resolved) notFound();
   const photos = await listPhotosForGuest(database, resolved.view.eventId);
-  return <RsvpPage view={resolved.view} me={resolved.guest} photos={photos} base={`/family/rsvp/g/${guestToken}/`} r={r} />;
+  const cards = resolved.view.showGiftIdeas
+    ? ((await giftCards(database, {
+        occasion: occasionForCelebration(resolved.view.celebrationType),
+        zip: (await circleHomeZip(database, resolved.view.circleId)) ?? undefined,
+      })) ?? [])
+    : [];
+  return <RsvpPage view={resolved.view} me={resolved.guest} photos={photos} base={`/family/rsvp/g/${guestToken}/`} r={r} giftCards={cards} />;
 }

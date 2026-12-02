@@ -6,6 +6,7 @@ import CelebrationInviteLink from '@/components/family-hub/CelebrationInviteLink
 import { getDb } from '@/lib/db';
 import { getCircle } from '@/lib/family-hub/repo';
 import { getCelebration, getInviteState, listGuests, listPhotosForMember, formatWhen, GUEST_LIMITS, type Guest } from '@/lib/family-hub/celebrations';
+import { getDealSettings, giftCards, occasionForCelebration } from '@/lib/family-hub/deals';
 import { requireHubAdult, circleOr404 } from '@/lib/family-hub/next';
 
 export const metadata = { robots: { index: false, follow: false } };
@@ -28,6 +29,8 @@ const MESSAGES: Record<string, string> = {
   'photo-no': 'That photo could not be added — photos must be JPG, PNG or WebP images up to 12 MB.',
   'photo-saved': 'Photo updated.',
   'photo-deleted': 'Photo deleted.',
+  'gift-on': 'Gift ideas are ON for your guest page — guests will see the gift cards below.',
+  'gift-off': 'Gift ideas are OFF for your guest page.',
   no: 'That did not work — please try again.',
 };
 
@@ -59,6 +62,10 @@ export default async function GuestsPage({
   const invite = await getInviteState(database, circleId, ctx.account.id, eventId);
   const dash = circleOr404(await listGuests(database, circleId, ctx.account.id, eventId));
   const photos = (await listPhotosForMember(database, circleId, ctx.account.id, eventId)) ?? [];
+  // Partner gift cards for this celebration's occasion — the host always sees
+  // them here; guests see them only while the gift-ideas switch is on.
+  const dealSettings = await getDealSettings(database, circleId, ctx.account.id);
+  const cards = (await giftCards(database, { occasion: occasionForCelebration(event.celebrationType), zip: dealSettings?.homeZip ?? undefined })) ?? [];
   const { attending, declined, maybe, noReply: waiting, headcount } = dash;
   const emailedWaiting = waiting.filter((g) => g.email).length;
   const act = `/family/${circle.id}/events/${event.id}/guests/act/`;
@@ -159,6 +166,35 @@ export default async function GuestsPage({
         <input type="hidden" name="action" value="remind" />
         <button type="submit">Remind everyone who hasn&rsquo;t replied</button>
       </form>
+
+      <h2>Gift ideas from our partners</h2>
+      <p>
+        Gift cards matched to this celebration. Buying happens on the partner&rsquo;s own site — SparkKindly never
+        holds cards or takes payment.{' '}
+        {event.showGiftIdeas
+          ? 'Your guests can see these on the invite page.'
+          : 'Only you can see these here — your guest page does not show them.'}
+      </p>
+      <form method="post" action={act}>
+        <input type="hidden" name="action" value="gift-ideas" />
+        <input type="hidden" name="show" value={event.showGiftIdeas ? 'false' : 'true'} />
+        <button type="submit">{event.showGiftIdeas ? 'Hide gift ideas from guests' : 'Show gift ideas on the guest page'}</button>
+      </form>
+      {cards.length ? (
+        <ul>
+          {cards.map((c) => (
+            <li key={c.cardId}>
+              <a href={c.purchaseUrl} target="_blank" rel="noreferrer">
+                {c.partner} — {c.cardName}
+              </a>
+              {c.denominations ? ` · ${c.denominations}` : ''}
+              {c.expires ? ` · until ${c.expires}` : ''}
+            </li>
+          ))}
+        </ul>
+      ) : (
+        <p>No partner gift cards for this occasion yet.</p>
+      )}
 
       <h2>Photo album ({photos.length} of {GUEST_LIMITS.photosPerEvent})</h2>
       <p>Photos are only ever visible to your circle&rsquo;s grown-ups and people with the invite link.</p>

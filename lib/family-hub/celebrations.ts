@@ -90,6 +90,10 @@ export type GuestEventView = {
   guestNote: string | null;
   timeZone: string;
   hasPassed: boolean;
+  // Phase 2.10: the host's switch for partner gift cards on the guest page.
+  // The view carries ONLY the boolean — the cards themselves are public
+  // partner data, fetched separately, and only when this is true.
+  showGiftIdeas: boolean;
 };
 
 export type InviteState = { createdAt: Date; regeneratedAt: Date | null; autoRemindedAt: Date | null; generation: number };
@@ -123,6 +127,7 @@ export type Celebration = {
   celebrationType: CelebrationType;
   guestNote: string | null;
   autoRemind: boolean;
+  showGiftIdeas: boolean;
 };
 
 export async function getCelebration(db: Queryable, circleId: string, userId: string, eventId: string): Promise<Celebration | null> {
@@ -132,8 +137,9 @@ export async function getCelebration(db: Queryable, circleId: string, userId: st
   const r = await db.query<{
     id: string; circle_id: string; created_by: string; title: string; starts_at: string; ends_at: string;
     location: string | null; celebration_type: CelebrationType; guest_note: string | null; auto_remind: boolean;
+    show_gift_ideas: boolean;
   }>(
-    `SELECT id, circle_id, created_by, title, starts_at, ends_at, location, celebration_type, guest_note, auto_remind
+    `SELECT id, circle_id, created_by, title, starts_at, ends_at, location, celebration_type, guest_note, auto_remind, show_gift_ideas
      FROM hub_events WHERE circle_id = $1 AND id = $2 AND celebration_type IS NOT NULL`,
     [circleId, eventId],
   );
@@ -143,7 +149,16 @@ export async function getCelebration(db: Queryable, circleId: string, userId: st
     id: x.id, circleId: x.circle_id, createdBy: x.created_by, title: x.title,
     startsAt: new Date(x.starts_at), endsAt: new Date(x.ends_at), location: x.location,
     celebrationType: x.celebration_type, guestNote: x.guest_note, autoRemind: x.auto_remind,
+    showGiftIdeas: x.show_gift_ideas,
   };
+}
+
+// The host's gift-ideas switch (Phase 2.10). Member-scoped like every
+// celebration write: a non-member's update touches nothing and reads as false.
+export async function setShowGiftIdeas(db: Db, circleId: string, userId: string, eventId: string, on: boolean): Promise<boolean> {
+  if (!(await getCelebration(db, circleId, userId, eventId))) return false;
+  const r = await db.query('UPDATE hub_events SET show_gift_ideas = $3 WHERE circle_id = $1 AND id = $2', [circleId, eventId, on]);
+  return (r.rowCount ?? 0) === 1;
 }
 
 async function hostEmail(db: Queryable, userId: string): Promise<string | null> {
@@ -230,8 +245,9 @@ async function viewOf(db: Queryable, eventId: string, now: Date): Promise<GuestE
   const r = await db.query<{
     id: string; circle_id: string; created_by: string; title: string; celebration_type: CelebrationType;
     starts_at: string; ends_at: string; location: string | null; guest_note: string | null; time_zone: string;
+    show_gift_ideas: boolean;
   }>(
-    `SELECT e.id, e.circle_id, e.created_by, e.title, e.celebration_type, e.starts_at, e.ends_at, e.location, e.guest_note, c.time_zone
+    `SELECT e.id, e.circle_id, e.created_by, e.title, e.celebration_type, e.starts_at, e.ends_at, e.location, e.guest_note, c.time_zone, e.show_gift_ideas
      FROM hub_events e JOIN hub_circles c ON c.id = e.circle_id
      WHERE e.id = $1 AND e.celebration_type IS NOT NULL`,
     [eventId],
@@ -250,6 +266,7 @@ async function viewOf(db: Queryable, eventId: string, now: Date): Promise<GuestE
     guestNote: x.guest_note,
     timeZone: x.time_zone,
     hasPassed: new Date(x.ends_at) <= now,
+    showGiftIdeas: x.show_gift_ideas,
   };
 }
 

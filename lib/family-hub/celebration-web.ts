@@ -19,7 +19,7 @@ import { asAdult, f, type HubDeps } from './web';
 import {
   addGuestsByEmail, addPhotoRecord, countPhotos, deletePhotoRecord, getCelebration, getInviteState, guestByCookieToken, guestByToken,
   issueInvite, notifyHostOfRsvp, remindGuests, resolveInviteFull, revokeInvite,
-  setPhotoHidden, submitRsvp, GUEST_LIMITS,
+  setPhotoHidden, setShowGiftIdeas, submitRsvp, GUEST_LIMITS,
 } from './celebrations';
 import { deletePhoto, hubMediaDir, storePhoto, MAX_PHOTO_BYTES } from './photos';
 
@@ -66,6 +66,11 @@ export const guestsActRequest = (request: Request, d: CelebDeps, circleId: strin
       const r = await remindGuests(d.db, circleId, ctx.account.id, eventId, linkBase(d.env), send, d.now, d.env);
       if (!r) return page('no');
       return page(r.sent > 0 ? 'remind-sent' : 'remind-none');
+    }
+    if (action === 'gift-ideas') {
+      const on = f(form, 'show') === 'true';
+      const ok = await setShowGiftIdeas(d.db, circleId, ctx.account.id, eventId, on);
+      return page(ok ? (on ? 'gift-on' : 'gift-off') : 'no');
     }
     if (action === 'photo-hide' || action === 'photo-unhide') {
       const ok = await setPhotoHidden(d.db, circleId, ctx.account.id, eventId, f(form, 'photo_id'), action === 'photo-hide');

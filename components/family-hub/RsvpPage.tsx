@@ -6,6 +6,7 @@
 // receives anything else.
 import RsvpPersonalLink from '@/components/family-hub/RsvpPersonalLink';
 import { formatWhen, GUEST_LIMITS, type Guest, type GuestEventView, type Photo } from '@/lib/family-hub/celebrations';
+import type { GiftCard } from '@/lib/family-hub/deals';
 
 const MESSAGES: Record<string, string> = {
   saved: 'Thank you — your reply is saved. You can change it any time with this link.',
@@ -23,12 +24,18 @@ export default function RsvpPage({
   photos,
   base,
   r,
+  giftCards,
 }: {
   view: GuestEventView;
   me: Guest | null;
   photos: Photo[];
   base: string;
   r?: string;
+  // Partner gift cards (Phase 2.10). The routes pass these ONLY when the host
+  // has switched gift ideas on for this event (view.showGiftIdeas); the block
+  // below double-checks the flag, so a guest never sees commerce the host did
+  // not choose.
+  giftCards?: GiftCard[];
 }) {
   const emoji = view.celebrationType === 'birthday' ? '🎂' : view.celebrationType === 'graduation' ? '🎓' : '🎉';
   return (
@@ -100,6 +107,26 @@ export default function RsvpPage({
           <button type="submit">Send my reply</button>
         </form>
       )}
+
+      {view.showGiftIdeas && giftCards && giftCards.length > 0 ? (
+        <>
+          <h2>Gift ideas</h2>
+          <p>
+            Stuck for a gift? These gift cards from the host&rsquo;s local partners might help — buying happens on
+            the partner&rsquo;s own site.
+          </p>
+          <ul>
+            {giftCards.map((c) => (
+              <li key={c.cardId}>
+                <a href={c.purchaseUrl} target="_blank" rel="noreferrer">
+                  {c.partner} — {c.cardName}
+                </a>
+                {c.denominations ? ` · ${c.denominations}` : ''}
+              </li>
+            ))}
+          </ul>
+        </>
+      ) : null}
 
       <h2>Photo album ({photos.length} of {GUEST_LIMITS.photosPerEvent})</h2>
       <p>Everyone with this invite can see these. Please only share photos from this celebration.</p>

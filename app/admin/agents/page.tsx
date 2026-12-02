@@ -26,7 +26,7 @@ export default async function AdminAgentsPage({ searchParams }: Props) {
             <li key={a.id}>
               <h2>{a.name}</h2>
               <p className="muted">
-                {a.role === 'moderation' ? 'comment moderation' : a.role === 'reviewer' ? 'contribution reviewer' : a.role === 'promoter' ? 'social promotion' : (a.world ?? 'master (any world)')} · {a.enabled ? 'enabled' : 'revoked'} · last run{' '}
+                {a.role === 'moderation' ? 'comment moderation' : a.role === 'reviewer' ? 'contribution reviewer' : a.role === 'promoter' ? 'social promotion' : a.role === 'deals-reader' ? 'deals search (read-only)' : a.role === 'deals-submitter' ? 'deal candidate submitter' : (a.world ?? 'master (any world)')} · {a.enabled ? 'enabled' : 'revoked'} · last run{' '}
                 {a.lastRunAt ? new Date(a.lastRunAt).toISOString().slice(0, 16).replace('T', ' ') + ' UTC' : 'never'}
                 {a.keyAgeDays >= 90 ? ` · key is ${a.keyAgeDays} days old: rotate it` : ` · key ${a.keyAgeDays} days old`}
               </p>
@@ -73,6 +73,8 @@ export default async function AdminAgentsPage({ searchParams }: Props) {
               <option value="content">Content (items, briefs and runs)</option>
               <option value="moderation">Comment moderation (choose Master agent as the world)</option>
               <option value="reviewer">Contribution reviewer (choose Master agent as the world)</option>
+              <option value="deals-reader">Deals search — read-only (choose Master agent as the world)</option>
+              <option value="deals-submitter">Deal candidates — submit only (choose Master agent as the world)</option>
               {socialEnabled() && <option value="promoter">Social promotion (choose Master agent as the world)</option>}
             </select>
           </p>

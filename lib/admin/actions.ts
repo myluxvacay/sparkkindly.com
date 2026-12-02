@@ -27,6 +27,7 @@ import { approveLink, isContributed, lockContribution, markApproved, ownerDecisi
 import { sendEmail, type EmailMessage } from '@/lib/email';
 import { attachSponsorship, createSponsor, endSponsorship } from '@/lib/sponsorship/admin';
 import { socialHandlers } from '@/lib/social/admin-actions';
+import { dealHandlers } from '@/lib/deals/admin-actions';
 import { videoHandlers } from '@/lib/social/video/admin-actions';
 import { parseYouTubeId } from '@/lib/items/video';
 import { linkBase } from './sessions';
@@ -477,7 +478,7 @@ const handlers: Record<string, Handler> = {
     // A moderation agent (plan 7B) works on comments only, a reviewer agent (plan 8 review H1) on contribution reviews
     // only, a promoter agent (plan 5A) on social post copy only; none is ever in a world.
     const role = field(form, 'role') || 'content';
-    if (!['content', 'moderation', 'reviewer', 'promoter'].includes(role) || (role !== 'content' && world)) throw bad();
+    if (!['content', 'moderation', 'reviewer', 'promoter', 'deals-reader', 'deals-submitter'].includes(role) || (role !== 'content' && world)) throw bad();
     if (world) await worldBySlug(tx, world);
     const taken = await tx.query('SELECT 1 FROM agents WHERE name = $1', [name]);
     if (taken.rows.length) throw new ActionError(409, 'exists');
@@ -506,6 +507,7 @@ Object.assign(handlers, videoHandlers((status, code) => new ActionError(status, 
 Object.assign(handlers, promoHandlers((status, code) => new ActionError(status, code)));
 Object.assign(handlers, requestHandlers((status, code) => new ActionError(status, code)));
 Object.assign(handlers, reportHandlers((status, code) => new ActionError(status, code)));
+Object.assign(handlers, dealHandlers((status, code) => new ActionError(status, code)));
 
 export const actionNames = Object.keys(handlers);
 

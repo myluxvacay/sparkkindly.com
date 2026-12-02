@@ -55,6 +55,10 @@ export const DONE = {
   promo_saved: 'Promotion saved.',
   promo_status: 'Promotion status changed.',
   promo_drawn: 'Draw recorded. The winners are listed on the promotion’s draw page.',
+  deal_approved: 'Deal approved: it is live in deal search and on grocery lists now.',
+  deal_rejected: 'Deal rejected. The same source will be refused if an agent submits it again for that item.',
+  deal_offer_created: 'Partner offer saved: it is live in deal search now.',
+  deal_giftcard_created: 'Gift card saved: it shows on matching celebrations now.',
   video_retried: 'Video post scheduled for one more attempt now.',
 } as const;
 

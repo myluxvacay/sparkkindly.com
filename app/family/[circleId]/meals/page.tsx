@@ -5,6 +5,7 @@ import { getCircle, listKids } from '@/lib/family-hub/repo';
 import {
   ensureStarterMeals, listFavourites, listGroceries, listMealRequests, listPlan, openGroceryItemTexts,
 } from '@/lib/family-hub/loops';
+import { dealsForItems, getDealSettings } from '@/lib/family-hub/deals';
 import { DEFAULT_DECLINE_MESSAGE, addDays, localDateString, mondayOf, weekOf } from '@/lib/family-hub/rules';
 
 export const dynamic = 'force-dynamic';
@@ -21,6 +22,7 @@ const RESULTS: Record<string, { text: string; ok: boolean }> = {
   'fav-deleted': { text: 'Favourite removed.', ok: true },
   'grocery-added': { text: 'On the grocery list.', ok: true },
   'grocery-ok': { text: 'Grocery list updated.', ok: true },
+  'deals-ok': { text: 'Deal settings saved.', ok: true },
   invalid: { text: 'Please check the form.', ok: false },
   limit: { text: 'That list is full.', ok: false },
   no: { text: 'That could not be done.', ok: false },
@@ -48,6 +50,14 @@ export default async function MealsPage({ params, searchParams }: Props) {
   const favouritesById = new Map(favourites.map((fv) => [fv.id, fv]));
   const openGroceries = new Set((await openGroceryItemTexts(db, circleId, ctx.account.id)) ?? []);
   const noted = kids.filter((k) => k.dietaryNotes);
+  // The deals shelf (Phase 2.10): only with the circle's home ZIP set, and
+  // only for items still to buy — a ticked-off item shows no deal.
+  const dealSettings = await getDealSettings(db, circleId, ctx.account.id);
+  const openTexts = [...new Set(groceries.filter((g) => !g.checked).map((g) => g.itemText))];
+  const dealsByItem = dealSettings?.homeZip
+    ? await dealsForItems(db, dealSettings.homeZip, dealSettings.radiusMiles, openTexts)
+    : new Map<string, never[]>();
+  const dealFor = new Map(groceries.map((g) => [g.id, g.checked ? [] : (dealsByItem.get(g.itemText) ?? [])]));
 
   return (
     <>
@@ -220,6 +230,33 @@ export default async function MealsPage({ params, searchParams }: Props) {
         </form>
       </details>
 
+      <h2>Deals near you</h2>
+      {dealSettings?.homeZip ? (
+        <p>
+          Showing partner deals within {dealSettings.radiusMiles} miles of {dealSettings.homeZip}, on the items
+          below that you still have to buy.
+        </p>
+      ) : (
+        <p>
+          Add your home ZIP and we will show partner deals for the things on your list, closest first. It is just a
+          ZIP — never your address — and deals only ever show here, never in the kids&rsquo; view.
+        </p>
+      )}
+      <form method="post" action={`/family/${circle.id}/meals/deals/`}>
+        <p>
+          <label>
+            Home ZIP <input name="home_zip" defaultValue={dealSettings?.homeZip ?? ''} pattern="\d{5}" maxLength={5} size={6} placeholder="17055" />
+          </label>{' '}
+          <label>
+            Within <input name="radius" type="number" min={1} max={50} defaultValue={dealSettings?.radiusMiles ?? 10} size={3} /> miles
+          </label>{' '}
+          <button type="submit">Save</button>
+        </p>
+        <p>
+          <small>Leave the ZIP blank and save to switch deals off for this circle.</small>
+        </p>
+      </form>
+
       <h2>Grocery list (this week)</h2>
       {groceries.length === 0 ? (
         <p>Nothing on the list yet — add ingredients from a planned meal above, or a one-off item here.</p>
@@ -227,6 +264,8 @@ export default async function MealsPage({ params, searchParams }: Props) {
         <ul className="admin-list">
           {groceries.map((g) => {
             const forPlan = plan.find((p) => p.id === g.mealPlanId);
+            const deals = dealFor.get(g.id) ?? [];
+            const best = deals[0];
             return (
               <li key={g.id}>
                 {g.checked ? <s>{g.itemText}</s> : g.itemText}
@@ -242,6 +281,31 @@ export default async function MealsPage({ params, searchParams }: Props) {
                   <input type="hidden" name="action" value="delete" />
                   <button type="submit">Remove</button>
                 </form>
+                {best ? (
+                  <>
+                    <br />
+                    <small>
+                      🏷️ {best.partner}: {best.offer} · {best.distanceMiles} mi away
+                      {best.couponCode ? (
+                        <>
+                          {' '}
+                          · code <strong>{best.couponCode}</strong>
+                        </>
+                      ) : null}
+                      {best.couponImageUrl ? (
+                        <>
+                          {' '}
+                          ·{' '}
+                          <a href={best.couponImageUrl} target="_blank" rel="noreferrer">
+                            coupon
+                          </a>
+                        </>
+                      ) : null}
+                      {best.expires ? ` · until ${best.expires}` : ''}
+                      {deals.length > 1 ? ` · +${deals.length - 1} more deal${deals.length > 2 ? 's' : ''} nearby` : ''}
+                    </small>
+                  </>
+                ) : null}
               </li>
             );
           })}

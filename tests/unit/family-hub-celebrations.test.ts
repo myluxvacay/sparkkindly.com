@@ -91,8 +91,10 @@ describe('celebration events', () => {
     expect(view?.guestNote).toBe('Join us for cake!');
     expect(JSON.stringify(view)).not.toContain('nut allergy');
     expect(JSON.stringify(view)).not.toContain('PRIVATE');
+    // Phase 2.10 adds exactly one field: showGiftIdeas, the host's own switch
+    // for partner gift cards — a boolean the host set, not family data.
     expect(Object.keys(view!).sort()).toEqual(
-      ['celebrationType', 'circleId', 'endsAt', 'eventId', 'guestNote', 'hasPassed', 'hostUserId', 'location', 'startsAt', 'timeZone', 'title'].sort(),
+      ['celebrationType', 'circleId', 'endsAt', 'eventId', 'guestNote', 'hasPassed', 'hostUserId', 'location', 'showGiftIdeas', 'startsAt', 'timeZone', 'title'].sort(),
     );
   });
 });

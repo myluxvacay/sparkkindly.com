@@ -8,6 +8,7 @@ import { notFound } from 'next/navigation';
 import RsvpPage from '@/components/family-hub/RsvpPage';
 import { getDb } from '@/lib/db';
 import { guestByCookieToken, guestEventView, listPhotosForGuest } from '@/lib/family-hub/celebrations';
+import { circleHomeZip, giftCards, occasionForCelebration } from '@/lib/family-hub/deals';
 import { GUEST_COOKIE } from '@/lib/family-hub/celebration-web';
 
 export const metadata = { robots: { index: false, follow: false } };
@@ -28,5 +29,13 @@ export default async function SharedRsvpPage({
   const cookieToken = (await cookies()).get(GUEST_COOKIE)?.value;
   const me = cookieToken ? await guestByCookieToken(database, view.eventId, cookieToken) : null;
   const photos = await listPhotosForGuest(database, view.eventId);
-  return <RsvpPage view={view} me={me} photos={photos} base={`/family/rsvp/${token}/`} r={r} />;
+  // Gift cards reach a guest ONLY when the host switched them on for this
+  // event; with the flag off nothing is fetched and nothing is passed down.
+  const cards = view.showGiftIdeas
+    ? ((await giftCards(database, {
+        occasion: occasionForCelebration(view.celebrationType),
+        zip: (await circleHomeZip(database, view.circleId)) ?? undefined,
+      })) ?? [])
+    : [];
+  return <RsvpPage view={view} me={me} photos={photos} base={`/family/rsvp/${token}/`} r={r} giftCards={cards} />;
 }

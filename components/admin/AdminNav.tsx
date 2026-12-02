@@ -15,6 +15,7 @@ const LINKS: [string, string][] = [
   ['/admin/circles/', 'Circles'],
   ['/admin/pilot/', 'Pilot'],
   ['/admin/requests/', 'Requests'],
+  ['/admin/deals/', 'Deals'],
 ];
 
 export default function AdminNav({ email, csrf }: { email: string; csrf: string }) {
