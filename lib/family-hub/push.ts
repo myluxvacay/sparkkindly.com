@@ -185,3 +185,50 @@ export async function notifyRunClaimed(db: Db, circleId: string, eventId: string
     // Best-effort, as above.
   }
 }
+
+// ---- Meal notifications (Phase 2.9) ----
+
+// Meal dates are date-only strings ('YYYY-MM-DD'); their weekday is a property of the
+// date itself, so it is read in UTC — no circle timezone is involved.
+const mealWeekday = (dateStr: string): string =>
+  new Intl.DateTimeFormat('en-US', { timeZone: 'UTC', weekday: 'long' }).format(new Date(`${dateStr}T12:00:00Z`));
+
+// A kid asked for a meal: tell the circle's adults. The actor is a kid profile, not
+// an account, so there is no adult to exclude — every member is a recipient. The
+// payload is the kid's first name, the meal and the weekday only.
+export async function notifyMealRequested(
+  db: Db, circleId: string,
+  facts: { kidFirstName: string; mealText: string; desiredDay: string | null },
+): Promise<void> {
+  try {
+    if (!pushReady()) return;
+    const members = await db.query<{ user_id: string }>('SELECT user_id FROM hub_circle_members WHERE circle_id = $1', [circleId]);
+    await sendPushToUsers(db, members.rows.map((m) => m.user_id), {
+      title: 'Meal request',
+      body: `${facts.kidFirstName} asked for ${facts.mealText}${facts.desiredDay ? ` on ${mealWeekday(facts.desiredDay)}` : ''}`,
+      url: `/family/${circleId}/meals/`,
+    });
+  } catch {
+    // Best-effort, as above.
+  }
+}
+
+// A parent accepted a meal request: tell the circle's OTHER adults (the deciding
+// parent already knows). Meal and weekday only, as above. Declines never push — the
+// kid reads the parent's note in their own view.
+export async function notifyMealAccepted(
+  db: Db, circleId: string,
+  facts: { mealText: string; planDate: string }, actorId: string,
+): Promise<void> {
+  try {
+    if (!pushReady()) return;
+    const members = await db.query<{ user_id: string }>('SELECT user_id FROM hub_circle_members WHERE circle_id = $1 AND user_id <> $2', [circleId, actorId]);
+    await sendPushToUsers(db, members.rows.map((m) => m.user_id), {
+      title: 'Meal planned',
+      body: `${facts.mealText} is on for ${mealWeekday(facts.planDate)}`,
+      url: `/family/${circleId}/meals/`,
+    });
+  } catch {
+    // Best-effort, as above.
+  }
+}

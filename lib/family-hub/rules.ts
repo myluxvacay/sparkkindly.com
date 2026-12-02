@@ -192,9 +192,38 @@ export function scheduleLabel(cadence: ChoreCadence, scheduleDays: number | null
 }
 
 export const LOOPS_LIMITS = {
-  choresPerKid: 50, rewardsPerCircle: 50, favouritesPerCircle: 50,
+  choresPerKid: 50, rewardsPerCircle: 50,
+  // 200, not 50: the Phase 2.9 starter pack alone seeds 50 favourites into every
+  // circle, and families still need room for their own.
+  favouritesPerCircle: 200,
   pendingMealRequestsPerKid: 10, groceryItemsPerCircle: 500, planEntriesPerCircle: 1000,
+  ingredientsPerMeal: 24,
 } as const;
+
+// Meal ingredients (Phase 2.9): short shopping item names. Accepts the raw textarea
+// string (one per line) or an array of raw strings; returns the cleaned list —
+// trimmed, whitespace-collapsed, de-duplicated case-insensitively, order kept — or
+// null when the input is the wrong shape or an entry is unusable (not a string, or
+// over the 80-char item limit the grocery list also uses). An empty list is valid:
+// a favourite may carry no ingredients, and such meals keep the one-tap accept.
+export function parseIngredients(raw: unknown): string[] | null {
+  const parts = typeof raw === 'string' ? raw.split(/\r?\n/) : Array.isArray(raw) ? raw : null;
+  if (!parts) return null;
+  const out: string[] = [];
+  const seen = new Set<string>();
+  for (const part of parts) {
+    if (typeof part !== 'string') return null;
+    const s = part.trim().replace(/\s+/g, ' ');
+    if (s === '') continue;
+    if (s.length > 80) return null;
+    const key = s.toLowerCase();
+    if (seen.has(key)) continue;
+    seen.add(key);
+    out.push(s);
+    if (out.length > LOOPS_LIMITS.ingredientsPerMeal) return null;
+  }
+  return out;
+}
 
 // The kid-view PIN: 4–6 digits (the parent chooses), stored only as a scrypt hash. Distinct
 // from the account PIN (exactly 4) because it guards a child's view, not the account.

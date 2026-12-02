@@ -10,13 +10,17 @@
 // pending state, so a double decision writes nothing twice.
 // No Next.js imports. Verified by tests/unit/family-hub-phase2.test.ts and, for chore
 // schedules and the weekly chart, tests/unit/family-hub-chore-schedules.test.ts.
+// Phase 2.9 (meal upgrade: ingredients, the starter pack, accept-time groceries and
+// meal push) is verified by tests/unit/family-hub-meals-upgrade.test.ts.
 import type { Db, Queryable } from '@/lib/db';
 import { isUuid } from '@/lib/accounts/pin';
 import { listKids, listOccurrencesForKid, logActivity, memberRole, type Occurrence } from './repo';
+import { notifyMealAccepted, notifyMealRequested } from './push';
+import { STARTER_MEALS } from './starter-meals';
 import type { KidViewContext } from './kid-session';
 import {
   DEFAULT_DECLINE_MESSAGE, LOOPS_LIMITS, WEEKDAY_FULL, cleanName, isChoreCadence, isDueOn, localDateString,
-  mondayOf, nextDueDate, parseAdjustment, parseCost, parsePoints, parseScheduleDays, periodKeyFor, weekOf,
+  mondayOf, nextDueDate, parseAdjustment, parseCost, parseIngredients, parsePoints, parseScheduleDays, periodKeyFor, weekOf,
   weekdayIndex, zonedDayRange, type ChoreCadence,
 } from './rules';
 
@@ -34,9 +38,12 @@ export type Redemption = {
   id: string; rewardId: string; rewardTitle: string; costPoints: number; kidProfileId: string; kidName: string;
   state: 'pending' | 'approved' | 'declined'; requestedAt: Date;
 };
-export type Favourite = { id: string; title: string };
+export type Favourite = { id: string; title: string; ingredients: string[] };
+// What the kid view may see of a favourite: the pick list, never the ingredients
+// (shopping data is parent-side; scope M4 / Phase 2.9 kid-view rule).
+export type FavouritePick = { id: string; title: string };
 export type MealRequest = {
-  id: string; kidProfileId: string; kidName: string; requestedText: string; desiredDay: string | null;
+  id: string; kidProfileId: string; kidName: string; favouriteId: string | null; requestedText: string; desiredDay: string | null;
   state: 'pending' | 'accepted' | 'declined'; declineMessage: string | null; requestedAt: Date;
 };
 export type PlanEntry = { id: string; planDate: string; mealText: string; kidProfileId: string | null; kidName: string | null; sourceRequestId: string | null };
@@ -384,20 +391,51 @@ export async function decideRedemption(db: Db, circleId: string, actorId: string
 
 // ---- Favourites & meal requests ----
 
+type FavouriteRow = { id: string; title: string; ingredients: unknown };
+const favouriteOf = (x: FavouriteRow): Favourite => ({
+  id: x.id, title: x.title,
+  ingredients: Array.isArray(x.ingredients) ? x.ingredients.filter((i): i is string => typeof i === 'string') : [],
+});
+const FAVOURITE_COLS = 'id, title, ingredients';
+
 export async function listFavourites(db: Queryable, circleId: string, userId: string): Promise<Favourite[] | null> {
   if (!(await memberRole(db, circleId, userId))) return null;
-  const r = await db.query<{ id: string; title: string }>('SELECT id, title FROM hub_favourite_meals WHERE circle_id = $1 ORDER BY title', [circleId]);
-  return r.rows.map((x) => ({ id: x.id, title: x.title }));
+  const r = await db.query<FavouriteRow>(`SELECT ${FAVOURITE_COLS} FROM hub_favourite_meals WHERE circle_id = $1 ORDER BY title`, [circleId]);
+  return r.rows.map(favouriteOf);
 }
 
-export async function createFavourite(db: Db, circleId: string, actorId: string, titleRaw: unknown): Promise<Favourite | 'invalid' | 'limit' | null> {
+export async function createFavourite(
+  db: Db, circleId: string, actorId: string, titleRaw: unknown, ingredientsRaw?: unknown,
+): Promise<Favourite | 'invalid' | 'limit' | null> {
   if (!(await memberRole(db, circleId, actorId))) return null;
   const title = cleanName(titleRaw, 80);
-  if (!title) return 'invalid';
+  const ingredients = ingredientsRaw === undefined ? [] : parseIngredients(ingredientsRaw);
+  if (!title || ingredients === null) return 'invalid';
   const count = await db.query<{ n: number }>('SELECT count(*)::int AS n FROM hub_favourite_meals WHERE circle_id = $1', [circleId]);
   if ((count.rows[0]?.n ?? 0) >= LOOPS_LIMITS.favouritesPerCircle) return 'limit';
-  const r = await db.query<{ id: string }>('INSERT INTO hub_favourite_meals (circle_id, title, created_by) VALUES ($1, $2, $3) RETURNING id', [circleId, title, actorId]);
-  return { id: r.rows[0].id, title };
+  const r = await db.query<{ id: string }>(
+    'INSERT INTO hub_favourite_meals (circle_id, title, ingredients, created_by) VALUES ($1, $2, $3::jsonb, $4) RETURNING id',
+    [circleId, title, JSON.stringify(ingredients), actorId],
+  );
+  return { id: r.rows[0].id, title, ingredients };
+}
+
+// Editing rewrites title and ingredients in place. Meal requests already made keep
+// the text they were made with; the plan board is untouched — an edit shapes the
+// next request, never rewrites the past.
+export async function updateFavourite(
+  db: Db, circleId: string, actorId: string, favouriteId: string,
+  input: { title: unknown; ingredients?: unknown },
+): Promise<'ok' | 'invalid' | null> {
+  if (!isUuid(favouriteId) || !(await memberRole(db, circleId, actorId))) return null;
+  const title = cleanName(input.title, 80);
+  const ingredients = input.ingredients === undefined ? [] : parseIngredients(input.ingredients);
+  if (!title || ingredients === null) return 'invalid';
+  const r = await db.query(
+    'UPDATE hub_favourite_meals SET title = $3, ingredients = $4::jsonb WHERE circle_id = $1 AND id = $2',
+    [circleId, favouriteId, title, JSON.stringify(ingredients)],
+  );
+  return r.rowCount === 1 ? 'ok' : null;
 }
 
 export async function deleteFavourite(db: Db, circleId: string, actorId: string, favouriteId: string): Promise<boolean> {
@@ -406,16 +444,44 @@ export async function deleteFavourite(db: Db, circleId: string, actorId: string,
   return r.rowCount === 1;
 }
 
-const mealRequestOf = (x: { id: string; kid_profile_id: string; first_name: string; requested_text: string; desired_day: string | null; state: 'pending' | 'accepted' | 'declined'; decline_message: string | null; requested_at: string }): MealRequest => ({
-  id: x.id, kidProfileId: x.kid_profile_id, kidName: x.first_name, requestedText: x.requested_text,
+// The starter pack (Phase 2.9): the first time a parent touches the circle's meals,
+// the 50 starter meals land as ordinary favourites. Lazy + stamped, rather than a
+// migration-time backfill, because the migration cannot know which future circles
+// exist and a stamped lazy seed covers old and new circles with one code path. The
+// circle row lock makes concurrent first visits serialise: exactly one of them
+// seeds. Once stamped, seeding never runs again — a starter meal the family deleted
+// stays deleted, and their own edits are never overwritten. Seeded rows carry
+// created_by NULL (system-provided) but are otherwise indistinguishable: editable
+// and deletable like any favourite. Returns true only for the visit that seeded.
+export async function ensureStarterMeals(db: Db, circleId: string, userId: string): Promise<boolean> {
+  if (!(await memberRole(db, circleId, userId))) return false;
+  return db.transaction(async (tx) => {
+    const r = await tx.query<{ meals_seeded_at: string | null }>(
+      'SELECT meals_seeded_at FROM hub_circles WHERE id = $1 FOR UPDATE',
+      [circleId],
+    );
+    if (r.rows.length !== 1 || r.rows[0].meals_seeded_at !== null) return false;
+    for (const meal of STARTER_MEALS) {
+      await tx.query(
+        'INSERT INTO hub_favourite_meals (circle_id, title, ingredients, created_by) VALUES ($1, $2, $3::jsonb, NULL)',
+        [circleId, meal.title, JSON.stringify(meal.ingredients)],
+      );
+    }
+    await tx.query('UPDATE hub_circles SET meals_seeded_at = now() WHERE id = $1', [circleId]);
+    return true;
+  });
+}
+
+const mealRequestOf = (x: { id: string; kid_profile_id: string; first_name: string; favourite_id: string | null; requested_text: string; desired_day: string | null; state: 'pending' | 'accepted' | 'declined'; decline_message: string | null; requested_at: string }): MealRequest => ({
+  id: x.id, kidProfileId: x.kid_profile_id, kidName: x.first_name, favouriteId: x.favourite_id, requestedText: x.requested_text,
   desiredDay: x.desired_day ? String(x.desired_day).slice(0, 10) : null, state: x.state,
   declineMessage: x.decline_message, requestedAt: new Date(x.requested_at),
 });
 
 export async function listMealRequests(db: Queryable, circleId: string, userId: string, state?: 'pending' | 'accepted' | 'declined'): Promise<MealRequest[] | null> {
   if (!(await memberRole(db, circleId, userId))) return null;
-  const r = await db.query<{ id: string; kid_profile_id: string; first_name: string; requested_text: string; desired_day: string | null; state: 'pending' | 'accepted' | 'declined'; decline_message: string | null; requested_at: string }>(
-    `SELECT mr.id, mr.kid_profile_id, k.first_name, mr.requested_text, mr.desired_day::text, mr.state, mr.decline_message, mr.requested_at
+  const r = await db.query<{ id: string; kid_profile_id: string; first_name: string; favourite_id: string | null; requested_text: string; desired_day: string | null; state: 'pending' | 'accepted' | 'declined'; decline_message: string | null; requested_at: string }>(
+    `SELECT mr.id, mr.kid_profile_id, k.first_name, mr.favourite_id, mr.requested_text, mr.desired_day::text, mr.state, mr.decline_message, mr.requested_at
      FROM hub_meal_requests mr JOIN hub_kid_profiles k ON k.id = mr.kid_profile_id
      WHERE mr.circle_id = $1 ${state ? 'AND mr.state = $2' : ''} ORDER BY mr.requested_at DESC LIMIT 100`,
     state ? [circleId, state] : [circleId],
@@ -426,16 +492,38 @@ export async function listMealRequests(db: Queryable, circleId: string, userId: 
 // Accept: the request lands on the week board as a plan entry (one per request — the
 // source_request_id is unique). Decline: the parent's message (or the kind default) is
 // stored where the kid will see it in their view.
+//
+// Phase 2.9 accept extras, both optional — an accept carrying neither behaves exactly
+// as the Phase 2 accept did:
+//  - groceryItems: the ingredient selection the parent confirmed on the accept
+//    checklist (or, for a first-time custom meal, the ingredients they typed). The
+//    ticked items join the grocery list against the new plan entry, skipping
+//    case-insensitive duplicates of items already OPEN (unchecked) on the list —
+//    what is already listed is never listed twice.
+//  - newFavouriteIngredients: when present (an array, possibly empty), the accepted
+//    free-text meal is also saved as a favourite carrying these ingredients, so the
+//    next request for it gets the checklist. Only for requests not already tied to a
+//    favourite, and never over an existing favourite of the same name.
 export async function decideMealRequest(
   db: Db, circleId: string, actorId: string, requestId: string,
-  decision: { accept: boolean; dateStr?: unknown; declineMessage?: unknown }, now: Date,
+  decision: {
+    accept: boolean; dateStr?: unknown; declineMessage?: unknown;
+    groceryItems?: unknown; newFavouriteIngredients?: unknown;
+  }, now: Date,
 ): Promise<'accepted' | 'declined' | 'invalid' | 'limit' | false> {
   if (!isUuid(requestId) || !(await memberRole(db, circleId, actorId))) return false;
   // A date the parent actually typed must be a real date — never silently re-interpreted.
   if (decision.accept && typeof decision.dateStr === 'string' && decision.dateStr !== '' && !isDateString(decision.dateStr)) return 'invalid';
-  return db.transaction(async (tx) => {
-    const r = await tx.query<{ kid_profile_id: string; requested_text: string; desired_day: string | null; state: string; first_name: string }>(
-      `SELECT mr.kid_profile_id, mr.requested_text, mr.desired_day::text, mr.state, k.first_name FROM hub_meal_requests mr
+  const groceryItems = decision.accept && decision.groceryItems !== undefined ? parseIngredients(decision.groceryItems) : null;
+  if (decision.accept && decision.groceryItems !== undefined && groceryItems === null) return 'invalid';
+  const newFavouriteIngredients = decision.accept && decision.newFavouriteIngredients !== undefined
+    ? parseIngredients(decision.newFavouriteIngredients)
+    : null;
+  if (decision.accept && decision.newFavouriteIngredients !== undefined && newFavouriteIngredients === null) return 'invalid';
+  let acceptedFacts: { mealText: string; planDate: string } | null = null;
+  const result = await db.transaction(async (tx) => {
+    const r = await tx.query<{ kid_profile_id: string; favourite_id: string | null; requested_text: string; desired_day: string | null; state: string; first_name: string }>(
+      `SELECT mr.kid_profile_id, mr.favourite_id, mr.requested_text, mr.desired_day::text, mr.state, k.first_name FROM hub_meal_requests mr
        JOIN hub_kid_profiles k ON k.id = mr.kid_profile_id WHERE mr.circle_id = $1 AND mr.id = $2 FOR UPDATE OF mr`,
       [circleId, requestId],
     );
@@ -449,11 +537,42 @@ export async function decideMealRequest(
       await tx.query('UPDATE hub_meal_requests SET state = \'accepted\', decided_by = $3, decided_at = $4 WHERE id = $1 AND circle_id = $2', [
         requestId, circleId, actorId, now.toISOString(),
       ]);
-      await tx.query(
-        'INSERT INTO hub_meal_plan (circle_id, plan_date, meal_text, kid_profile_id, source_request_id, created_by) VALUES ($1, $2, $3, $4, $5, $6)',
+      const plan = await tx.query<{ id: string }>(
+        'INSERT INTO hub_meal_plan (circle_id, plan_date, meal_text, kid_profile_id, source_request_id, created_by) VALUES ($1, $2, $3, $4, $5, $6) RETURNING id',
         [circleId, planDate, row.requested_text, row.kid_profile_id, requestId, actorId],
       );
+      if (newFavouriteIngredients !== null && row.favourite_id === null) {
+        const favCount = await tx.query<{ n: number }>('SELECT count(*)::int AS n FROM hub_favourite_meals WHERE circle_id = $1', [circleId]);
+        const dupe = await tx.query('SELECT 1 FROM hub_favourite_meals WHERE circle_id = $1 AND lower(title) = lower($2)', [circleId, row.requested_text]);
+        if ((favCount.rows[0]?.n ?? 0) < LOOPS_LIMITS.favouritesPerCircle && dupe.rows.length === 0) {
+          await tx.query(
+            'INSERT INTO hub_favourite_meals (circle_id, title, ingredients, created_by) VALUES ($1, $2, $3::jsonb, $4)',
+            [circleId, row.requested_text, JSON.stringify(newFavouriteIngredients), actorId],
+          );
+        }
+      }
+      if (groceryItems !== null && groceryItems.length > 0) {
+        const open = await tx.query<{ item_text: string }>(
+          'SELECT item_text FROM hub_grocery_items WHERE circle_id = $1 AND checked = false',
+          [circleId],
+        );
+        const alreadyListed = new Set(open.rows.map((g) => g.item_text.toLowerCase()));
+        const total = await tx.query<{ n: number }>('SELECT count(*)::int AS n FROM hub_grocery_items WHERE circle_id = $1', [circleId]);
+        const room = LOOPS_LIMITS.groceryItemsPerCircle - (total.rows[0]?.n ?? 0);
+        let added = 0;
+        for (const item of groceryItems) {
+          if (added >= room) break;
+          if (alreadyListed.has(item.toLowerCase())) continue;
+          await tx.query(
+            'INSERT INTO hub_grocery_items (circle_id, meal_plan_id, item_text, added_by) VALUES ($1, $2, $3, $4)',
+            [circleId, plan.rows[0].id, item, actorId],
+          );
+          alreadyListed.add(item.toLowerCase());
+          added += 1;
+        }
+      }
       await logActivity(tx, circleId, actorId, 'meal', `${row.requested_text} is on the plan for ${row.first_name} (${planDate}).`);
+      acceptedFacts = { mealText: row.requested_text, planDate };
       return 'accepted' as const;
     }
     const message = typeof decision.declineMessage === 'string' && decision.declineMessage.trim() !== ''
@@ -465,6 +584,24 @@ export async function decideMealRequest(
     await logActivity(tx, circleId, actorId, 'meal', `${row.first_name}'s meal request was sent back with a note.`);
     return 'declined' as const;
   });
+  // The buzz rides after the decision is safely written (Phase 2.5 pattern): the
+  // other adults hear the meal is on; a push problem can never undo an accept.
+  if (result === 'accepted' && acceptedFacts) {
+    await notifyMealAccepted(db, circleId, acceptedFacts, actorId);
+  }
+  return result;
+}
+
+// The circle's OPEN grocery list as lower-cased item texts — what the accept
+// checklist compares against (an ingredient already listed starts unticked) and
+// what decideMealRequest de-duplicates against.
+export async function openGroceryItemTexts(db: Queryable, circleId: string, userId: string): Promise<string[] | null> {
+  if (!(await memberRole(db, circleId, userId))) return null;
+  const r = await db.query<{ item_text: string }>(
+    'SELECT item_text FROM hub_grocery_items WHERE circle_id = $1 AND checked = false',
+    [circleId],
+  );
+  return r.rows.map((x) => x.item_text.toLowerCase());
 }
 
 // ---- Week board & groceries ----
@@ -718,12 +855,15 @@ export async function kidMealRequest(
   );
   const name = await kidName(db, ctx.circleId, ctx.kidProfileId);
   await logActivity(db, ctx.circleId, null, 'meal', `${name ?? 'A kid'} requested “${text}” for dinner.`);
+  // The buzz (Phase 2.9): the circle's adults hear about the request. After the
+  // write and best-effort by construction — a push problem can never fail a request.
+  await notifyMealRequested(db, ctx.circleId, { kidFirstName: name ?? 'A kid', mealText: text, desiredDay });
   return 'ok';
 }
 
 export async function kidMealRequests(db: Queryable, ctx: KidViewContext): Promise<MealRequest[]> {
-  const r = await db.query<{ id: string; kid_profile_id: string; first_name: string; requested_text: string; desired_day: string | null; state: 'pending' | 'accepted' | 'declined'; decline_message: string | null; requested_at: string }>(
-    `SELECT mr.id, mr.kid_profile_id, k.first_name, mr.requested_text, mr.desired_day::text, mr.state, mr.decline_message, mr.requested_at
+  const r = await db.query<{ id: string; kid_profile_id: string; first_name: string; favourite_id: string | null; requested_text: string; desired_day: string | null; state: 'pending' | 'accepted' | 'declined'; decline_message: string | null; requested_at: string }>(
+    `SELECT mr.id, mr.kid_profile_id, k.first_name, mr.favourite_id, mr.requested_text, mr.desired_day::text, mr.state, mr.decline_message, mr.requested_at
      FROM hub_meal_requests mr JOIN hub_kid_profiles k ON k.id = mr.kid_profile_id
      WHERE mr.circle_id = $1 AND mr.kid_profile_id = $2 ORDER BY mr.requested_at DESC LIMIT 10`,
     [ctx.circleId, ctx.kidProfileId],
@@ -731,7 +871,9 @@ export async function kidMealRequests(db: Queryable, ctx: KidViewContext): Promi
   return r.rows.map(mealRequestOf);
 }
 
-export async function kidFavourites(db: Queryable, ctx: KidViewContext): Promise<Favourite[]> {
+// The kid pick list: titles only. Ingredients and everything grocery-side stay on
+// the parent surface (Phase 2.9 kid-view rule) — this query never reads them.
+export async function kidFavourites(db: Queryable, ctx: KidViewContext): Promise<FavouritePick[]> {
   const r = await db.query<{ id: string; title: string }>('SELECT id, title FROM hub_favourite_meals WHERE circle_id = $1 ORDER BY title', [ctx.circleId]);
   return r.rows.map((x) => ({ id: x.id, title: x.title }));
 }
