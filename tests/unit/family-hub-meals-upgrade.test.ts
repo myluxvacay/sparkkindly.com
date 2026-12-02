@@ -132,6 +132,18 @@ describe('starter pack seeding', () => {
     expect((await listFavourites(db, a.circleId, a.parent.id))!).toHaveLength(50);
     expect((await listFavourites(db, b.circleId, b.parent.id))!).toHaveLength(50);
   });
+
+  it("seeding fills gaps only: a family's own same-title favourite is kept, not duplicated", async () => {
+    const { parent, circleId } = await family();
+    const own = await createFavourite(db, circleId, parent.id, 'pancakes', ['Our family recipe mix']); // lower-case on purpose
+    expect(await ensureStarterMeals(db, circleId, parent.id)).toBe(true);
+    const favs = (await listFavourites(db, circleId, parent.id))!;
+    expect(favs).toHaveLength(50); // 49 starters + the family's own row
+    const matches = favs.filter((f) => f.title.toLowerCase() === 'pancakes');
+    expect(matches).toHaveLength(1);
+    expect(matches[0].id).toBe(mustId(own));
+    expect(matches[0].ingredients).toEqual(['Our family recipe mix']);
+  });
 });
 
 describe('ingredients on favourites', () => {
@@ -148,6 +160,15 @@ describe('ingredients on favourites', () => {
     expect(await createFavourite(db, circleId, parent.id, 'Bad', ['x'.repeat(81)])).toBe('invalid');
     const plain = await createFavourite(db, circleId, parent.id, 'Pasta night');
     expect(plain).toMatchObject({ ingredients: [] });
+  });
+
+  it('a title-only edit keeps the stored ingredients', async () => {
+    const { parent, circleId } = await family();
+    const favId = mustId(await createFavourite(db, circleId, parent.id, 'Pancakes', ['Eggs', 'Milk']));
+    expect(await updateFavourite(db, circleId, parent.id, favId, { title: 'Pancakes (fluffy)' })).toBe('ok');
+    const after = (await listFavourites(db, circleId, parent.id))!.find((f) => f.id === favId)!;
+    expect(after.title).toBe('Pancakes (fluffy)');
+    expect(after.ingredients).toEqual(['Eggs', 'Milk']);
   });
 
   it('the kid pick list carries titles only — never ingredients', async () => {

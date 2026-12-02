@@ -20,6 +20,9 @@
 -- Rollback: ALTER TABLE hub_favourite_meals DROP COLUMN ingredients;
 --   ALTER TABLE hub_circles DROP COLUMN meals_seeded_at;
 --   DELETE FROM schema_migrations WHERE name = '056_family_hub_meal_upgrade.sql'.
+--   Note the rollback is structural only: starter rows a circle has already been
+--   seeded with remain behind as ordinary favourites (they are the family's data
+--   by then, indistinguishable from hand-created ones).
 
 ALTER TABLE hub_favourite_meals
   ADD COLUMN ingredients jsonb NOT NULL DEFAULT '[]'::jsonb,

@@ -422,15 +422,27 @@ export async function createFavourite(
 
 // Editing rewrites title and ingredients in place. Meal requests already made keep
 // the text they were made with; the plan board is untouched — an edit shapes the
-// next request, never rewrites the past.
+// next request, never rewrites the past. An edit that omits ingredients keeps the
+// stored list (a title-only rename must not silently wipe it).
 export async function updateFavourite(
   db: Db, circleId: string, actorId: string, favouriteId: string,
   input: { title: unknown; ingredients?: unknown },
 ): Promise<'ok' | 'invalid' | null> {
   if (!isUuid(favouriteId) || !(await memberRole(db, circleId, actorId))) return null;
   const title = cleanName(input.title, 80);
-  const ingredients = input.ingredients === undefined ? [] : parseIngredients(input.ingredients);
-  if (!title || ingredients === null) return 'invalid';
+  if (!title) return 'invalid';
+  let ingredients: string[] | null = null;
+  if (input.ingredients === undefined) {
+    const cur = await db.query<{ ingredients: unknown }>(
+      'SELECT ingredients FROM hub_favourite_meals WHERE circle_id = $1 AND id = $2',
+      [circleId, favouriteId],
+    );
+    if (cur.rows.length !== 1) return null;
+    ingredients = favouriteOf({ id: favouriteId, title, ingredients: cur.rows[0].ingredients }).ingredients;
+  } else {
+    ingredients = parseIngredients(input.ingredients);
+    if (ingredients === null) return 'invalid';
+  }
   const r = await db.query(
     'UPDATE hub_favourite_meals SET title = $3, ingredients = $4::jsonb WHERE circle_id = $1 AND id = $2',
     [circleId, favouriteId, title, JSON.stringify(ingredients)],
@@ -445,7 +457,9 @@ export async function deleteFavourite(db: Db, circleId: string, actorId: string,
 }
 
 // The starter pack (Phase 2.9): the first time a parent touches the circle's meals,
-// the 50 starter meals land as ordinary favourites. Lazy + stamped, rather than a
+// the starter meals land as ordinary favourites — filling the gaps only: a title
+// the circle already has (its own hand-made "Pancakes") is skipped, never
+// duplicated. Lazy + stamped, rather than a
 // migration-time backfill, because the migration cannot know which future circles
 // exist and a stamped lazy seed covers old and new circles with one code path. The
 // circle row lock makes concurrent first visits serialise: exactly one of them
@@ -461,7 +475,12 @@ export async function ensureStarterMeals(db: Db, circleId: string, userId: strin
       [circleId],
     );
     if (r.rows.length !== 1 || r.rows[0].meals_seeded_at !== null) return false;
+    // A family that already built its own "Pancakes" keeps theirs — the pack fills
+    // the gaps, it never duplicates a title the circle already has (review M2).
+    const existing = await tx.query<{ title: string }>('SELECT title FROM hub_favourite_meals WHERE circle_id = $1', [circleId]);
+    const have = new Set(existing.rows.map((x) => x.title.toLowerCase()));
     for (const meal of STARTER_MEALS) {
+      if (have.has(meal.title.toLowerCase())) continue;
       await tx.query(
         'INSERT INTO hub_favourite_meals (circle_id, title, ingredients, created_by) VALUES ($1, $2, $3::jsonb, NULL)',
         [circleId, meal.title, JSON.stringify(meal.ingredients)],
@@ -541,6 +560,14 @@ export async function decideMealRequest(
         'INSERT INTO hub_meal_plan (circle_id, plan_date, meal_text, kid_profile_id, source_request_id, created_by) VALUES ($1, $2, $3, $4, $5, $6) RETURNING id',
         [circleId, planDate, row.requested_text, row.kid_profile_id, requestId, actorId],
       );
+      if (newFavouriteIngredients !== null || (groceryItems !== null && groceryItems.length > 0)) {
+        // Serialise the check-then-insert blocks below per circle (review M1):
+        // two parents accepting different requests at the same moment must not
+        // both read the same open-list state and duplicate a grocery line or a
+        // saved favourite. The request row lock alone cannot do this — it
+        // serialises decisions on ONE request, not across requests.
+        await tx.query('SELECT 1 FROM hub_circles WHERE id = $1 FOR UPDATE', [circleId]);
+      }
       if (newFavouriteIngredients !== null && row.favourite_id === null) {
         const favCount = await tx.query<{ n: number }>('SELECT count(*)::int AS n FROM hub_favourite_meals WHERE circle_id = $1', [circleId]);
         const dupe = await tx.query('SELECT 1 FROM hub_favourite_meals WHERE circle_id = $1 AND lower(title) = lower($2)', [circleId, row.requested_text]);
