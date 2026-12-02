@@ -844,3 +844,75 @@ html[data-theme="dark"] .latest-section .card-tile{background:#342344;color:var(
 .spark-panel-wrap{position:relative}
 .date-stamp{position:absolute;top:14px;right:16px;z-index:2;transform:rotate(-4deg);padding:6px 10px;border:1.5px solid var(--gold);border-radius:4px;background:#241529;color:var(--gold);font-family:ui-monospace,'Courier New',monospace;font-size:11px;letter-spacing:1px;text-transform:uppercase;pointer-events:none}
 @media(max-width:580px){.date-stamp{top:12px;right:12px;font-size:10px;padding:5px 8px}}
+
+/* Header — Concept A (owner-approved, 2 Dec 2026). The header becomes a warm cream card in
+   two rows: brand + actions on top (search, theme and account as circle buttons, Today's quiz
+   as a filled pill), then a hairline and the world row — Play, Discover, Together, Grow, Kids
+   in the open, Save + Printables + STEM + Watch & Follow under a More menu at the right end.
+   These rules supersede the flat single-row strip rules above; the band strip below the
+   header is untouched. Icon ink for each world uses the deepened shade of its colour that
+   already appears elsewhere in this sheet (gold #976b16, sage #4a796f, coral #a33d54,
+   sky #3f6f9f), so the small line icons stay legible on cream. */
+.site-header{background:transparent;border-bottom:0;padding:14px 0 6px}
+.header-card{position:relative;width:min(1336px,calc(100% - 80px));margin-inline:auto;background:var(--cream);border:1px solid var(--line);border-radius:20px;box-shadow:0 10px 30px #5b2c6f0d;padding:12px 22px 2px}
+.header-top{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-bottom:10px}
+.wordmark .brand-text{display:flex;flex-direction:column;line-height:1.05}
+.wordmark .brand-tagline{font:500 11.5px/1.4 var(--sans);letter-spacing:.2px;color:var(--muted);margin-top:3px;white-space:nowrap}
+.header-actions{display:flex;align-items:center;gap:10px;margin-left:auto}
+.header-actions .header-icon-btn{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--paper);color:var(--plum);flex:none;text-decoration:none;padding:0}
+.header-actions .header-icon-btn:hover{border-color:var(--plum)}
+.header-actions .header-icon-btn svg{width:20px;height:20px}
+.header-actions .theme-toggle{width:44px;height:44px}
+.header-actions .header-signin{margin:0;font-size:14px}
+.header-actions .nav-quiz{border-radius:999px;min-height:48px;padding:11px 20px;gap:8px;margin-left:2px;white-space:nowrap}
+.header-actions .nav-quiz svg{width:16px;height:16px;flex:none}
+.header-actions .nav-quiz span{font-size:15px}
+.main-nav{display:block;border-top:1px solid var(--line)}
+.nav-worlds{display:flex;align-items:center;gap:4px}
+.main-nav a.nav-world{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:6px 12px;font-size:14.5px;font-weight:500;color:var(--ink);text-decoration:none;white-space:nowrap;border-bottom:2px solid transparent}
+.main-nav a.nav-world:hover{color:var(--plum)}
+.main-nav a.nav-world[aria-current]{color:var(--plum);border-color:var(--plum)}
+.nav-ic{display:inline-flex;width:19px;height:19px;flex:none}
+.nav-ic svg{width:100%;height:100%}
+.nav-ic-gold{color:#976b16}
+.nav-ic-sage{color:#4a796f}
+.nav-ic-coral{color:#a33d54}
+.nav-ic-sky{color:#3f6f9f}
+.nav-ic-plum{color:var(--plum)}
+.nav-more{position:relative;margin-left:auto}
+.nav-more-btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:6px 12px;background:none;border:0;border-bottom:2px solid transparent;font-size:14.5px;font-weight:500;color:var(--ink);white-space:nowrap}
+.nav-more-btn:hover{color:var(--plum)}
+.nav-chev{display:inline-flex;width:14px;height:14px;transition:transform .15s}
+.nav-chev.open{transform:rotate(180deg)}
+.nav-chev svg{width:100%;height:100%}
+.nav-more-menu{display:none;position:absolute;right:0;top:calc(100% + 8px);min-width:232px;background:var(--paper);border:1px solid var(--line);border-radius:14px;box-shadow:0 16px 34px #3024381f;padding:8px;z-index:40;flex-direction:column}
+.nav-more-menu.open{display:flex}
+.nav-more-menu a.nav-world{border-bottom:0;border-radius:9px;padding:8px 12px}
+.nav-more-menu a.nav-world:hover{background:var(--cream)}
+.nav-search-row{display:none}
+.nav-quiz-mobile{display:none}
+@media(max-width:1100px){.header-card{width:calc(100% - 50px)}}
+@media(max-width:800px){
+.header-card{width:calc(100% - 32px);padding:10px 16px 2px}
+.header-top{gap:12px;padding-bottom:8px}
+.header-actions{gap:8px}
+.header-actions .nav-quiz{display:none}
+.main-nav{display:none;border-top:0}
+.main-nav.open{display:flex;flex-direction:column;align-items:stretch;position:absolute;left:0;right:0;top:calc(100% + 8px);background:var(--cream);border:1px solid var(--line);border-radius:16px;box-shadow:0 18px 34px #3024381f;padding:10px;z-index:40}
+.nav-worlds{flex-direction:column;align-items:stretch;gap:2px}
+.main-nav a.nav-world{min-height:48px;padding:8px 12px;border-bottom:0;border-radius:9px}
+.main-nav a.nav-world:hover{background:var(--paper)}
+.nav-more{margin-left:0}
+.nav-more-btn{display:none}
+.nav-more-menu{display:flex;position:static;min-width:0;background:transparent;border:0;box-shadow:none;padding:0;border-radius:0}
+.nav-search-row{display:block}
+.main-nav .nav-quiz-mobile{display:inline-flex;border-radius:999px;margin-top:8px;gap:8px}
+.main-nav .nav-quiz-mobile span{font-size:15px}
+}
+@media(max-width:580px){.wordmark .brand-tagline{display:none}.header-actions{gap:7px}}
+@media(max-width:400px){
+.header-card{width:calc(100% - 24px);padding-inline:12px}
+.header-actions .header-icon-btn{width:38px;height:38px}
+.header-actions .theme-toggle{width:38px;height:38px}
+.header-actions .header-search-btn{display:none}
+}
