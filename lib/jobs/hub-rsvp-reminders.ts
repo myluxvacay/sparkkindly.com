@@ -55,7 +55,7 @@ export async function runHubRsvpReminders(
     );
     if (claim.rowCount !== 1) continue;
     result.events++;
-    const r = await remindNonResponders(db, event_id, base, send, now);
+    const r = await remindNonResponders(db, event_id, base, send, now, o.env);
     result.sent += r.sent;
     result.failed += r.failed;
   }
