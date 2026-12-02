@@ -249,6 +249,21 @@ describe('rsvp identity', () => {
     expect(fix.result).toBe('saved');
     expect((await listGuests(db, circleId, host.id, eventId))?.attending.length).toBe(1);
   });
+
+  it('a per-event hourly ceiling caps host notifications even across many guests (H2 follow-up)', async () => {
+    const { view, generation, eventId } = await invited();
+    for (let i = 0; i < GUEST_LIMITS.hostNotificationsPerEventPerHour; i++) {
+      await db.query(
+        `INSERT INTO hub_event_guests (event_id, name, host_notified_at) VALUES ($1, $2, $3)`,
+        [eventId, `seed${i}`, NOW.toISOString()],
+      );
+    }
+    const { send, sent } = mail();
+    const out = await submitRsvp(db, view, generation, null, { name: 'Real Guest', status: 'attending', partySize: '1', note: '', email: '' }, NOW);
+    if (out.result !== 'saved') throw new Error('rsvp failed');
+    await notifyHostOfRsvp(db, view, out.guest, out.prevStatus, send, NOW);
+    expect(sent.length).toBe(0);
+  });
 });
 
 describe('invitations and reminders', () => {
@@ -320,10 +335,21 @@ describe('invitations and reminders', () => {
     const { host, circleId, eventId } = await celebration();
     const inv = await issueInvite(db, circleId, host.id, eventId, false);
     expect(await guestEventView(db, inv!.token, NOW)).not.toBeNull();
+    const { send, sent } = mail();
+    await addGuestsByEmail(db, circleId, host.id, eventId, 'sam@example.test', 'https://x', send, NOW);
+    const personal = /\/family\/rsvp\/g\/([0-9a-f]{64})\//.exec(sent[0].text)?.[1];
+    expect((await guestByToken(db, personal!))?.guest.email).toBe('sam@example.test');
     const ok = await updateEvent(db, circleId, host.id, eventId, celebInput({ celebrationType: null, guestNote: null, autoRemind: false }));
     expect(ok).toBe(true);
     expect(await guestEventView(db, inv!.token, NOW)).toBeNull();
+    // Re-celebrating with a fresh invite must NOT revive Sam's old personal link:
+    // the fresh invite restarts at generation 1, so the token itself was wiped.
+    const back = await updateEvent(db, circleId, host.id, eventId, celebInput());
+    expect(back).toBe(true);
+    await issueInvite(db, circleId, host.id, eventId, false);
+    expect(await guestByToken(db, personal!)).toBeNull();
   });
+
 });
 
 describe('photo album records', () => {

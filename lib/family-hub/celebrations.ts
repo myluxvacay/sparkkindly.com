@@ -37,6 +37,7 @@ export const GUEST_LIMITS = {
   guestsPerEvent: 200,
   emailsPerInviteBatch: 50,
   invitesPerAccountPerDay: 200,
+  hostNotificationsPerEventPerHour: 20,
   remindersPerAction: 100,
   reminderCooldownMs: 24 * 60 * 60 * 1000,
   photosPerEvent: 50,
@@ -355,17 +356,22 @@ export async function submitRsvp(db: Db, view: GuestEventView, generation: numbe
   });
 }
 
-// The host hears about every answer and every change of mind, immediately. Best-effort:
-// a mail failure is logged (never the address) and the RSVP stands.
 // The host hears about a guest's FIRST answer and about actual answer changes —
-// never about note/party-size-only edits — and at most once an hour per guest
-// (review finding H2: an unconditional email per save let any shared-link holder
-// flood the host's inbox and burn the mail quota). The cooldown is claimed with a
-// conditional UPDATE before composing, so concurrent saves can't both send.
+// never about note/party-size-only edits — and at most once an hour per guest,
+// plus a per-event hourly ceiling so a burst of scripted fake guests still can't
+// flood the host (review finding H2 and its verification follow-up). Best-effort:
+// a mail failure is logged (never the address) and the RSVP stands. The per-guest
+// cooldown is claimed with a conditional UPDATE before composing, so concurrent
+// saves can't both send.
 const HOST_NOTIFY_COOLDOWN_MS = 60 * 60 * 1000;
 export async function notifyHostOfRsvp(db: Db, view: GuestEventView, guest: Guest, prevStatus: GuestStatus, send: SendFn, now: Date): Promise<void> {
   const meaningful = prevStatus === 'invited' || prevStatus !== guest.status;
   if (!meaningful) return;
+  const recent = await db.query<{ n: number }>(
+    'SELECT count(*)::int AS n FROM hub_event_guests WHERE event_id = $1 AND host_notified_at > $2',
+    [view.eventId, new Date(now.getTime() - HOST_NOTIFY_COOLDOWN_MS).toISOString()],
+  );
+  if ((recent.rows[0]?.n ?? 0) >= GUEST_LIMITS.hostNotificationsPerEventPerHour) return;
   const claim = await db.query(
     `UPDATE hub_event_guests SET host_notified_at = $2 WHERE id = $1
      AND (host_notified_at IS NULL OR host_notified_at <= $3) RETURNING id`,
