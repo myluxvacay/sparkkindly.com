@@ -1,0 +1,58 @@
+{
+  "id": "save-draft-2026-12-03-what-a-solar-panel-is-ma",
+  "slug": "what-a-solar-panel-is-made-of",
+  "brand": "save",
+  "contentType": "article",
+  "title": "What a solar panel is actually made of: mostly sand, glass and aluminium",
+  "description": "A solar panel sounds like exotic technology, but its bulk is the most ordinary materials on Earth: its cells begin as silicon refined from sand, protected by glass and framed in aluminium. The cleverness is in the purity and the wiring, not rare ingredients.",
+  "ageBands": [
+    "family"
+  ],
+  "publishedAt": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-03",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/green.webp",
+    "alt": "Solar panels under a bright sky",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "solar panels",
+    "materials",
+    "energy"
+  ],
+  "sources": [
+    {
+      "title": "Solar panel | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Solar_panel",
+      "accessedAt": "2026-12-03"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-03",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 3 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Silicon from sand",
+      "paragraphs": [
+        "The working heart of most panels is silicon, the element in sand and quartz. Refined to extreme purity and sliced into thin wafers, silicon has the key property: sunlight knocks its electrons loose, and a moving electron is an electric current. Thin layers of other elements on either side of the wafer steer those electrons into a one-way flow the panel can collect.",
+        "A panel is dozens of these wafers wired together, sealed against weather. The sealing matters more than most buyers realise: panels are expected to survive decades of rain, hail and heat on a roof."
+      ]
+    },
+    {
+      "heading": "Glass, frame and a long life",
+      "paragraphs": [
+        "Above the cells sits toughened glass — most of a panel's weight — and around it an aluminium frame, both chosen because they endure and can be recycled. There are no moving parts and nothing to burn, which is why panels typically carry very long warranties and degrade only slowly, losing a small fraction of output each year.",
+        "For a household judging a quote, the materials story has a practical moral: you are buying a 25-year roof appliance made of sand, glass and metal. Judge it like one — on durability, warranty and the installer's record — not like a gadget."
+      ]
+    }
+  ],
+  "takeaway": "Silicon refined from sand does the work; glass and aluminium do the lasting. A panel is a 25-year appliance, and should be judged like one.",
+  "fiction": false
+}

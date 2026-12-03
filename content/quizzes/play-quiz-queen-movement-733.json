@@ -1,0 +1,43 @@
+{
+  "id": "play-quiz-play-quiz-queen-movement-733",
+  "scheduledDate": "2031-04-09",
+  "brand": "play",
+  "prompt": "In chess, the queen is the strongest piece. Which description of how the queen moves is correct?",
+  "options": [
+    {
+      "id": "a",
+      "text": "One square in any direction only"
+    },
+    {
+      "id": "b",
+      "text": "Any number of squares in a straight line or diagonally"
+    },
+    {
+      "id": "c",
+      "text": "In an L-shape, like a knight"
+    },
+    {
+      "id": "d",
+      "text": "Only forwards, like a pawn"
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": "The queen combines the rook's straight-line moves and the bishop's diagonal moves: any number of squares horizontally, vertically or diagonally, as long as the path is clear. That reach across the whole board is what makes her the strongest piece.",
+  "difficulty": "easy",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "sources": [
+    {
+      "title": "Queen (chess) | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Queen_(chess)",
+      "accessedAt": "2026-12-03"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-03",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

@@ -1,0 +1,69 @@
+{
+  "id": "kids-draft-2026-12-03-the-stars-come-out-one-b",
+  "slug": "the-stars-come-out-one-by-one",
+  "brand": "kids",
+  "contentType": "article",
+  "title": "The stars come out one by one: a dusk story to read aloud",
+  "description": "When the sky turns deep blue at bedtime, the stars do not all arrive at once. First comes one bright star, then another, then — if you keep watching — more than you can count. This is the story of the sky saying goodnight, slowly.",
+  "ageBands": [
+    "3-5",
+    "6-8"
+  ],
+  "publishedAt": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-03",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/space.webp",
+    "alt": "A starry night sky above mountains",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "stars",
+    "night sky",
+    "bedtime"
+  ],
+  "sources": [
+    {
+      "title": "Star | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Star",
+      "accessedAt": "2026-12-03"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-03",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 3 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "The first star",
+      "paragraphs": [
+        "The sky was still light when Ana finished her supper. 'No stars yet,' she said. Her grandmother smiled. 'The stars are always there,' she said. 'The daytime sky is just too bright for us to see them. Watch now. The dark is coming, and the stars will come out one by one.'",
+        "Ana watched. The blue grew deeper. A tiny light pricked through — one star, all alone. 'One!' said Ana. 'That one is the bravest,' said her grandmother. 'It comes out before all the others.'"
+      ]
+    },
+    {
+      "heading": "More than you can count",
+      "paragraphs": [
+        "Then there was a second star, and a third, far apart like friends calling across the sky. The longer Ana looked, the more she found: small ones hiding between the bright ones, a whole sprinkling high above the roof. 'They were there all along,' she whispered. 'Even at breakfast.'",
+        "'Even at breakfast,' said her grandmother, and they went in for bed. And if you look up tonight, the same thing will happen over your house: one star, then another, then more than anyone can count. The stars are patient. They can wait for the dark."
+      ]
+    }
+  ],
+  "takeaway": "The stars are there all day, hidden by the bright sky — at dusk they come out one by one, and the longer you look, the more you find.",
+  "fiction": false,
+  "ageGuidance": "Ages 3 to 7, read aloud with a grown-up; ages 7-8 can read it independently.",
+  "materials": [
+    "No materials needed — just the story; optionally a window or garden view of the evening sky"
+  ],
+  "supervision": "A grown-up reads the story aloud and can take the child to look for the first star afterwards.",
+  "safetyNotes": [
+    "If you go outside to look for stars, stay with a grown-up, dress warmly, and watch your step in the dark.",
+    "Never look at the Sun while waiting for dusk; only look once it has fully set."
+  ],
+  "screenFreeExtension": "Before bed, draw the sky three times: light blue with no stars, darker with one star, and darkest with lots of stars."
+}

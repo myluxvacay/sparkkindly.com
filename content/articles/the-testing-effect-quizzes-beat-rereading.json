@@ -1,0 +1,59 @@
+{
+  "id": "grow-draft-2026-12-03-the-testing-effect-quizz",
+  "slug": "the-testing-effect-quizzes-beat-rereading",
+  "brand": "grow",
+  "contentType": "article",
+  "title": "The testing effect: why answering questions beats re-reading",
+  "description": "Re-reading feels like studying and mostly is not. Trying to answer questions — and struggling to remember — is what actually strengthens memory. Psychologists call it the testing effect, and it is one of the most reliable findings in learning science.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-03",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/mind.webp",
+    "alt": "A calm mind and focused thinking",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "memory",
+    "study skills",
+    "testing"
+  ],
+  "sources": [
+    {
+      "title": "Testing effect | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Testing_effect",
+      "accessedAt": "2026-12-03"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-03",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 3 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Struggle is the mechanism",
+      "paragraphs": [
+        "When you re-read a page, everything looks familiar, and familiarity fools you into feeling you know it. When you close the book and try to recall, the effort of pulling an answer out — even imperfectly — strengthens the memory trace far more than another look would. Studies comparing the two find the tested group remembering substantially more a week later.",
+        "The struggle is not a sign the method is failing; it is the method. An answer that comes too easily was barely exercised."
+      ]
+    },
+    {
+      "heading": "How to use it in ten minutes",
+      "paragraphs": [
+        "After reading anything once, close it and write down everything you can remember — then check what you missed and test yourself again tomorrow on just the missed parts. Flashcards, practice questions and teaching a sibling all work, because all of them force retrieval.",
+        "Keep tests low-stakes and self-run: the point is the effort of remembering, not a grade. Ten minutes of self-testing after a lesson routinely beats half an hour of highlighting — for less time and, once you trust it, less dread."
+      ]
+    }
+  ],
+  "takeaway": "Close the book and try to recall: the effort of retrieval strengthens memory far more than re-reading — that is the testing effect.",
+  "fiction": false
+}

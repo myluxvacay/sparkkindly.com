@@ -1,0 +1,60 @@
+{
+  "id": "together-draft-2026-12-03-ten-second-kindnesses",
+  "slug": "ten-second-kindnesses",
+  "brand": "together",
+  "contentType": "article",
+  "title": "Ten-second kindnesses: the small acts that cost almost nothing",
+  "description": "Holding a door takes three seconds. Saying 'that was kind of you' takes five. The smallest kindnesses are easy to dismiss as too small to matter — and the research of everyday life says the receiver rarely agrees.",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-03",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/kindness.webp",
+    "alt": "A small act of kindness shared between people",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "kindness",
+    "everyday acts",
+    "manners"
+  ],
+  "sources": [
+    {
+      "title": "Kindness | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kindness",
+      "accessedAt": "2026-12-03"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-03",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 3 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Small to give, large to receive",
+      "paragraphs": [
+        "The giver of a tiny kindness forgets it by lunch; the receiver often remembers it all day, because it arrived as evidence that strangers and neighbours are paying friendly attention. That mismatch — cheap to give, valuable to receive — makes ten-second kindnesses the best bargain in social life.",
+        "The reliable list is short: hold the door and make eye contact, thank the driver as you leave the bus, let the person with two items go first, pick up the thing a stranger dropped, greet the new person by name — names especially; using someone's name is a kindness all by itself."
+      ]
+    },
+    {
+      "heading": "A family challenge that works",
+      "paragraphs": [
+        "Try the household version for one week: each person aims for three ten-second kindnesses a day and reports the best one received — not given — at dinner. Reporting received kindness trains the noticing, and the noticing is what spreads it.",
+        "End the week by asking which received kindness cost its giver the least. The answer is usually the door, the name or the thank-you — proof, from your own family's data, that size was never the point."
+      ]
+    }
+  ],
+  "takeaway": "Ten-second kindnesses are cheap to give and valuable to receive — and a week of reporting the ones you received trains the whole family to notice them.",
+  "fiction": false
+}

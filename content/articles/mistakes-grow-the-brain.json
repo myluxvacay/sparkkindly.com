@@ -1,0 +1,59 @@
+{
+  "id": "grow-draft-2026-12-03-mistakes-grow-the-brain",
+  "slug": "mistakes-grow-the-brain",
+  "brand": "grow",
+  "contentType": "article",
+  "title": "Mistakes grow the brain: what happens in the seconds after an error",
+  "description": "Getting an answer wrong feels like the opposite of learning, but brain measurements tell another story: the moment after a mistake, the brain shows a burst of activity linked to attention and updating — growth happens there, not in the easy correct answers.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-03",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/grow.webp",
+    "alt": "A plant growing taller in stages",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "mistakes",
+    "brain",
+    "learning"
+  ],
+  "sources": [
+    {
+      "title": "Error-related negativity | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Error-related_negativity",
+      "accessedAt": "2026-12-03"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-03",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 3 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "The brain's error alarm",
+      "paragraphs": [
+        "Electrodes on the scalp can catch the brain reacting to a mistake within a tenth of a second of making it — a signal scientists call error-related negativity. A second, slower wave follows as the brain consciously notices and processes what went wrong. Brains that react more strongly to their errors tend to improve more at the task afterwards.",
+        "Crucially, the signal is about attention, not shame: the brain flags the mismatch between expected and actual, and flags are how it knows where to update. No flag, no update."
+      ]
+    },
+    {
+      "heading": "Making mistakes useful on purpose",
+      "paragraphs": [
+        "The research points to a practical habit: after any error, spend a few seconds on the gap — what did I expect, what actually happened, what differs? That pause is where the updating happens. Racing to the next question throws the flag away unread.",
+        "It also reframes hard practice: a worksheet you ace teaches little, because it raises few flags. Work at the edge of your ability, where errors come regularly, is not a sign you chose wrong — it is where the growth signals fire most often."
+      ]
+    }
+  ],
+  "takeaway": "The brain flags mistakes within a tenth of a second and grows by processing them — so pause on the gap after every error instead of racing past it.",
+  "fiction": false
+}

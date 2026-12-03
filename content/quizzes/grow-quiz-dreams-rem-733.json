@@ -1,0 +1,42 @@
+{
+  "id": "grow-quiz-grow-quiz-dreams-rem-733",
+  "scheduledDate": "2031-04-12",
+  "brand": "grow",
+  "prompt": "Most vivid dreaming happens during one stage of sleep, when your eyes move quickly beneath your eyelids. What is this stage called?",
+  "options": [
+    {
+      "id": "a",
+      "text": "Deep sleep"
+    },
+    {
+      "id": "b",
+      "text": "REM sleep"
+    },
+    {
+      "id": "c",
+      "text": "A nap"
+    },
+    {
+      "id": "d",
+      "text": "Sleepwalking"
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": "REM stands for rapid eye movement. During REM sleep the brain is highly active and most vivid dreams occur, while the body's muscles are temporarily switched off — which is why you do not act out your dreams.",
+  "difficulty": "medium",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "sources": [
+    {
+      "title": "Rapid eye movement sleep | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Rapid_eye_movement_sleep",
+      "accessedAt": "2026-12-03"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-03",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

@@ -1,0 +1,60 @@
+{
+  "id": "play-draft-2026-12-03-keeping-score-fairly-tal",
+  "slug": "keeping-score-fairly-tallies-and-score-sheets",
+  "brand": "play",
+  "contentType": "article",
+  "title": "Keeping score fairly: tally marks, score sheets and the honest count",
+  "description": "Every family game eventually produces the argument: 'That's not the score!' A written score sheet, updated in the open after every round, ends the argument before it starts — and tally marks are its oldest, simplest tool.",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-03",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/play.webp",
+    "alt": "A child writing in a notebook",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "scoring",
+    "tallies",
+    "games"
+  ],
+  "sources": [
+    {
+      "title": "Tally marks | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tally_marks",
+      "accessedAt": "2026-12-03"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-03",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 3 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Four lines and a gate",
+      "paragraphs": [
+        "A tally counts in bundles of five: four vertical strokes, then a fifth drawn diagonally across them to close the gate. Bundles of five are why tallies beat long rows of single marks — at the end of a game you count fives, then the leftovers, instead of recounting forty-one wobbly lines and losing your place.",
+        "Tally marks are ancient and worldwide: counters have scratched them on bone, wood and prison walls for thousands of years, because the system needs nothing but a mark-maker and works in any language."
+      ]
+    },
+    {
+      "heading": "The scorekeeper's rules",
+      "paragraphs": [
+        "Appoint one scorekeeper per game — or better, rotate the job each round so everyone practises. Scores go on the sheet immediately after each round, read aloud as they are written, where every player can see them. A score nobody saw being written is a score somebody will dispute.",
+        "End the game by having a different player check the addition. Adding a column twice, once top-down and once bottom-up, catches almost every slip — a tiny habit that makes the winner's win unarguable."
+      ]
+    }
+  ],
+  "takeaway": "Bundles of five, written in the open and read aloud after every round: a visible score sheet is the difference between a result and an argument.",
+  "fiction": false
+}

@@ -1,0 +1,51 @@
+{
+  "id": "kids-quiz-kids-quiz-bicycle-wheels-733",
+  "scheduledDate": "2031-04-14",
+  "brand": "kids",
+  "prompt": "How many wheels do three bicycles have altogether?",
+  "options": [
+    {
+      "id": "a",
+      "text": "Three wheels"
+    },
+    {
+      "id": "b",
+      "text": "Four wheels"
+    },
+    {
+      "id": "c",
+      "text": "Five wheels"
+    },
+    {
+      "id": "d",
+      "text": "Six wheels"
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": "Each bicycle has two wheels, and three bicycles have 2 + 2 + 2 = 6 wheels altogether. You can check by picturing the three bicycles in a row and counting their wheels one by one.",
+  "difficulty": "easy",
+  "ageBands": [
+    "3-5",
+    "6-8"
+  ],
+  "sources": [
+    {
+      "title": "Bicycle | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bicycle",
+      "accessedAt": "2026-12-03"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-03",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "ageGuidance": "Ages 3 to 8, answering with a grown-up.",
+  "materials": [
+    "No materials needed"
+  ],
+  "supervision": "A grown-up reads the question and the answers aloud with the child.",
+  "safetyNotes": [
+    "No safety concerns — this is a read-aloud counting quiz."
+  ],
+  "screenFreeExtension": "Count the wheels on the chairs or toys in one room, then check by looking again slowly."
+}

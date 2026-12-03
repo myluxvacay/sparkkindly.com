@@ -1,0 +1,59 @@
+{
+  "id": "play-draft-2026-12-03-offering-a-draw-and-know",
+  "slug": "offering-a-draw-and-knowing-when-to-accept",
+  "brand": "play",
+  "contentType": "article",
+  "title": "Offering a draw — and knowing when to accept one",
+  "description": "Chess is one of the few games you can end by agreement in the middle: either player may offer a draw, and if the other accepts, the game ends half a point each. Knowing when to offer — and when to refuse — is a skill of its own.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-03",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/games.webp",
+    "alt": "Wooden chess pieces arranged on a chessboard",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "chess",
+    "draws",
+    "decisions"
+  ],
+  "sources": [
+    {
+      "title": "Draw (chess) | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Draw_(chess)",
+      "accessedAt": "2026-12-03"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-03",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 3 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "How a draw offer works",
+      "paragraphs": [
+        "On your turn, after making your move, you may offer a draw before pressing your clock. Your opponent can accept, decline by words, or decline simply by making a move. Once declined, the offer cannot be held open — and offering again and again is considered poor manners, and in formal chess can be penalised as distraction.",
+        "A draw agreed is scored half a point to each player, the same as a stalemate or a dead position. In friendly games a handshake seals it; in tournaments the result is written on both score sheets."
+      ]
+    },
+    {
+      "heading": "When to offer, when to refuse",
+      "paragraphs": [
+        "Offer when the position is level, both sides have tried their plans, and what remains is shuffling — or when you are slightly worse and a draw would be a good result. Refuse when you hold the advantage: the player who is winning should usually play on, politely, with a shake of the head and a move.",
+        "The judgement underneath is honest self-assessment. Accepting a draw in a won position and refusing one in a lost position are the two classic errors — both come from judging the game you wish you were playing instead of the one on the board."
+      ]
+    }
+  ],
+  "takeaway": "A draw offer is made on your move and can be declined by a word or a move — offer when level or worse, refuse when better, and judge the board as it is.",
+  "fiction": false
+}

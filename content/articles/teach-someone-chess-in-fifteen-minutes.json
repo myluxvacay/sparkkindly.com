@@ -1,0 +1,68 @@
+{
+  "id": "play-draft-2026-12-03-teach-someone-chess-in-f",
+  "slug": "teach-someone-chess-in-fifteen-minutes",
+  "brand": "play",
+  "contentType": "activity",
+  "title": "Teach someone chess in fifteen minutes: a first lesson that works",
+  "description": "Teaching chess badly means reciting every rule until your student's eyes glaze. Teaching it well means pieces on the board within two minutes, one new idea at a time, and a tiny real game before the quarter-hour is up.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-03",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/games.webp",
+    "alt": "Wooden chess pieces arranged on a chessboard",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "chess",
+    "teaching",
+    "first lesson"
+  ],
+  "sources": [
+    {
+      "title": "Chess | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Chess",
+      "accessedAt": "2026-12-03"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-03",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 3 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Pieces first, rules as needed",
+      "paragraphs": [
+        "Set up only the pawns and kings and play a five-minute pawn game: first to get a pawn to the far end, or capture all the other pawns, wins. Your student learns how pawns move and capture by playing, not by listening — and a pawn game is a real game, with real decisions, from the first minute.",
+        "Add one piece type per mini-game: rooks next, then bishops, then the queen, then knights last because their L-shaped jump is the one rule nobody grasps from words alone. Let the student set up each new piece's moves on an empty board before it joins a game."
+      ]
+    },
+    {
+      "heading": "Finish with the real board",
+      "paragraphs": [
+        "In the last five minutes, set up the full board and play the opening moves of a real game together, narrating your own thinking out loud: what you are protecting, what you are threatening. Thinking aloud is the part textbooks cannot give a beginner — it shows that moves have reasons.",
+        "End by lending or gifting the student one simple challenge for the week: win the pawn game against the household champion. A first lesson succeeds if the student asks for a second one."
+      ]
+    }
+  ],
+  "takeaway": "One piece type at a time, a real mini-game within two minutes, thinking spoken aloud: a fifteen-minute first lesson that ends with the student asking for another.",
+  "fiction": false,
+  "materials": [
+    "A chess set and board",
+    "A timer or clock for the mini-games"
+  ],
+  "supervision": "A grown-up or confident older player leads the lesson and supervises younger learners throughout.",
+  "safetyNotes": [
+    "Use a board with no small loose pieces around very young children — chess pieces are a choking hazard for under-threes.",
+    "Keep the lesson to fifteen minutes; stop while the student is still enjoying it."
+  ]
+}

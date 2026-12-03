@@ -1,0 +1,70 @@
+{
+  "id": "kids-draft-2026-12-03-count-your-books-by-colo",
+  "slug": "count-your-books-by-colour",
+  "brand": "kids",
+  "contentType": "activity",
+  "title": "Count your books by colour and build a rainbow row",
+  "description": "Take your picture books off the shelf and sort them by the colour of their covers: reds together, blues together, yellows together. Count each pile out loud — then line them up in rainbow order and read your favourite.",
+  "ageBands": [
+    "3-5",
+    "6-8"
+  ],
+  "publishedAt": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-03",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/kids.webp",
+    "alt": "School books with a red apple on top",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "books",
+    "counting",
+    "colours"
+  ],
+  "sources": [
+    {
+      "title": "Picture book | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Picture_book",
+      "accessedAt": "2026-12-03"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-03",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 3 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Sort the piles",
+      "paragraphs": [
+        "Empty one shelf or one book box onto the floor or a bed. Look at each book's cover and decide its main colour — the colour you see most of. Put it in that colour's pile. Some covers have two big colours; you get to choose, and choosing is part of the game.",
+        "When every book is sorted, count each pile slowly, touching each book as you say its number. Which colour wins? Most shelves have a surprise winner."
+      ]
+    },
+    {
+      "heading": "Build the rainbow row",
+      "paragraphs": [
+        "Now put the piles in rainbow order — red, orange, yellow, green, blue, purple — and stand the books in one long row along the shelf. Your bookcase has become a rainbow you made yourself.",
+        "Finish the way all good sorting ends: choose one book from the biggest pile and read it together, cover to cover. Then the rainbow can stay until tomorrow — or be mixed up and sorted all over again."
+      ]
+    }
+  ],
+  "takeaway": "Sort by cover colour, count each pile by touching, line them up in rainbow order: your own bookshelf becomes a counting game and a rainbow.",
+  "fiction": false,
+  "ageGuidance": "Ages 3 to 6 with a grown-up; ages 7-8 can sort, count and record the pile sizes independently.",
+  "materials": [
+    "Your own picture books",
+    "A shelf, box or bed to sort on"
+  ],
+  "supervision": "A grown-up helps decide tricky two-colour covers and joins in the counting and the final read.",
+  "safetyNotes": [
+    "Use a low shelf or box the child can reach safely; a grown-up lifts any heavy stack of books.",
+    "Stop and tidy together if books begin to be thrown rather than sorted."
+  ],
+  "screenFreeExtension": "Draw your rainbow row on paper afterwards, colouring one stripe per pile and writing how many books were in it."
+}

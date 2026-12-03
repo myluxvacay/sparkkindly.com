@@ -1,0 +1,71 @@
+{
+  "id": "together-draft-2026-12-03-a-family-recipe-swap-coo",
+  "slug": "a-family-recipe-swap-cook-someone-elses-childhood",
+  "brand": "together",
+  "contentType": "activity",
+  "title": "A family recipe swap: cook a dish from someone else's childhood",
+  "description": "Everyone has a dish that tastes like being ten years old. A recipe swap — each household cooks a dish from another family's childhood and reports back — trades those tastes around like stories, because that is what they are.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-03",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/family.webp",
+    "alt": "A family spending time together outdoors",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "recipes",
+    "family",
+    "cooking"
+  ],
+  "sources": [
+    {
+      "title": "Recipe | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Recipe",
+      "accessedAt": "2026-12-03"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-03",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 3 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Swap dishes, not just recipes",
+      "paragraphs": [
+        "Ask each person — grandparents, cousins, family friends — for the recipe of their childhood dish, written the way they remember it, quantities and all. Deal them out so nobody cooks their own, and set a date by which every household cooks its borrowed dish.",
+        "Childhood recipes are famously vague — 'a knob of butter', 'cook until it looks right' — and that vagueness is part of the exchange. Cook the dish as faithfully as you can, then phone the owner with your questions; the phone call is usually the best part."
+      ]
+    },
+    {
+      "heading": "Report back with photographs",
+      "paragraphs": [
+        "Photograph your version and send it to the dish's owner with an honest review: what surprised you, what the children asked for seconds of, what you would do differently. Then, if you can, cook it again together — your hands now know the dish, and theirs know its history.",
+        "Collect the swapped recipes, with both names on each — the cook's and the childhood owner's — into one family folder. In a year it becomes the most personal cookbook the family owns."
+      ]
+    }
+  ],
+  "takeaway": "Trade childhood dishes across households, cook faithfully, phone the owner with questions: a recipe swap turns family food into family history.",
+  "fiction": false,
+  "materials": [
+    "One childhood recipe from each participating person or household",
+    "Ingredients for your borrowed dish",
+    "A phone or camera for photographs",
+    "A folder to collect the swapped recipes"
+  ],
+  "supervision": "A grown-up leads the cooking, handles hot pans and ovens, and makes the report-back calls with younger children.",
+  "safetyNotes": [
+    "Check every borrowed recipe for allergies and ingredients your household must avoid before cooking.",
+    "Usual kitchen safety: grown-ups handle boiling water, hot oil and oven trays.",
+    "Ask before sharing family recipes or photographs outside the family."
+  ]
+}

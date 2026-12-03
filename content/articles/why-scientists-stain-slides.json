@@ -1,0 +1,59 @@
+{
+  "id": "discover-draft-2026-12-03-why-scientists-stain-sli",
+  "slug": "why-scientists-stain-slides",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "Why scientists stain slides: the dyes that make the invisible visible",
+  "description": "Most cells are nearly transparent, which makes them nearly invisible under a microscope. Stains — carefully chosen dyes — colour different parts of a cell differently, turning a glassy ghost into a readable map.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-03",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "alt": "A microscope in a laboratory",
+    "credit": "Development reference photograph · Unsplash",
+    "height": 800,
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json",
+    "src": "/images/science.webp",
+    "width": 1200
+  },
+  "tags": [
+    "microscope",
+    "stains",
+    "cells"
+  ],
+  "sources": [
+    {
+      "title": "Staining | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Staining",
+      "accessedAt": "2026-12-03"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-03",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 3 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Colour where there was none",
+      "paragraphs": [
+        "A living cell is mostly water, so light passes through it almost undisturbed and the microscope shows very little. A stain binds to particular structures — one dye darkens the nucleus, another tints the surrounding jelly — and suddenly the cell has contrast: outlines, compartments and details appear where before there was only shine.",
+        "Different stains answer different questions. The famous Gram stain, from 1884, splits bacteria into purple and pink groups by the structure of their cell walls — a colour difference that still helps doctors choose treatments today."
+      ]
+    },
+    {
+      "heading": "Staining is a trade",
+      "paragraphs": [
+        "Many stains only work on cells that are no longer living, so staining trades a living, moving specimen for a still, readable one. Scientists choose per question: watch it alive and learn its behaviour, or stain it and learn its structure.",
+        "Even a drop of ordinary food colouring or beetroot juice on a pond-water slide at home shows the principle — backgrounds darken, outlines sharpen — though real laboratory stains are far more precise, and some are hazardous, which is why they stay in laboratories."
+      ]
+    }
+  ],
+  "takeaway": "Cells are transparent, so scientists dye them: stains bind to different structures in different colours, trading a living specimen for a readable one.",
+  "fiction": false
+}

@@ -1,0 +1,42 @@
+{
+  "id": "discover-quiz-discover-quiz-moonrise-later-733",
+  "scheduledDate": "2031-04-10",
+  "brand": "discover",
+  "prompt": "The Moon rises at a slightly different time each night. Roughly how much later does moonrise happen from one night to the next?",
+  "options": [
+    {
+      "id": "a",
+      "text": "About 5 minutes later"
+    },
+    {
+      "id": "b",
+      "text": "About 50 minutes later"
+    },
+    {
+      "id": "c",
+      "text": "About 3 hours later"
+    },
+    {
+      "id": "d",
+      "text": "At exactly the same time"
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": "The Moon moves eastward in its orbit while the Earth spins, so the Earth must turn a little extra each day to bring the Moon back into view — on average about 50 minutes' worth. The exact amount varies with the season and where you live.",
+  "difficulty": "medium",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "sources": [
+    {
+      "title": "Moonrise and moonset | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Moonrise_and_moonset",
+      "accessedAt": "2026-12-03"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-03",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

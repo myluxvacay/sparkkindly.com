@@ -1,0 +1,60 @@
+{
+  "id": "discover-draft-2026-12-03-why-clouds-are-white-and",
+  "slug": "why-clouds-are-white-and-storm-clouds-grey",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "Why clouds are white — and storm clouds turn grey",
+  "description": "A summer cloud is brilliant white and the same sky's storm cloud is the colour of slate. The droplets did not change colour: the difference is how much light makes it through, and that is set by how thick the cloud has grown.",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-03",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/weather.webp",
+    "alt": "Clouds and weather moving across the sky",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "clouds",
+    "light",
+    "weather"
+  ],
+  "sources": [
+    {
+      "title": "Cloud | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Cloud",
+      "accessedAt": "2026-12-03"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-03",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 3 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "White is scattered sunlight",
+      "paragraphs": [
+        "A cloud is made of millions of tiny water droplets, each one scattering sunlight in all directions. The droplets scatter all colours roughly equally, so the light reaching your eyes is the Sun's full mixture — which we see as white. A thin, young cloud scatters plenty of light downward and glows bright against the blue.",
+        "This is also why a cloud's sunlit top is whiter than its shaded base: the top receives the full sunlight first."
+      ]
+    },
+    {
+      "heading": "Grey is light running out",
+      "paragraphs": [
+        "As a cloud grows taller and denser, droplets in the upper layers scatter and absorb so much light that little is left for the lower layers to pass on. The base darkens — first pearl-grey, then the deep grey that promises rain. The grey is not dirt or smoke; it is shadow, the cloud shading itself.",
+        "So cloud colour is a rough gauge you can read from the ground: white and fluffy means thin enough for light to flood through; dark and heavy means the cloud has grown thick — and thickness is what a rain cloud needs."
+      ]
+    }
+  ],
+  "takeaway": "Clouds are white when their droplets scatter the Sun's full mix of colours to your eyes; they turn grey when the cloud grows so thick it shades its own base.",
+  "fiction": false
+}
