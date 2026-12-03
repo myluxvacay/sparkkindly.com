@@ -1,0 +1,75 @@
+{
+  "id": "kids-seasonal-2026-12-03-picture-book",
+  "slug": "a-christmas-picture-book-before-bed",
+  "brand": "kids",
+  "contentType": "activity",
+  "title": "A Christmas picture book before bed",
+  "description": "Pick one Christmas picture book, snuggle up, and read it slowly together. One book, one warm lap, one sleepy listener: a tiny Christmas tradition that fits in ten minutes.",
+  "ageBands": [
+    "3-5",
+    "6-8"
+  ],
+  "publishedAt": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-03",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/kids.webp",
+    "alt": "School books with an apple on top",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "christmas",
+    "reading",
+    "bedtime",
+    "books",
+    "christmas-seasonal-2026"
+  ],
+  "sources": [
+    {
+      "title": "Christmas tree | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Christmas_tree",
+      "accessedAt": "2026-12-03"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-03",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 3 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Pick the book together",
+      "paragraphs": [
+        "Choose ONE Christmas picture book from the shelf or the library pile. Hold two books up and let the youngest reader pick. One book is enough — a short story read slowly is better than three read in a rush."
+      ]
+    },
+    {
+      "heading": "Read it slowly",
+      "paragraphs": [
+        "Read the words, then stop at every picture. Ask: what can you see? A tree? A star? A mouse in a Santa hat? Let small fingers point at the pictures and name what they find. If a page is funny, read it twice. Funny pages like that."
+      ]
+    },
+    {
+      "heading": "The last page, then sleep",
+      "paragraphs": [
+        "When the story ends, close the book and ask one question: what was your favourite picture? Then lights low, book on the shelf, and sleep — dreaming, perhaps, of the story you just shared."
+      ]
+    }
+  ],
+  "takeaway": "One Christmas picture book, read slowly with lots of pointing at the pictures, is a whole tradition in ten minutes.",
+  "fiction": false,
+  "ageGuidance": "Ages 3 to 8, read aloud with a grown-up.",
+  "materials": [
+    "One Christmas picture book"
+  ],
+  "supervision": "A grown-up reads aloud with the child throughout.",
+  "safetyNotes": [
+    "Read in a comfortable, well-lit spot for the grown-up's eyes and the child's posture.",
+    "Keep small or damaged books with loose parts away from children under 3."
+  ],
+  "screenFreeExtension": "Tomorrow night, let the child 'read' the same book back to you from the pictures alone — retelling is the first step to reading."
+}

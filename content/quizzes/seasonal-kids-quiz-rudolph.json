@@ -1,0 +1,51 @@
+{
+  "id": "kids-quiz-seasonal-2026-12-03-rudolph-nose",
+  "scheduledDate": "2031-04-06",
+  "brand": "kids",
+  "prompt": "In a famous Christmas story and song, one young reindeer has a very shiny nose that lights the way on a foggy night. What colour is Rudolph's famous nose?",
+  "options": [
+    {
+      "id": "a",
+      "text": "Blue"
+    },
+    {
+      "id": "b",
+      "text": "Green"
+    },
+    {
+      "id": "c",
+      "text": "Red"
+    },
+    {
+      "id": "d",
+      "text": "Purple"
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": "Rudolph's nose is red — bright, shiny red, like a little lamp. Rudolph first appeared in a story booklet written by Robert L. May in 1939, and the famous song about him came ten years later, in 1949.",
+  "difficulty": "easy",
+  "ageBands": [
+    "3-5",
+    "6-8"
+  ],
+  "sources": [
+    {
+      "title": "Rudolph the Red-Nosed Reindeer | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Rudolph_the_Red-Nosed_Reindeer",
+      "accessedAt": "2026-12-03"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-03",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "ageGuidance": "Ages 3 to 8, answering with a grown-up.",
+  "materials": [
+    "No materials needed"
+  ],
+  "supervision": "A grown-up reads the question and the answers aloud with the child.",
+  "safetyNotes": [
+    "No safety concerns — this is a read-aloud Christmas quiz."
+  ],
+  "screenFreeExtension": "Draw Rudolph together: a brown reindeer, two antlers, and the reddest, shiniest nose your crayons can make."
+}

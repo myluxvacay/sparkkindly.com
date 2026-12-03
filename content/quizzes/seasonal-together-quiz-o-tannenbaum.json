@@ -1,0 +1,43 @@
+{
+  "id": "together-quiz-seasonal-2026-12-03-o-tannenbaum",
+  "scheduledDate": "2031-04-05",
+  "brand": "together",
+  "prompt": "One of the oldest Christmas-tree carols praises the faithful fir tree — 'O Tannenbaum', sung in English as 'O Christmas Tree'. The carol comes from which country?",
+  "options": [
+    {
+      "id": "a",
+      "text": "France"
+    },
+    {
+      "id": "b",
+      "text": "Germany"
+    },
+    {
+      "id": "c",
+      "text": "Canada"
+    },
+    {
+      "id": "d",
+      "text": "Japan"
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": " 'O Tannenbaum' is a German carol. Its best-known words were written in 1824 by Ernst Anschütz, a teacher in Leipzig, praising the fir tree for staying green and faithful through winter — the same evergreen promise behind the Christmas tree itself.",
+  "difficulty": "medium",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "sources": [
+    {
+      "title": "O Tannenbaum | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/O_Tannenbaum",
+      "accessedAt": "2026-12-03"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-03",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

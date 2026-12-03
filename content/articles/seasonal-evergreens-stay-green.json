@@ -1,0 +1,73 @@
+{
+  "id": "discover-seasonal-2026-12-03-evergreens",
+  "slug": "evergreens-the-trees-that-stay-green-all-winter",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "Evergreens: the trees that stay green all winter",
+  "description": "Follow a forest path in December and one kind of tree is still green. Why evergreens keep their needles, and how they became the Christmas tree.",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-03",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/focus.webp",
+    "alt": "A sunlit path winding through a forest",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "christmas",
+    "evergreen",
+    "trees",
+    "winter",
+    "christmas-seasonal-2026"
+  ],
+  "sources": [
+    {
+      "title": "Christmas tree | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Christmas_tree",
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "title": "Conifer | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Conifer",
+      "accessedAt": "2026-12-03"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-03",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 3 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Green when everything else is bare",
+      "paragraphs": [
+        "Walk a winter forest path and most trees stand bare — but pines, firs and spruces are still deep green. These are the evergreens: conifer trees that keep their leaves, which are thin needles, through the whole year instead of dropping them all in autumn.",
+        "That is exactly why an evergreen became the Christmas tree. In the middle of winter, a tree that stays green looks like a promise that spring will come back."
+      ]
+    },
+    {
+      "heading": "How needles survive the cold",
+      "paragraphs": [
+        "A needle is a clever winter leaf. It is narrow, so it loses far less water than a wide, flat leaf, and it is wrapped in a thick waxy coating that seals moisture in. The tree also replaces its needles a few at a time, all year round, so it is never left completely bare.",
+        "Evergreens grow slowly and hold on to what they have — a quiet winter strategy, the opposite of the broadleaf trees that drop everything and wait."
+      ]
+    },
+    {
+      "heading": "Try it: an evergreen walk",
+      "paragraphs": [
+        "On your next walk, find three different evergreens and compare their needles: short and prickly, long and soft, or flat and friendly. Fir needles are usually the softest — gardeners sometimes call the fir the 'friendly tree' because its needles do not prick."
+      ]
+    }
+  ],
+  "takeaway": "Evergreens stay green because their narrow, waxy needles lose very little water — and that winter green is why one of them stands in our homes at Christmas.",
+  "fiction": false
+}

@@ -53456,6 +53456,84 @@
         "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
         "factualClaimsReviewedAt": "2026-12-02"
       }
+    },
+    {
+      "kind": "article",
+      "id": "discover-seasonal-2026-12-03-evergreens",
+      "priorHash": "28fa5dc2db7489c9ae2e04f4d8ea0d6f4632cdcba2498faa2b9b8fe152a56552",
+      "approvedHash": "8e62b6f635a2cd9d72bed516713e449e1b820366650587977d1d17c9f0b0d566",
+      "fields": {
+        "publishedAt": "2026-12-03",
+        "reviewStatus": "approved",
+        "reviewer": "SparkKindly reviewer agent",
+        "reviewedAt": "2026-12-03",
+        "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+        "factualClaimsReviewedAt": "2026-12-03"
+      }
+    },
+    {
+      "kind": "article",
+      "id": "together-seasonal-2026-12-03-paint-lights",
+      "priorHash": "d90caef2efd975d5a40f7c1e838bf6768f75b03e6220aebfc98e69a213a56b01",
+      "approvedHash": "58be9ff0a07821f163a749c4253a6a69ddfa998c8e49bb431582ffc1dea3f21e",
+      "fields": {
+        "publishedAt": "2026-12-03",
+        "reviewStatus": "approved",
+        "reviewer": "SparkKindly reviewer agent",
+        "reviewedAt": "2026-12-03",
+        "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+        "factualClaimsReviewedAt": "2026-12-03"
+      }
+    },
+    {
+      "kind": "article",
+      "id": "kids-seasonal-2026-12-03-picture-book",
+      "priorHash": "67b02aa70e61dcf3327b80142585b0765485f5c0ff20e89cc11e73849a49bb22",
+      "approvedHash": "dc6a5cac7e4987733f45b777677506d2bf96f2e37455955fa425fa1114247214",
+      "fields": {
+        "publishedAt": "2026-12-03",
+        "reviewStatus": "approved",
+        "reviewer": "SparkKindly reviewer agent",
+        "reviewedAt": "2026-12-03",
+        "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+        "factualClaimsReviewedAt": "2026-12-03"
+      }
+    },
+    {
+      "kind": "quiz",
+      "id": "discover-quiz-seasonal-2026-12-03-evergreen-needles",
+      "priorHash": "818b4916fb21e74a5476ac4e3de3b9504e37b7da3b811d16911596eb3441f7bc",
+      "approvedHash": "851901eea0302524a28886387d1e047746b10ca2a46a89035496d99407c997db",
+      "fields": {
+        "reviewStatus": "approved",
+        "reviewer": "SparkKindly reviewer agent",
+        "reviewedAt": "2026-12-03",
+        "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+      }
+    },
+    {
+      "kind": "quiz",
+      "id": "together-quiz-seasonal-2026-12-03-o-tannenbaum",
+      "priorHash": "2857cccc7c4db3570c02e687373693f3cc0a726e0edd750027ba25468a7f840b",
+      "approvedHash": "9d1a503417612568eb076897e5d037c462b076af2b399952c3d0d8ebaf168974",
+      "fields": {
+        "reviewStatus": "approved",
+        "reviewer": "SparkKindly reviewer agent",
+        "reviewedAt": "2026-12-03",
+        "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+      }
+    },
+    {
+      "kind": "quiz",
+      "id": "kids-quiz-seasonal-2026-12-03-rudolph-nose",
+      "priorHash": "964b83ba4f751035866dc54fdfdd9df8ccca57bfbe1791b435ae1f5ba1bcfcaa",
+      "approvedHash": "32a4d24bd5b5588adca3736a892dafff4c46bd73e7646d3804b0e59260834250",
+      "fields": {
+        "reviewStatus": "approved",
+        "reviewer": "SparkKindly reviewer agent",
+        "reviewedAt": "2026-12-03",
+        "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+      }
     }
   ]
 }

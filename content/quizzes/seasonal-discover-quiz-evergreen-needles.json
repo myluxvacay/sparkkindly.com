@@ -1,0 +1,43 @@
+{
+  "id": "discover-quiz-seasonal-2026-12-03-evergreen-needles",
+  "scheduledDate": "2031-04-04",
+  "brand": "discover",
+  "prompt": "Evergreen trees keep their needle leaves all winter while most other trees go bare. What is the main way a needle shape helps a tree survive the cold, dry winter?",
+  "options": [
+    {
+      "id": "a",
+      "text": "Needles catch more snow for the tree to drink"
+    },
+    {
+      "id": "b",
+      "text": "A narrow needle with a waxy coating loses very little water"
+    },
+    {
+      "id": "c",
+      "text": "Needles fall off and grow back every single week"
+    },
+    {
+      "id": "d",
+      "text": "Needles make the tree's own heat like a radiator"
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": "A needle is narrow and wrapped in a thick waxy coating, so the tree loses very little water through it — vital in winter, when roots cannot easily replace water from frozen ground. The tree sheds needles a few at a time, all year, so it is never bare.",
+  "difficulty": "medium",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "sources": [
+    {
+      "title": "Conifer | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Conifer",
+      "accessedAt": "2026-12-03"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-03",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}
