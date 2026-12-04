@@ -1,0 +1,42 @@
+{
+  "id": "save-quiz-save-quiz-make-seventy-five-cents-734",
+  "scheduledDate": "2031-04-19",
+  "brand": "save",
+  "prompt": "Using United States coins, which combination makes exactly 75 cents?",
+  "options": [
+    {
+      "id": "a",
+      "text": "Two quarters and two dimes"
+    },
+    {
+      "id": "b",
+      "text": "Three quarters"
+    },
+    {
+      "id": "c",
+      "text": "Seven dimes"
+    },
+    {
+      "id": "d",
+      "text": "One half-dollar and two dimes"
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": "Three quarters make 75 cents exactly (25 + 25 + 25). Two quarters and two dimes make 70 cents, seven dimes make 70 cents, and a half-dollar plus two dimes makes 70 cents.",
+  "difficulty": "easy",
+  "ageBands": [
+    "6-8",
+    "9-12"
+  ],
+  "sources": [
+    {
+      "title": "Coins of the United States dollar | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Coins_of_the_United_States_dollar",
+      "accessedAt": "2026-12-04"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-04",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

@@ -1,0 +1,69 @@
+{
+  "id": "save-draft-2026-12-04-a-jar-of-sprouts-for-san",
+  "slug": "a-jar-of-sprouts-for-sandwiches-four-days-from-seed-to-lunch",
+  "brand": "save",
+  "contentType": "activity",
+  "title": "A jar of sprouts for sandwiches: four days from seed to lunch",
+  "description": "A spoonful of seeds, a clean jar and four days of rinsing grows a jar of fresh sprouts for sandwiches and salads — one of the cheapest fresh foods there is, grown on a windowsill with no soil and no garden.",
+  "ageBands": [
+    "family"
+  ],
+  "publishedAt": "2026-12-04",
+  "updatedAt": "2026-12-04",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-04",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/plants.webp",
+    "alt": "Young green sprouts growing toward the light",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "sprouting",
+    "food",
+    "growing"
+  ],
+  "sources": [
+    {
+      "title": "Sprouting | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sprouting",
+      "accessedAt": "2026-12-04"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-04",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 4 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Start the jar",
+      "paragraphs": [
+        "Use seeds sold for sprouting (mung beans are the most forgiving). Put a tablespoon in a clean jar, cover with water overnight, then drain and cover the jar's mouth with a piece of clean muslin held by an elastic band.",
+        "Rinse and drain the seeds twice a day, morning and evening, and stand the jar at an angle so water escapes. Sprouts grow in the dark of a cupboard for the first days, then a day on the windowsill greens their tiny leaves."
+      ]
+    },
+    {
+      "heading": "Harvest and eat",
+      "paragraphs": [
+        "By day four or five the jar is full. Rinse the sprouts well, drain them thoroughly, and keep them in the fridge in a sealed box, eating them within a couple of days — a spoonful of seeds has become several sandwiches' worth of crunch.",
+        "Cost it honestly in a notebook: seeds per jar, jars per bag. Home-grown sprouts usually beat shop-bought punnets by a wide margin, and the jar is ready to start again the same evening."
+      ]
+    }
+  ],
+  "takeaway": "Seeds, a jar, twice-daily rinsing, four days: fresh sandwich sprouts for pennies, and a windowsill harvest that restarts the same evening.",
+  "fiction": false,
+  "materials": [
+    "Seeds sold for sprouting, such as mung beans",
+    "A clean glass jar",
+    "A piece of clean muslin or fine cloth and an elastic band",
+    "Water for soaking and rinsing"
+  ],
+  "supervision": "A grown-up supervises sprouting, checks hygiene at every rinse, and decides when sprouts are ready and safe to eat.",
+  "safetyNotes": [
+    "Use only seeds sold for sprouting or food use — never garden seeds, which may be treated with chemicals.",
+    "Keep everything scrupulously clean, rinse twice daily, refrigerate the harvest, eat within two days, and discard the batch immediately if it smells sour or looks slimy."
+  ]
+}

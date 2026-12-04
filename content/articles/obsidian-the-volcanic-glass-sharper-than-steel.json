@@ -1,0 +1,59 @@
+{
+  "id": "discover-draft-2026-12-04-obsidian-the-volcanic-gl",
+  "slug": "obsidian-the-volcanic-glass-sharper-than-steel",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "Obsidian: the volcanic glass sharper than steel",
+  "description": "When lava cools so fast its atoms have no time to arrange themselves into crystals, it freezes as glass. That black volcanic glass flakes to an edge finer than a steel scalpel — and ancient peoples traded it across whole continents.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-04",
+  "updatedAt": "2026-12-04",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-04",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/earth.webp",
+    "alt": "A volcano erupting against a dramatic sky",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "volcanoes",
+    "rocks",
+    "glass"
+  ],
+  "sources": [
+    {
+      "title": "Obsidian | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Obsidian",
+      "accessedAt": "2026-12-04"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-04",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 4 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Lava that froze in a hurry",
+      "paragraphs": [
+        "Most rock is crystals grown slowly. Obsidian is the opposite: silica-rich lava, thick as treacle, cooled so quickly that its atoms locked in place at random — a true natural glass, usually jet black, sometimes banded or flecked with white 'snowflakes'.",
+        "Because it is glass, obsidian breaks with smooth, curving fractures, and a fresh flake's edge can taper to a few nanometres — far sharper than surgical steel, which is why a few modern surgeons have experimented with obsidian blades."
+      ]
+    },
+    {
+      "heading": "The stone that travelled",
+      "paragraphs": [
+        "Obsidian only forms at particular volcanoes, and its chemistry fingerprints exactly which one. Archaeologists use that fingerprint to trace blades and arrowheads hundreds of miles from their source — proof of trade networks thousands of years old.",
+        "It is brittle treasure: hard, beautiful and easy to ruin with one bad knock. Next time you see a glossy black pebble in a museum case, you are looking at frozen lava that somebody, long ago, thought worth carrying a very long way."
+      ]
+    }
+  ],
+  "takeaway": "Lava cooled too fast to crystallise becomes obsidian: black glass with an edge finer than steel, traded across the ancient world.",
+  "fiction": false
+}

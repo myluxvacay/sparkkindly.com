@@ -1,0 +1,70 @@
+{
+  "id": "grow-draft-2026-12-04-the-look-behind-walk-not",
+  "slug": "the-look-behind-walk-noticing-what-you-passed",
+  "brand": "grow",
+  "contentType": "activity",
+  "title": "The look-behind walk: noticing what you passed",
+  "description": "Walk a familiar forest path, but stop every fifty steps, turn around, and spend one full minute studying the view behind you. The path you thought you knew is full of things that only face the other way.",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-04",
+  "updatedAt": "2026-12-04",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-04",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/focus.webp",
+    "alt": "A sunlit forest path through tall trees",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "walking",
+    "attention",
+    "nature"
+  ],
+  "sources": [
+    {
+      "title": "Hiking | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hiking",
+      "accessedAt": "2026-12-04"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-04",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 4 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Walk it in two directions at once",
+      "paragraphs": [
+        "Choose a short, safe, familiar path. Walk normally, counting fifty steps, then stop and turn: one silent minute looking back along the way you came. Notice what was invisible facing forward — signs, nests, carvings, the shape of the path itself.",
+        "The trick works because a path is designed to be read in one direction. Landmarks, views and even the light are arranged for the walker going the usual way; turning round reveals a second path hiding inside the first."
+      ]
+    },
+    {
+      "heading": "Keep a two-way notebook",
+      "paragraphs": [
+        "At each stop, jot or draw one thing you had never noticed before. By the end of a short walk most people have a page of discoveries from a route they believed they knew completely.",
+        "Try the same discipline indoors or on a street you use daily. Attention, not novelty, was the missing ingredient — and attention is trainable, fifty steps at a time."
+      ]
+    }
+  ],
+  "takeaway": "Fifty steps, turn, one minute looking back: a familiar path holds a second, hidden path that only faces the other way.",
+  "fiction": false,
+  "materials": [
+    "A short, familiar, safe walking path",
+    "A notebook and pencil",
+    "Comfortable shoes and weather-appropriate clothing"
+  ],
+  "supervision": "A grown-up chooses the route, walks with younger children, and supervises all stops and turning points.",
+  "safetyNotes": [
+    "Stay on the path and stop only where there is room to stand safely off the walking line.",
+    "Carry water, watch the weather, and turn back in good time — the activity ends when anyone is tired or cold."
+  ]
+}

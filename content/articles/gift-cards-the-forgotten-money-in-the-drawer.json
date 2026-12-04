@@ -1,0 +1,58 @@
+{
+  "id": "save-draft-2026-12-04-gift-cards-the-forgotten",
+  "slug": "gift-cards-the-forgotten-money-in-the-drawer",
+  "brand": "save",
+  "contentType": "article",
+  "title": "Gift cards: the forgotten money in the drawer",
+  "description": "Somewhere in most homes sits a wallet of other people's money: gift cards with small balances, half-forgotten. Gathered, checked and spent deliberately, they are a real — if modest — windfall hiding in plain sight.",
+  "ageBands": [
+    "family"
+  ],
+  "publishedAt": "2026-12-04",
+  "updatedAt": "2026-12-04",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-04",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/money.webp",
+    "alt": "A pink piggy bank for saving coins",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "gift cards",
+    "money",
+    "household"
+  ],
+  "sources": [
+    {
+      "title": "Gift card | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Gift_card",
+      "accessedAt": "2026-12-04"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-04",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 4 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Do the drawer audit",
+      "paragraphs": [
+        "Collect every gift card in the house into one envelope. Check each balance — most issuers print a website or phone number on the back — and write the amount and any expiry date on the card itself with a marker.",
+        "Add them up honestly. The total is usually a surprise: five forgotten cards at small balances can be a week's groceries, a birthday present bought without touching the bank account, or a treat that costs nothing new."
+      ]
+    },
+    {
+      "heading": "Spend them on purpose",
+      "paragraphs": [
+        "Assign each card a job before it goes back in a drawer: this one is next month's birthday gift, this one is the household's book money. Cards with a plan get spent; cards without one quietly expire.",
+        "Keep the envelope where money decisions happen, and re-audit twice a year. If a card truly will never be used, giving it away while it still holds value beats letting it fade to zero — forgotten money helps nobody in a drawer."
+      ]
+    }
+  ],
+  "takeaway": "Gather every gift card, write balances on the cards, give each a job: forgotten drawer money becomes a small, deliberate windfall.",
+  "fiction": false
+}

@@ -1,0 +1,71 @@
+{
+  "id": "kids-draft-2026-12-04-pack-your-school-bag-the",
+  "slug": "pack-your-school-bag-the-night-before",
+  "brand": "kids",
+  "contentType": "activity",
+  "title": "Pack your school bag the night before: a five-minute evening game",
+  "description": "Mornings are rushy. Evenings are calm. Pack your school bag after dinner, check five things off your list, and tomorrow morning you can just pick it up and go.",
+  "ageBands": [
+    "3-5",
+    "6-8"
+  ],
+  "publishedAt": "2026-12-04",
+  "updatedAt": "2026-12-04",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-04",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/kids.webp",
+    "alt": "School books with an apple on a desk",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "school",
+    "routines",
+    "getting ready"
+  ],
+  "sources": [
+    {
+      "title": "Backpack | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Backpack",
+      "accessedAt": "2026-12-04"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-04",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 4 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Make your five-things list",
+      "paragraphs": [
+        "With a grown-up, draw a list of the five things that must be in your bag every day — books, lunch note, water bottle, and two more that are yours. Draw pictures next to the words so you can read the list all by yourself.",
+        "After dinner, lay the five things in a row, say each name out loud, and pack them one by one. Tick the picture on your list each time. A tick for every thing means the bag is ready."
+      ]
+    },
+    {
+      "heading": "The morning surprise",
+      "paragraphs": [
+        "In the morning, do not unpack anything. Just pick up your bag and go — see how much calmer the morning feels when yesterday-you did the work.",
+        "If something is missing one day, do not worry: add its picture to the list together. Lists are allowed to grow. Grown-ups use them too, for exactly the same reason."
+      ]
+    }
+  ],
+  "takeaway": "Five things, five ticks, one calm morning: pack the bag after dinner and let yesterday-you help tomorrow-you.",
+  "fiction": false,
+  "ageGuidance": "Ages 3 to 8 with a grown-up; younger children point and name while the grown-up checks the list.",
+  "materials": [
+    "A school bag",
+    "Paper and crayons for the five-things picture list",
+    "The child's usual school items"
+  ],
+  "supervision": "A grown-up makes the list with the child, supervises packing, and checks the bag before school.",
+  "safetyNotes": [
+    "Keep the bag light enough for the child to carry comfortably; heavy or awkward items are carried by a grown-up.",
+    "Nothing sharp, breakable or unsuitable for school goes in the bag; a grown-up has the final check."
+  ],
+  "screenFreeExtension": "Draw tomorrow's weather on the list — a sun, a cloud or a raindrop — and choose one thing to wear to match it."
+}

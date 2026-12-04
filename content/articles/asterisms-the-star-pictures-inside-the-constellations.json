@@ -1,0 +1,59 @@
+{
+  "id": "discover-draft-2026-12-04-asterisms-the-star-pictu",
+  "slug": "asterisms-the-star-pictures-inside-the-constellations",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "Asterisms: the star pictures inside the constellations",
+  "description": "The Big Dipper is not a constellation. It is an asterism — a famous pattern of stars that lives inside a bigger, fainter constellation, Ursa Major. The sky's best-known shapes are often these unofficial pictures within the official ones.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-04",
+  "updatedAt": "2026-12-04",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-04",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/space.webp",
+    "alt": "Starry mountains under a night sky full of stars",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "stars",
+    "constellations",
+    "night sky"
+  ],
+  "sources": [
+    {
+      "title": "Asterism (astronomy) | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Asterism_(astronomy)",
+      "accessedAt": "2026-12-04"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-04",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 4 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Official maps, unofficial drawings",
+      "paragraphs": [
+        "The sky is officially divided into 88 constellations — regions with borders, like countries. But the patterns people actually recognise are often smaller, brighter groupings inside one constellation, or even straddling several: those are asterisms.",
+        "The Big Dipper (or Plough) is the seven bright stars of the Great Bear's back and tail. The Teapot sits inside Sagittarius, and the Summer Triangle is bolder still: three stars from three different constellations forming one huge signpost."
+      ]
+    },
+    {
+      "heading": "Why asterisms are the useful ones",
+      "paragraphs": [
+        "Constellation figures are often faint and hard to trace; asterisms are the bright, memorable shapes beginners can genuinely find, and star-hoppers use them as stepping stones to fainter targets.",
+        "On the next clear night, find one asterism first — the Dipper is easiest — and let it point you onward: its handle's curve arcs to the bright star Arcturus. One recognised picture unlocks the next."
+      ]
+    }
+  ],
+  "takeaway": "Constellations are the sky's official regions; asterisms like the Big Dipper are the bright, findable pictures inside them — start with those.",
+  "fiction": false
+}

@@ -1,0 +1,43 @@
+{
+  "id": "play-quiz-play-quiz-knight-jump-734",
+  "scheduledDate": "2031-04-15",
+  "brand": "play",
+  "prompt": "Every chess piece except one must stop when its path is blocked. Which piece is allowed to jump straight over other pieces?",
+  "options": [
+    {
+      "id": "a",
+      "text": "The rook"
+    },
+    {
+      "id": "b",
+      "text": "The bishop"
+    },
+    {
+      "id": "c",
+      "text": "The knight"
+    },
+    {
+      "id": "d",
+      "text": "The queen"
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": "The knight is the only chess piece that jumps: its L-shaped move carries it over any pieces in between, friend or enemy, and only the square it lands on matters. Every other piece is blocked by anything standing in its path.",
+  "difficulty": "easy",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "sources": [
+    {
+      "title": "Knight (chess) | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Knight_(chess)",
+      "accessedAt": "2026-12-04"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-04",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

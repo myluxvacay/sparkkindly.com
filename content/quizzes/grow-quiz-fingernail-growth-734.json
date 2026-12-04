@@ -1,0 +1,42 @@
+{
+  "id": "grow-quiz-grow-quiz-fingernail-growth-734",
+  "scheduledDate": "2031-04-20",
+  "brand": "grow",
+  "prompt": "About how fast do human fingernails grow?",
+  "options": [
+    {
+      "id": "a",
+      "text": "About 3 millimetres a month"
+    },
+    {
+      "id": "b",
+      "text": "About 3 centimetres a month"
+    },
+    {
+      "id": "c",
+      "text": "About 1 millimetre a year"
+    },
+    {
+      "id": "d",
+      "text": "They do not grow after childhood"
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": "Fingernails grow roughly 3 millimetres a month on average — about a tenth of a millimetre a day — and toenails grow more slowly, around 1 millimetre a month. A whole fingernail replaces itself in roughly six months.",
+  "difficulty": "medium",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "sources": [
+    {
+      "title": "Nail (anatomy) | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nail_(anatomy)",
+      "accessedAt": "2026-12-04"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-04",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

@@ -1,0 +1,42 @@
+{
+  "id": "save-quiz-save-quiz-solar-cloudy-day-734",
+  "scheduledDate": "2031-04-18",
+  "brand": "save",
+  "prompt": "It is a bright but cloudy day. What happens to a home's solar panels?",
+  "options": [
+    {
+      "id": "a",
+      "text": "They switch off completely until the sky is clear"
+    },
+    {
+      "id": "b",
+      "text": "They keep generating, but less than in direct sunshine"
+    },
+    {
+      "id": "c",
+      "text": "They generate more, because clouds cool them"
+    },
+    {
+      "id": "d",
+      "text": "They only charge the battery, not the house"
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": "Solar panels work from daylight, not only direct sun: on a cloudy day they typically produce a reduced share of their clear-sky output — often quoted around 10–25 percent depending on cloud thickness — rather than stopping altogether.",
+  "difficulty": "easy",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "sources": [
+    {
+      "title": "Solar performance and efficiency | U.S. Department of Energy",
+      "url": "https://www.energy.gov/eere/solar/solar-performance-and-efficiency",
+      "accessedAt": "2026-12-04"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-04",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

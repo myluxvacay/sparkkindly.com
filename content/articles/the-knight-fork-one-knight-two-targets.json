@@ -1,0 +1,59 @@
+{
+  "id": "play-draft-2026-12-04-the-knight-fork-one-knig",
+  "slug": "the-knight-fork-one-knight-two-targets",
+  "brand": "play",
+  "contentType": "article",
+  "title": "The knight fork: one knight, two targets",
+  "description": "The fork is the knight's favourite trick: one jump lands it attacking two enemy pieces at once, and the opponent can only save one of them. Here is how to spot forks before they happen — to you.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-04",
+  "updatedAt": "2026-12-04",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-04",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/games.webp",
+    "alt": "Wooden chess pieces arranged on a chessboard",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "chess",
+    "knights",
+    "tactics"
+  ],
+  "sources": [
+    {
+      "title": "Fork (chess) | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Fork_(chess)",
+      "accessedAt": "2026-12-04"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-04",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 4 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Why the knight forks so well",
+      "paragraphs": [
+        "A knight attacks in an L-shape and jumps over everything in its way, so it can threaten two pieces that are not defending each other — a queen and a rook, say, standing a knight's-move apart. Because the knight attacks both at once, the defender must move one, and the other falls.",
+        "Forks work best against valuable, slow-moving targets: kings, queens and rooks. A fork that also gives check is doubly cruel, because the king must move first, and the other attacked piece is lost while he escapes."
+      ]
+    },
+    {
+      "heading": "Spotting the fork square",
+      "paragraphs": [
+        "Work backwards: find the square a knight would need to land on to attack two enemy pieces at once, then ask how many moves your knight needs to reach it. Beginners miss forks because they watch where pieces are, not where a knight could be in two moves.",
+        "Defending is the same skill reversed. When an enemy knight comes near your king and queen, check every square it could jump to next — if one of them attacks both, move a piece, block the square, or chase the knight away before it lands."
+      ]
+    }
+  ],
+  "takeaway": "One knight, two targets, only one rescue available: learn to see the fork square two moves early and the trick stops being a surprise.",
+  "fiction": false
+}

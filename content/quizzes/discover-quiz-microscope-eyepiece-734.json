@@ -1,0 +1,42 @@
+{
+  "id": "discover-quiz-discover-quiz-microscope-eyepiece-734",
+  "scheduledDate": "2031-04-16",
+  "brand": "discover",
+  "prompt": "On a typical school microscope, which part do you actually look through to see the magnified image?",
+  "options": [
+    {
+      "id": "a",
+      "text": "The stage"
+    },
+    {
+      "id": "b",
+      "text": "The eyepiece lens at the top"
+    },
+    {
+      "id": "c",
+      "text": "The mirror or light at the base"
+    },
+    {
+      "id": "d",
+      "text": "The focusing knob"
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": "You look through the eyepiece (ocular lens) at the top of the tube. It magnifies the image formed by the objective lens above the slide — the two lenses multiply together, so a 10x eyepiece with a 40x objective gives 400x magnification.",
+  "difficulty": "easy",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "sources": [
+    {
+      "title": "Microscope | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Microscope",
+      "accessedAt": "2026-12-04"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-04",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

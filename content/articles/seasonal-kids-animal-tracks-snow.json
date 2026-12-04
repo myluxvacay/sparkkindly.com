@@ -1,0 +1,79 @@
+{
+  "id": "kids-seasonal-2026-12-04-animal-tracks",
+  "slug": "who-walked-here-animal-tracks-in-the-snow",
+  "brand": "kids",
+  "contentType": "activity",
+  "title": "Who walked here? Animal tracks in the snow",
+  "description": "Fresh snow is like a storybook page. Animals write their stories on it with their feet. Put on your boots and read the snow: who walked here last night?",
+  "ageBands": [
+    "3-5",
+    "6-8"
+  ],
+  "publishedAt": "2026-12-04",
+  "updatedAt": "2026-12-04",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-04",
+  "hero": {
+    "src": "/images/animals.webp",
+    "alt": "A red fox standing in deep snow, looking at the camera",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "christmas",
+    "winter",
+    "animals",
+    "snow",
+    "tracks",
+    "christmas-seasonal-2026"
+  ],
+  "sources": [
+    {
+      "title": "Animal track | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Animal_track",
+      "accessedAt": "2026-12-04"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-04",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 4 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Snow keeps secrets — then tells them",
+      "paragraphs": [
+        "When snow falls in the night, it makes a clean, white page. Every animal that walks across it leaves footprints behind. In the morning, you can read the page like a detective. A track is a footprint an animal leaves in snow, mud or sand — and each animal writes in its own way."
+      ]
+    },
+    {
+      "heading": "Read the tracks",
+      "paragraphs": [
+        "Tiny dots in a line might be a mouse. Three toes pointing forward could be a bird. Big paw prints with toe marks might be a dog — or, if you are very lucky, a fox, like the one in our picture, stepping carefully through deep snow. Follow the tracks with your eyes. Where do they go? To a tree? Under a bush? That is the animal's story.",
+        "Draw your favourite track in a notebook when you get home. Write one sentence: who do you think walked here?"
+      ]
+    },
+    {
+      "heading": "Be a kind detective",
+      "paragraphs": [
+        "Good detectives only look — they do not chase. If you see a real animal, watch quietly from far away and let it walk its own way. The snow will keep its story safe until the sun melts the page."
+      ]
+    }
+  ],
+  "takeaway": "Fresh snow is a storybook page: look for footprints, guess who walked there, and draw your favourite track when you get home.",
+  "fiction": false,
+  "ageGuidance": "Ages 3 to 8, walking outdoors with a grown-up at all times.",
+  "materials": [
+    "Warm boots, coat, hat and gloves",
+    "A notebook and pencil for drawing tracks"
+  ],
+  "supervision": "A grown-up walks with the child throughout and chooses a safe route away from roads and ice-covered water.",
+  "safetyNotes": [
+    "Dress warmly and stop if fingers or toes feel very cold.",
+    "Stay off frozen ponds, lakes and streams — ice is never safe to walk on.",
+    "Watch wild animals quietly from a distance; never chase or feed them."
+  ],
+  "screenFreeExtension": "Make pretend tracks indoors: press a toy animal's feet (or your own fingers) into a tray of flour and guess each other's tracks.",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

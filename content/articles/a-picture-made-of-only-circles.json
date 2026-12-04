@@ -1,0 +1,71 @@
+{
+  "id": "kids-draft-2026-12-04-a-picture-made-of-only-c",
+  "slug": "a-picture-made-of-only-circles",
+  "brand": "kids",
+  "contentType": "activity",
+  "title": "A picture made of only circles",
+  "description": "Today your pencil may draw only circles — big ones, small ones, circles inside circles. A sun is a circle. A cat's face is a circle. How much of the world can you build without a single straight line?",
+  "ageBands": [
+    "3-5",
+    "6-8"
+  ],
+  "publishedAt": "2026-12-04",
+  "updatedAt": "2026-12-04",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-04",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/art.webp",
+    "alt": "Art materials and colourful artwork",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "drawing",
+    "circles",
+    "art"
+  ],
+  "sources": [
+    {
+      "title": "Circle | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Circle",
+      "accessedAt": "2026-12-04"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-04",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 4 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Circles everywhere",
+      "paragraphs": [
+        "Start with the easiest circles: a sun, a ball, a plate, a face. Use a cup or a coin to trace round if your hand is wobbly — tracing is not cheating, it is how artists have always made perfect circles.",
+        "Now try harder things. A flower is a circle with circles around it. A snowman is three circles standing in a line. A bicycle is two circles with — oh no, the frame needs straight lines! Draw the wheels and invent the rest with curves."
+      ]
+    },
+    {
+      "heading": "The circle gallery",
+      "paragraphs": [
+        "Fill the whole page. Colour each circle a different colour, or make a picture where every circle is the same colour family — all blues, like the sea and the sky.",
+        "Hold your picture up and let a grown-up guess everything you drew. Every guess they get right is a circle that did its job."
+      ]
+    }
+  ],
+  "takeaway": "Only circles allowed: suns, faces, flowers and snowmen — a whole page of the world built from one round shape.",
+  "fiction": false,
+  "ageGuidance": "Ages 3 to 8 with a grown-up nearby; younger children may trace round cups and lids.",
+  "materials": [
+    "Paper",
+    "Crayons, pencils or washable markers",
+    "A cup, lid or coin to trace round (optional)"
+  ],
+  "supervision": "A grown-up supervises drawing, offers tracing objects, and displays the finished picture.",
+  "safetyNotes": [
+    "Use washable, non-toxic art materials; keep caps and small tracing objects away from very young children.",
+    "Draw at a table on a protected surface, and wash hands after using markers or paints."
+  ],
+  "screenFreeExtension": "Go on a circle hunt around your home and count how many circles you can find in one room."
+}

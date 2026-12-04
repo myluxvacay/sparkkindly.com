@@ -1,0 +1,67 @@
+{
+  "id": "together-draft-2026-12-04-family-show-and-tell-one",
+  "slug": "family-show-and-tell-one-object-one-story",
+  "brand": "together",
+  "contentType": "activity",
+  "title": "Family show-and-tell: one object, one story",
+  "description": "Everyone — grown-ups included — brings one ordinary object from around the home and tells the story only they know about it. A chipped mug, a ticket stub, a stone from a beach: the object is small, the story never is.",
+  "ageBands": [
+    "family"
+  ],
+  "publishedAt": "2026-12-04",
+  "updatedAt": "2026-12-04",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-04",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/together.webp",
+    "alt": "Friends with hands joined together in a show of togetherness",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "storytelling",
+    "family",
+    "objects"
+  ],
+  "sources": [
+    {
+      "title": "Show and tell | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Show_and_tell",
+      "accessedAt": "2026-12-04"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-04",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 4 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Set the one rule that matters",
+      "paragraphs": [
+        "Each person gets three uninterrupted minutes: hold the object, tell where it came from, and what it would say about your life if it could talk. Listeners may only ask questions afterwards — no correcting the story, no topping it.",
+        "Grown-ups must go too, and must choose honestly: not the impressive object, the true one. Children learn more about a parent from one chipped mug's story than from a year of small talk."
+      ]
+    },
+    {
+      "heading": "Keep the shelf going",
+      "paragraphs": [
+        "Afterwards, line the objects up together for a day — a one-evening museum of your household — and let the youngest person arrange them and invent the museum's name.",
+        "Repeat monthly with a theme if it lands well: an object from before you were ten, an object that was a gift, an object you would rescue first. The collection of stories grows even though the objects go back to their drawers."
+      ]
+    }
+  ],
+  "takeaway": "One object, three uninterrupted minutes, questions only afterwards: a household museum that teaches everyone stories they somehow never heard.",
+  "fiction": false,
+  "materials": [
+    "One ordinary object per person",
+    "A timer for the three-minute turns"
+  ],
+  "supervision": "A grown-up hosts, keeps turns timed and uninterrupted, and joins in with an object of their own.",
+  "safetyNotes": [
+    "Choose objects that are safe and clean to handle and pass around; nothing sharp, fragile or precious.",
+    "Anyone may pass on a question about their object — stories are offered, never extracted."
+  ]
+}

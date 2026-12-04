@@ -1,0 +1,70 @@
+{
+  "id": "play-draft-2026-12-04-time-your-obstacle-cours",
+  "slug": "time-your-obstacle-course-a-personal-best-diary",
+  "brand": "play",
+  "contentType": "activity",
+  "title": "Time your obstacle course: a personal-best diary",
+  "description": "The cones and hoops are already in the garden — the new game is the stopwatch. Time one clean run, write it down, and spend the afternoon racing nobody but your earlier self.",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-04",
+  "updatedAt": "2026-12-04",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-04",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/obstacle.webp",
+    "alt": "A backyard obstacle course with cones and hoops",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "obstacle course",
+    "timing",
+    "personal best"
+  ],
+  "sources": [
+    {
+      "title": "Obstacle course racing | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Obstacle_course_racing",
+      "accessedAt": "2026-12-04"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-04",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 4 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Set a course that can stay identical",
+      "paragraphs": [
+        "Lay out one fixed course — weave the cones, jump the hoops, crawl under a bench, balance along a line — and mark every station so the course can be rebuilt exactly. A personal best only means something if next week's course is the same course.",
+        "Run it once slowly to learn it, then time a full run with a phone stopwatch or a kitchen timer. Write the time in a notebook diary with the date: that number is the champion to beat, and it belongs to you."
+      ]
+    },
+    {
+      "heading": "Beat the diary, not a person",
+      "paragraphs": [
+        "Change one thing per attempt: a quicker turn at the cones, fewer steps between hoops. Rest between runs — tired legs make sloppy, slower runs, and three good attempts beat ten exhausted ones.",
+        "End by redesigning one station to be harder and timing the new course fresh. The diary now holds two records, and improving at your own game, at your own pace, is the whole sport."
+      ]
+    }
+  ],
+  "takeaway": "Same course, honest times, a diary that proves you are faster than last week: the only opponent is your earlier self.",
+  "fiction": false,
+  "materials": [
+    "Cones, hoops or markers for a fixed course",
+    "A stopwatch or phone timer",
+    "A notebook and pencil for the personal-best diary"
+  ],
+  "supervision": "A grown-up supervises the course, checks stations are stable, and times runs for younger children.",
+  "safetyNotes": [
+    "Clear the course area of stones, tools and trip hazards before timing any run.",
+    "No racing head-to-head on the same course at the same time; one runner at a time, and stop immediately if anything hurts."
+  ]
+}

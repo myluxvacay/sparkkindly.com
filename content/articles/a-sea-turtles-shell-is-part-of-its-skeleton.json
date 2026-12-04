@@ -1,0 +1,60 @@
+{
+  "id": "discover-draft-2026-12-04-a-sea-turtles-shell-is-p",
+  "slug": "a-sea-turtles-shell-is-part-of-its-skeleton",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "A sea turtle's shell is part of its skeleton",
+  "description": "A turtle cannot climb out of its shell, whatever the cartoons say. The shell is bone — ribs and backbone fused to plates — covered in scales, and the turtle's shoulder bones sit inside its ribcage, an arrangement no other backboned animal has.",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-04",
+  "updatedAt": "2026-12-04",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-04",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/oceans.webp",
+    "alt": "A sea turtle swimming underwater",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "sea turtles",
+    "skeletons",
+    "oceans"
+  ],
+  "sources": [
+    {
+      "title": "Turtle shell | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Turtle_shell",
+      "accessedAt": "2026-12-04"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-04",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 4 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Bone you can see from outside",
+      "paragraphs": [
+        "The domed top shell, the carapace, is built from around fifty bones, including the turtle's ribs and vertebrae, fused together and covered by scutes — the patterned scales you actually see. The flat underside, the plastron, is fused bone too.",
+        "That is why a shell is alive: it has blood vessels and nerves, it grows with the turtle, and damage to it hurts and can heal, slowly, like any broken bone. A sea turtle's flatter, lighter shell trades some protection for speed in the water."
+      ]
+    },
+    {
+      "heading": "Shoulders in a strange place",
+      "paragraphs": [
+        "In every other land vertebrate the shoulder blades sit outside the ribcage. Turtles reversed it: their shoulders are inside the ribs, beneath the shell — the only body plan of its kind among backboned animals.",
+        "So the shell is not a house the turtle carries. It is the turtle, as much as your ribs are you — armour, skeleton and skin in a single piece of engineering."
+      ]
+    }
+  ],
+  "takeaway": "Ribs, backbone and fifty fused bones under patterned scales: a sea turtle's shell is its skeleton worn on the outside, not a home it can leave.",
+  "fiction": false
+}

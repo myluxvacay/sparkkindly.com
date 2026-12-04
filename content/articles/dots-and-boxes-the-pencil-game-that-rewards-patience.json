@@ -1,0 +1,59 @@
+{
+  "id": "play-draft-2026-12-04-dots-and-boxes-the-penci",
+  "slug": "dots-and-boxes-the-pencil-game-that-rewards-patience",
+  "brand": "play",
+  "contentType": "article",
+  "title": "Dots and boxes: the pencil game that rewards patience",
+  "description": "Draw a grid of dots, take turns joining two with a line, and claim any box you complete. It looks like a doodle and plays like chess: the whole game turns on one act of generosity you must refuse to make.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-04",
+  "updatedAt": "2026-12-04",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-04",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/play.webp",
+    "alt": "A child writing in a notebook",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "pencil games",
+    "strategy",
+    "notebooks"
+  ],
+  "sources": [
+    {
+      "title": "Dots and boxes | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Dots_and_boxes",
+      "accessedAt": "2026-12-04"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-04",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 4 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Simple rules, deep water",
+      "paragraphs": [
+        "Players alternate drawing one side of a box between neighbouring dots. Complete a box's fourth side and it is yours — mark it with your initial — and you must take another turn. Most boxes in a shared grid is the win.",
+        "Early on, the board fills with boxes missing one or two sides, and nobody can claim anything. The danger moment arrives when someone is forced to draw a third side: the opponent then harvests that whole chain of boxes in one long turn."
+      ]
+    },
+    {
+      "heading": "The double-dealing endgame",
+      "paragraphs": [
+        "Experienced players count the final chain before it opens. The player who gives away the last chain can sometimes keep a few boxes back — offering two or four boxes so the opponent must hand the rest back. It is called control, and it turns a children's doodle into real strategy.",
+        "Start on a small 3-by-3 dot grid, play twice, then try a bigger grid and watch how long you can refuse to draw a third side. Patience, not speed, is the skill this game trains."
+      ]
+    }
+  ],
+  "takeaway": "Join dots, claim boxes, and above all refuse to draw the third side: dots and boxes is a masterclass in patience played on one notebook page.",
+  "fiction": false
+}

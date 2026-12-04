@@ -1,0 +1,59 @@
+{
+  "id": "grow-draft-2026-12-04-your-skeleton-quietly-re",
+  "slug": "your-skeleton-quietly-renews-itself",
+  "brand": "grow",
+  "contentType": "article",
+  "title": "Your skeleton quietly renews itself",
+  "description": "Bone looks like the body's stone, but it is busy tissue: teams of cells demolish old bone while others build new, so that over roughly a decade much of your skeleton is replaced — a renovation that never stops and never shows.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-04",
+  "updatedAt": "2026-12-04",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-04",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/body.webp",
+    "alt": "An image suggesting the human body and how it works",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "bones",
+    "body",
+    "health"
+  ],
+  "sources": [
+    {
+      "title": "Bone remodeling | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bone_remodeling",
+      "accessedAt": "2026-12-04"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-04",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 4 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Demolition and building, in balance",
+      "paragraphs": [
+        "Two cell types run the renovation. Osteoclasts dissolve small packets of old or damaged bone; osteoblasts follow behind, laying down fresh bone in its place. Across the whole skeleton this cycle replaces roughly a tenth of your bone each year.",
+        "The system also banks the body's calcium: bone is the store cupboard, and remodelling is how calcium is released and re-deposited to keep blood levels steady. Your skeleton is a savings account as well as a scaffold."
+      ]
+    },
+    {
+      "heading": "Why the balance matters",
+      "paragraphs": [
+        "In childhood, building outpaces demolition and bones grow. In later life the balance can tip the other way, which is why weight-bearing exercise, calcium and vitamin D matter: loading bone is one of the signals that tells builders to keep up.",
+        "A healed fracture is remodelling made visible — the temporary repair is gradually demolished and rebuilt into bone shaped like the original. The quiet renovation you never feel is the same one that mends you when it counts."
+      ]
+    }
+  ],
+  "takeaway": "Osteoclasts demolish, osteoblasts rebuild, about a tenth of your skeleton a year: bone is not stone but a lifelong renovation.",
+  "fiction": false
+}

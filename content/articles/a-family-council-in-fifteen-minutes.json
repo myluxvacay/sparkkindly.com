@@ -1,0 +1,58 @@
+{
+  "id": "together-draft-2026-12-04-a-family-council-in-fift",
+  "slug": "a-family-council-in-fifteen-minutes",
+  "brand": "together",
+  "contentType": "article",
+  "title": "A family council in fifteen minutes: one problem, one plan",
+  "description": "Not a lecture and not a courtroom: a short, regular family meeting with a timer, one problem at a time, and a rule that the person who raised it speaks first and uninterrupted. Fifteen minutes is enough — if the rules hold.",
+  "ageBands": [
+    "family"
+  ],
+  "publishedAt": "2026-12-04",
+  "updatedAt": "2026-12-04",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-04",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/family.webp",
+    "alt": "A family spending time together outdoors",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "family",
+    "meetings",
+    "communication"
+  ],
+  "sources": [
+    {
+      "title": "Family | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Family",
+      "accessedAt": "2026-12-04"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-04",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 4 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "The rules that keep it kind",
+      "paragraphs": [
+        "Same time each week, a visible timer, and three rules: one problem per meeting, no interrupting the speaker, and every suggestion gets written down before any get judged. The chair rotates — children chair it too, with the timer as their authority.",
+        "Start with one good thing from the week, out loud, each. It sounds like a ritual because it is one, and it stops the council becoming the place problems live and nothing else."
+      ]
+    },
+    {
+      "heading": "End with a plan somebody owns",
+      "paragraphs": [
+        "A council that ends in a decision needs three parts: what will change, who owns it, and when the council will check whether it worked. Write it on paper and stick it on the fridge — the fridge, not memory, is the record.",
+        "If fifteen minutes run out mid-argument, the problem carries to next week by rule, and everyone walks away on time. Keeping the ending boring is what makes people willing to come back."
+      ]
+    }
+  ],
+  "takeaway": "One problem, a timer, no interruptions, and a written plan with an owner: fifteen kind minutes that stop small problems growing teeth.",
+  "fiction": false
+}
