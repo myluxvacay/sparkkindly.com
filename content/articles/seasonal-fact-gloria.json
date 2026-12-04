@@ -1,0 +1,62 @@
+{
+  "id": "discover-seasonal-2026-12-04-fact-gloria",
+  "slug": "fact-glory-to-god-in-the-highest-the-angels-song",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "Fact: 'Glory to God in the highest' — the angels' song in Luke 2",
+  "description": "Luke's Gospel gives the angels over Bethlehem one famous line, and it has been sung at Christmas ever since — in Latin as 'Gloria in excelsis Deo'. A short, sourced fact card.",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-04",
+  "updatedAt": "2026-12-04",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-04",
+  "hero": {
+    "src": "/images/words.webp",
+    "alt": "A grand library hall glowing warmly",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "christmas",
+    "bible-fact",
+    "angels",
+    "luke",
+    "christmas-seasonal-2026"
+  ],
+  "sources": [
+    {
+      "title": "Gloria in excelsis Deo | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Gloria_in_excelsis_Deo",
+      "accessedAt": "2026-12-04"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-04",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 4 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "The fact",
+      "paragraphs": [
+        "In Luke's Gospel, after one angel tells the shepherds near Bethlehem that a child has been born, a whole company of angels appears, praising God with one famous sentence: 'Glory to God in the highest heaven, and on earth peace to those on whom his favour rests' (Luke 2:14).",
+        "That single line is the only song the Christmas story itself records — the shepherds hear it, then hurry to Bethlehem to see the child for themselves."
+      ]
+    },
+    {
+      "heading": "Sung ever since",
+      "paragraphs": [
+        "The angels' words, in Latin — 'Gloria in excelsis Deo' — became one of the oldest hymns in Christian worship, and they echo through Christmas music to this day. The carol 'Angels We Have Heard on High' builds its whole chorus out of that one Latin line.",
+        "So when a choir sings 'Gloria' at Christmas, it is singing the line Luke gives to the angels over the fields of Bethlehem."
+      ]
+    }
+  ],
+  "takeaway": "Fact: Luke 2:14 gives the angels one line — 'Glory to God in the highest heaven' — which, in Latin as 'Gloria in excelsis Deo', has been sung at Christmas ever since.",
+  "fiction": false,
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

@@ -1,0 +1,43 @@
+{
+  "id": "discover-quiz-seasonal-2026-12-04-striezelmarkt",
+  "scheduledDate": "2031-04-07",
+  "brand": "discover",
+  "prompt": "Dresden's Striezelmarkt is one of Germany's oldest Christmas markets. In which year was it first held?",
+  "options": [
+    {
+      "id": "a",
+      "text": "1634"
+    },
+    {
+      "id": "b",
+      "text": "1434"
+    },
+    {
+      "id": "c",
+      "text": "1834"
+    },
+    {
+      "id": "d",
+      "text": "1234"
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": "The Striezelmarkt in Dresden, Germany, was first held in 1434 — nearly 600 years ago. It is named after Striezel, an early form of Dresden's famous Christmas fruit loaf, Stollen.",
+  "difficulty": "medium",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "sources": [
+    {
+      "title": "Striezelmarkt | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Striezelmarkt",
+      "accessedAt": "2026-12-04"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-04",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

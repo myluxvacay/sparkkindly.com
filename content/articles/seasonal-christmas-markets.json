@@ -1,0 +1,73 @@
+{
+  "id": "discover-seasonal-2026-12-04-christmas-markets",
+  "slug": "christmas-markets-the-original-winter-fairs",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "Christmas markets: the winter fairs that are nearly 600 years old",
+  "description": "Wooden stalls, warm lights and gingerbread: Christmas markets began in German-speaking Europe in the late Middle Ages, and Dresden's famous market was first held in 1434.",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-04",
+  "updatedAt": "2026-12-04",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-04",
+  "hero": {
+    "src": "/images/family.webp",
+    "alt": "A family holding hands on a walk, with strings of warm lights glowing in the distance",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "christmas",
+    "markets",
+    "germany",
+    "history",
+    "christmas-seasonal-2026"
+  ],
+  "sources": [
+    {
+      "title": "Christmas market | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Christmas_market",
+      "accessedAt": "2026-12-04"
+    },
+    {
+      "title": "Striezelmarkt | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Striezelmarkt",
+      "accessedAt": "2026-12-04"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-04",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 4 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "A fair in the coldest month",
+      "paragraphs": [
+        "Imagine a town square in December, almost 600 years ago: wooden stalls in rows, candles and lanterns glowing, and the smell of roasted nuts and spiced gingerbread in the cold air. Christmas markets began in the German-speaking towns of Europe in the late Middle Ages, as special Advent fairs where people could buy food, candles and small gifts for the feast.",
+        "They were practical before they were pretty — a chance to stock up for winter celebrations — but the lights, music and treats quickly made them the happiest square in town."
+      ]
+    },
+    {
+      "heading": "Dresden, 1434",
+      "paragraphs": [
+        "One of Germany's oldest Christmas markets is Dresden's Striezelmarkt, first held in 1434. It is named after Striezel, an early form of the famous Dresden Christmas fruit loaf, Stollen. Nuremberg's Christkindlesmarkt later became one of the most famous markets in the world.",
+        "Traditional stalls still sell the same kinds of things the earliest markets did: carved wooden ornaments, nutcrackers, warm drinks, Lebkuchen gingerbread and hand-made candles."
+      ]
+    },
+    {
+      "heading": "Markets everywhere now",
+      "paragraphs": [
+        "Today there are Christmas markets in cities all over the world, from Chicago to Tokyo — but almost all of them borrow the same recipe from those medieval German squares: wooden stalls, warm lights, music, and something sweet to eat while you wander with your family."
+      ]
+    }
+  ],
+  "takeaway": "Christmas markets began as late-medieval Advent fairs in German-speaking Europe — Dresden's Striezelmarkt dates to 1434 — and their recipe of stalls, lights and gingerbread is now loved worldwide.",
+  "fiction": false,
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

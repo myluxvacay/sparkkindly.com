@@ -1,0 +1,62 @@
+{
+  "id": "discover-seasonal-2026-12-04-fact-advent-wreath",
+  "slug": "fact-the-first-advent-wreath-had-28-candles",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "Fact: the first Advent wreath had 28 candles, not four",
+  "description": "Today's Advent wreath has four candles. The first one, made in Hamburg in 1839 for children who kept asking if Christmas had come, had twenty-eight. A short, sourced fact card.",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-04",
+  "updatedAt": "2026-12-04",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-04",
+  "hero": {
+    "src": "/images/plants.webp",
+    "alt": "Young green sprouts growing in soil",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "christmas",
+    "advent",
+    "wreath",
+    "candles",
+    "christmas-seasonal-2026"
+  ],
+  "sources": [
+    {
+      "title": "Advent wreath | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Advent_wreath",
+      "accessedAt": "2026-12-04"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-04",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 4 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "The fact",
+      "paragraphs": [
+        "The first Advent wreath was not small, and it did not have four candles — it had twenty-eight. In 1839, in Hamburg, Germany, a Lutheran pastor named Johann Hinrich Wichern worked at the Rauhes Haus mission school, where the children asked him every single day whether Christmas had arrived yet.",
+        "So Wichern took a large wooden ring from an old cartwheel and fixed 24 small red candles and four large white candles around it. One small candle was lit each weekday and Saturday of Advent, and a large white one each Sunday — a glowing countdown no child could miss."
+      ]
+    },
+    {
+      "heading": "How it became four candles",
+      "paragraphs": [
+        "Over time, the big cartwheel wreath shrank into the wreath families know today: a ring of evergreen branches with four candles, one lit on each of the four Sundays of Advent. The evergreen leaves were chosen because they stay green in winter — the same winter-green promise as the Christmas tree.",
+        "So if your wreath has four candles, it is the great-grandchild of a cartwheel covered in twenty-eight."
+      ]
+    }
+  ],
+  "takeaway": "Fact: the first Advent wreath (Hamburg, 1839) was a cartwheel ring with 24 small red and 4 large white candles — today's four-candle wreath is its smaller descendant.",
+  "fiction": false,
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

@@ -1,0 +1,51 @@
+{
+  "id": "kids-quiz-seasonal-2026-12-04-stockings",
+  "scheduledDate": "2031-04-22",
+  "brand": "kids",
+  "prompt": "In a famous Christmas legend, kind Saint Nicholas secretly left gold for a poor family, and it landed in something that was hanging up to dry. What was it?",
+  "options": [
+    {
+      "id": "a",
+      "text": "A hat"
+    },
+    {
+      "id": "b",
+      "text": "A glove"
+    },
+    {
+      "id": "c",
+      "text": "A stocking"
+    },
+    {
+      "id": "d",
+      "text": "A scarf"
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": "The legend says Saint Nicholas threw bags of gold through the window (in some tellings, down the chimney), and the gold fell into stockings the family had hung up to dry. That is the story behind the Christmas stockings families still hang today.",
+  "difficulty": "easy",
+  "ageBands": [
+    "3-5",
+    "6-8"
+  ],
+  "sources": [
+    {
+      "title": "Christmas stocking | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Christmas_stocking",
+      "accessedAt": "2026-12-04"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-04",
+  "ageGuidance": "Ages 3 to 8, answering with a grown-up.",
+  "materials": [
+    "No materials needed"
+  ],
+  "supervision": "A grown-up reads the question and the answers aloud with the child.",
+  "safetyNotes": [
+    "No safety concerns — this is a read-aloud Christmas quiz."
+  ],
+  "screenFreeExtension": "Hang a real sock or stocking by the fireplace or a door handle together, ready for a small surprise.",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

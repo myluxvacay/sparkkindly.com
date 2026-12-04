@@ -1,0 +1,43 @@
+{
+  "id": "together-quiz-seasonal-2026-12-04-gingerbread-house",
+  "scheduledDate": "2031-04-08",
+  "brand": "together",
+  "prompt": "Gingerbread houses became popular in Germany after a famous fairy tale described a house made of bread with sugar decorations. Which fairy tale was it?",
+  "options": [
+    {
+      "id": "a",
+      "text": "Cinderella"
+    },
+    {
+      "id": "b",
+      "text": "Hansel and Gretel"
+    },
+    {
+      "id": "c",
+      "text": "Snow White"
+    },
+    {
+      "id": "d",
+      "text": "Rapunzel"
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": "According to food historians, the first gingerbread houses followed the Brothers Grimm fairy tale 'Hansel and Gretel' (published 1812), in which two children find an edible house in the forest. German bakers began making decorated gingerbread houses, and the tradition spread worldwide.",
+  "difficulty": "medium",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "sources": [
+    {
+      "title": "Gingerbread house | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Gingerbread_house",
+      "accessedAt": "2026-12-04"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-04",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}
