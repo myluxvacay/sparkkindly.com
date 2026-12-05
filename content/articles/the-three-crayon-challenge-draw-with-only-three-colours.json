@@ -1,0 +1,70 @@
+{
+  "id": "kids-draft-2026-12-05-the-three-crayon-challen",
+  "slug": "the-three-crayon-challenge-draw-with-only-three-colours",
+  "brand": "kids",
+  "contentType": "activity",
+  "title": "The three-crayon challenge: draw a whole picture with only three colours",
+  "description": "Pick just three crayons. Only three! Now draw a whole picture — a house, a garden, an animal, anything you like. Choosing your three colours is the first game, and finishing the picture without sneaking a fourth colour is the second.",
+  "ageBands": [
+    "3-5",
+    "6-8"
+  ],
+  "publishedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-05",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/art.webp",
+    "alt": "Paintbrushes, a sketchbook and watercolour paints",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "drawing",
+    "colours",
+    "art"
+  ],
+  "sources": [
+    {
+      "title": "Crayon | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Crayon",
+      "accessedAt": "2026-12-05"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-05",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 5 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Choose your three",
+      "paragraphs": [
+        "Spread all your crayons out and look at them carefully. Pick three that you think can do everything: maybe blue for the sky and sea, green for grass and trees, and brown for houses, hair and tree trunks. Or be brave and pick three surprising ones.",
+        "Put the other crayons away in their box. Away means away! Your picture must be made with your three colours and no others. Pressing lightly or hard makes each colour look lighter or darker, so three crayons can make lots of shades."
+      ]
+    },
+    {
+      "heading": "Draw the whole picture",
+      "paragraphs": [
+        "Draw slowly and fill the whole page. If you need a colour you did not pick, think like an artist: a purple sky? A red sea? Pictures are allowed to be surprising — some of the best ones are.",
+        "When you finish, sign your name in one of your three colours. Then try again another day with three different crayons, and see how the same picture changes."
+      ]
+    }
+  ],
+  "takeaway": "Only three crayons allowed — choose them well, press light and dark for shades, and finish a whole picture without sneaking a fourth.",
+  "fiction": false,
+  "ageGuidance": "Ages 3 to 8 with a grown-up nearby throughout.",
+  "screenFreeExtension": "Put the screens away and tell someone at home one thing you made or found today, in your own words.",
+  "materials": [
+    "Crayons (the whole box, for choosing)",
+    "Paper"
+  ],
+  "supervision": "A grown-up helps younger children choose colours, supervises drawing, and displays the finished pictures.",
+  "safetyNotes": [
+    "Use non-toxic, washable crayons made for children, and draw at a table on a protected surface.",
+    "Keep crayons out of mouths; wash hands after drawing."
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "play-quiz-tag-chaser-name-quiz",
+  "scheduledDate": "2031-06-01",
+  "brand": "play",
+  "prompt": "In a game of tag, what is the player who does the chasing — the one who must touch another player to pass the role on — usually called?",
+  "options": [
+    {
+      "id": "a",
+      "text": "It"
+    },
+    {
+      "id": "b",
+      "text": "The keeper"
+    },
+    {
+      "id": "c",
+      "text": "The dealer"
+    },
+    {
+      "id": "d",
+      "text": "The captain"
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": "The chaser in tag is traditionally called 'It'. When It touches another player, that player becomes It and the chase continues.",
+  "difficulty": "easy",
+  "ageBands": [
+    "6-8",
+    "9-12"
+  ],
+  "sources": [
+    {
+      "title": "Tag (game) | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tag_(game)",
+      "accessedAt": "2026-12-05"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-05",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

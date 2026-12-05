@@ -1,0 +1,42 @@
+{
+  "id": "discover-quiz-meteor-shower-debris-quiz",
+  "scheduledDate": "2031-06-02",
+  "brand": "discover",
+  "prompt": "Meteor showers happen each year when Earth passes through a stream of dust and gritty debris. Which object leaves those debris streams behind as it orbits the Sun?",
+  "options": [
+    {
+      "id": "a",
+      "text": "A comet"
+    },
+    {
+      "id": "b",
+      "text": "The Moon"
+    },
+    {
+      "id": "c",
+      "text": "A planet"
+    },
+    {
+      "id": "d",
+      "text": "An asteroid belt star"
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": "Comets shed dust and small particles along their orbits. When Earth's orbit crosses one of those streams at the same point each year, the particles burn up in the atmosphere as a meteor shower.",
+  "difficulty": "medium",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "sources": [
+    {
+      "title": "Meteor shower | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Meteor_shower",
+      "accessedAt": "2026-12-05"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-05",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

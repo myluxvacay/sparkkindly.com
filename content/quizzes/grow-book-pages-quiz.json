@@ -1,0 +1,42 @@
+{
+  "id": "grow-quiz-grow-book-pages-quiz",
+  "scheduledDate": "2031-06-04",
+  "brand": "grow",
+  "prompt": "A book has 120 pages. You read exactly 15 pages every day and never skip a day. How many days will it take you to finish the book?",
+  "options": [
+    {
+      "id": "a",
+      "text": "6 days"
+    },
+    {
+      "id": "b",
+      "text": "8 days"
+    },
+    {
+      "id": "c",
+      "text": "10 days"
+    },
+    {
+      "id": "d",
+      "text": "12 days"
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": "120 pages divided by 15 pages a day is 8, so reading 15 pages daily finishes a 120-page book in exactly 8 days.",
+  "difficulty": "easy",
+  "ageBands": [
+    "6-8",
+    "9-12"
+  ],
+  "sources": [
+    {
+      "title": "Division | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Division_(mathematics)",
+      "accessedAt": "2026-12-05"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-05",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

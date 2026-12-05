@@ -1,0 +1,69 @@
+{
+  "id": "together-draft-2026-12-05-origami-together-fold-a-",
+  "slug": "origami-together-fold-a-paper-crane",
+  "brand": "together",
+  "contentType": "activity",
+  "title": "Origami together: fold a paper crane, one step at a time",
+  "description": "A single sheet of paper, no scissors and no glue, becomes a crane — if the folds are honest. Folding one together, step by step at the same pace, is a quiet test of patience: the fastest folder has to slow down, and everyone's crane wobbles differently.",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-05",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/together.webp",
+    "alt": "A group of friends with their hands joined together",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "craft",
+    "paper",
+    "patience"
+  ],
+  "sources": [
+    {
+      "title": "Origami | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Origami",
+      "accessedAt": "2026-12-05"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-05",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 5 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Fold at the speed of the slowest",
+      "paragraphs": [
+        "Sit together with one sheet of square paper each. One person leads a single fold at a time — fold in half corner to corner, open, fold the other way — and nobody moves on until every sheet matches. Crease each fold firmly with a fingernail; crisp creases are the whole secret of origami.",
+        "The classic crane builds from a square base, then a kite shape, then the long neck, tail and pointed wings. Expect the first attempt to look more like a swan with opinions. That is normal: origami rewards the second try far more than the first."
+      ]
+    },
+    {
+      "heading": "The thousand-crane idea",
+      "paragraphs": [
+        "In Japan the crane symbolises long life and good fortune, and a famous tradition holds that folding a thousand paper cranes — a senbazuru — is a wish made slowly, one fold at a time. You do not need a thousand: a string of ten family cranes makes a mobile worth keeping.",
+        "Write the date and the folder's name in tiny letters under one wing of each crane before you hang them. A year's worth of cranes, made on different days by different hands, becomes a family calendar of its own."
+      ]
+    }
+  ],
+  "takeaway": "Fold one step at a time, at the slowest folder's pace — crisp creases, patient hands, and a string of cranes to keep.",
+  "fiction": false,
+  "materials": [
+    "Square origami paper or squared-off lightweight paper, one sheet per person per crane",
+    "A flat table surface"
+  ],
+  "supervision": "A grown-up supervises younger children, leads the steps at an unhurried pace, and helps with tight creases.",
+  "safetyNotes": [
+    "Paper only — no scissors or blades are needed for the classic crane; keep it that way for younger folders.",
+    "Mind paper cuts on crisp edges, and keep finished cranes away from candles and open flames."
+  ]
+}

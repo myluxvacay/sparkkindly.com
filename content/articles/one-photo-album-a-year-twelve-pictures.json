@@ -1,0 +1,58 @@
+{
+  "id": "together-draft-2026-12-05-one-photo-album-a-year-t",
+  "slug": "one-photo-album-a-year-twelve-pictures",
+  "brand": "together",
+  "contentType": "article",
+  "title": "One photo album a year: choosing the twelve pictures that tell your family's year",
+  "description": "Thousands of photos sit on the family phones, and almost none of them get looked at twice. Choosing just twelve — one per month — and printing them into a small album turns that flood into a story a child can hold, and the choosing itself becomes a family evening worth having.",
+  "ageBands": [
+    "family"
+  ],
+  "publishedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-05",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/family.webp",
+    "alt": "A family spending time together outdoors",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "family",
+    "photos",
+    "memories"
+  ],
+  "sources": [
+    {
+      "title": "Photo album | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Photo_album",
+      "accessedAt": "2026-12-05"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-05",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 5 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "The twelve-photo rule",
+      "paragraphs": [
+        "Go month by month through the year on one phone or camera roll, and let each month offer up its candidates. The rule is one photograph per month — not the technically best photo, but the one that makes everyone say 'that was so us'. A blurry birthday laugh beats a perfect posed sunset almost every time.",
+        "Let each family member champion one photo that the others would have skipped, and give those picks a hearing. The argument over the twelfth slot is not a flaw in the system; it is the system — a guided tour of what each person thinks the year was about."
+      ]
+    },
+    {
+      "heading": "Print it, caption it, shelve it",
+      "paragraphs": [
+        "Print the twelve at a modest size and put them in a simple album or a single frame strip. Under each, write one line by hand: the date, the place, and the thing nobody in the photo will remember in ten years — the joke, the weather, the song on the radio.",
+        "One album a year is a pace any family can keep, and a shelf of ten small albums tells a childhood better than a hard drive of ten thousand unsorted pictures. Start with this year; backfill older years only if the evening was fun enough to repeat."
+      ]
+    }
+  ],
+  "takeaway": "Twelve printed photos, one per month, chosen together and captioned by hand — a flood of phone pictures turned into a story a child can hold.",
+  "fiction": false
+}

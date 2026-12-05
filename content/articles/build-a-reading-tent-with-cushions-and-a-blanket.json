@@ -1,0 +1,72 @@
+{
+  "id": "kids-draft-2026-12-05-build-a-reading-tent-wit",
+  "slug": "build-a-reading-tent-with-cushions-and-a-blanket",
+  "brand": "kids",
+  "contentType": "activity",
+  "title": "Build a reading tent with cushions and a blanket",
+  "description": "Drape a big blanket over two chairs, tuck cushions inside, and you have the best reading spot in the house. A tent makes a book feel like an adventure — and building it is half the fun.",
+  "ageBands": [
+    "3-5",
+    "6-8"
+  ],
+  "publishedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-05",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/kids.webp",
+    "alt": "School books with an apple on a desk",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "reading",
+    "play",
+    "building"
+  ],
+  "sources": [
+    {
+      "title": "Reading | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Reading",
+      "accessedAt": "2026-12-05"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-05",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 5 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Build your tent",
+      "paragraphs": [
+        "Push two chairs apart, backs facing each other, and lay a big blanket over the top. Tuck the edges under books or cushions so the roof stays up. Put soft cushions on the floor inside — that is your reading nest.",
+        "Choose three books to take in with you. Three is the magic number: one favourite you know by heart, one you have not read for a long time, and one brand new one to try."
+      ]
+    },
+    {
+      "heading": "Read inside",
+      "paragraphs": [
+        "Crawl in, get comfy, and read together. Take turns holding the book and turning the pages. If a page is funny, read it twice — funny pages like that.",
+        "When you finish, leave the tent up for one more day if you can. Tomorrow's books are already waiting in the reading nest."
+      ]
+    }
+  ],
+  "takeaway": "A blanket over two chairs, cushions inside and three books — a reading tent makes story time feel like an adventure.",
+  "fiction": false,
+  "ageGuidance": "Ages 3 to 8 with a grown-up nearby throughout.",
+  "screenFreeExtension": "Put the screens away and tell someone at home one thing you made or found today, in your own words.",
+  "materials": [
+    "A large blanket or bedsheet",
+    "Two sturdy chairs",
+    "Cushions or pillows",
+    "Three picture books"
+  ],
+  "supervision": "A grown-up helps drape the blanket safely, checks the tent is stable, and reads together inside.",
+  "safetyNotes": [
+    "Use sturdy chairs that cannot tip, and never let the blanket cover a heater, lamp or candle.",
+    "A grown-up must always be able to see and reach children in the tent; it is a reading nook, not a hiding place from adults."
+  ]
+}

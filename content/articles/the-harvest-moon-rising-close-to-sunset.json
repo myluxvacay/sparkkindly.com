@@ -1,0 +1,59 @@
+{
+  "id": "discover-draft-2026-12-05-the-harvest-moon-rising-",
+  "slug": "the-harvest-moon-rising-close-to-sunset",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "The harvest moon: why autumn's full moon rises so close to sunset",
+  "description": "Around the autumn equinox, the full moon does something helpful: instead of rising the usual fifty minutes later each night, it rises only a little later — sometimes under half an hour — for several evenings running. Farmers gathering the harvest by moonlight gave it its name.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-05",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/moonrise.webp",
+    "alt": "A huge full moon low at dusk",
+    "width": 1200,
+    "height": 800,
+    "credit": "AI-generated image · SparkKindly",
+    "rights": "Generated for SparkKindly; owner-approved for publication on 2026-11-16"
+  },
+  "tags": [
+    "moon",
+    "astronomy",
+    "seasons"
+  ],
+  "sources": [
+    {
+      "title": "Full moon | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Full_moon",
+      "accessedAt": "2026-12-05"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-05",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 5 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "The Moon's shifting schedule",
+      "paragraphs": [
+        "The Moon orbits Earth, so each night it has moved along its path and rises later — on average about fifty minutes later than the night before. That average hides a pattern: the delay changes through the year because the Moon's path meets the horizon at different angles in different seasons.",
+        "Near the autumn equinox, in northern latitudes, the Moon's path rises at a shallow angle to the eastern horizon at sunset. The Moon's nightly movement along its path then translates into only a small delay in moonrise — sometimes twenty to thirty minutes — for several nights around the full moon."
+      ]
+    },
+    {
+      "heading": "Light for the harvest",
+      "paragraphs": [
+        "Those successive evenings of early moonlight once mattered enormously: a bright moon rising just as the Sun set let farmers keep working into the evening during the busiest weeks of the year. The harvest moon is simply the full moon nearest the autumn equinox.",
+        "The effect flips in spring, when moonrise delays are at their longest, and it reverses in the southern hemisphere, where the harvest-moon effect falls around March and April. Same Moon, same orbit — only the angle of the meeting changes."
+      ]
+    }
+  ],
+  "takeaway": "At the autumn equinox the Moon's path meets the horizon at a shallow angle, so the full moon rises only slightly later for several nights — bonus light that once extended the harvest day.",
+  "fiction": false
+}

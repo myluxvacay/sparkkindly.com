@@ -1,0 +1,59 @@
+{
+  "id": "play-draft-2026-12-05-develop-knights-before-b",
+  "slug": "develop-knights-before-bishops-the-opening-principle",
+  "brand": "play",
+  "contentType": "article",
+  "title": "Develop knights before bishops: the opening principle and its exceptions",
+  "description": "Chess teachers repeat it like a proverb: bring your knights out before your bishops. The reason is not superstition — a knight's best square is usually obvious, while a bishop's best diagonal depends on where your pawns end up.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-05",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/games.webp",
+    "alt": "Wooden chess pieces arranged on a chessboard",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "chess",
+    "openings",
+    "strategy"
+  ],
+  "sources": [
+    {
+      "title": "Chess opening | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Chess_opening",
+      "accessedAt": "2026-12-05"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-05",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 5 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Why knights go first",
+      "paragraphs": [
+        "A knight on f3 or c3 (or f6 and c6 for Black) is almost always well placed: it controls central squares, attacks the opponent's centre pawns and can retreat or advance with purpose. You rarely regret developing a knight early, because its good squares do not depend much on how the pawn structure develops.",
+        "A bishop is different. Its best diagonal may be blocked by your own pawns for several moves, and committing it early — say, pinning a knight before you know whether that trade helps you — can hand the opponent a free choice. Knights first keeps the bishop's options open until the position tells you where it belongs."
+      ]
+    },
+    {
+      "heading": "When to break the rule",
+      "paragraphs": [
+        "Rules in chess are summaries, not laws. If a bishop move wins material, stops a threat or completes a known opening plan, play it. Some respected openings develop a bishop early on purpose, fianchettoing it behind a pawn shield on the flank.",
+        "Use the principle as a tie-breaker: when two developing moves look equal, choose the knight. When a bishop move is clearly best, the principle was never meant to stop you."
+      ]
+    }
+  ],
+  "takeaway": "Knights first, because their best squares are obvious; bishops later, once your pawns reveal which diagonal matters.",
+  "fiction": false
+}

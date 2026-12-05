@@ -1,0 +1,59 @@
+{
+  "id": "discover-draft-2026-12-05-the-oceans-sunlight-zone",
+  "slug": "the-oceans-sunlight-zone-the-bright-top-layer",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "The ocean's sunlight zone: the bright top layer where most sea life lives",
+  "description": "The open ocean looks uniform from a boat, but it is stacked in layers. The top two hundred metres — the sunlight, or photic, zone — receive enough light for photosynthesis, and that single fact concentrates most ocean life into a skin of water thinner, relatively, than an apple's peel.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-05",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/ocean.webp",
+    "alt": "Open ocean water",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "ocean",
+    "science",
+    "nature"
+  ],
+  "sources": [
+    {
+      "title": "Photic zone | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Photic_zone",
+      "accessedAt": "2026-12-05"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-05",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 5 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Light runs out quickly underwater",
+      "paragraphs": [
+        "Water absorbs light fast, and colours go in order: reds vanish within the first few metres, then oranges and yellows, until only blue-green light penetrates deepest. By about two hundred metres down, too little light remains for photosynthesis, even on the brightest day at the surface.",
+        "That boundary defines the sunlight zone. The phytoplankton — microscopic drifting plants — that anchor almost all ocean food webs can only live where the light is, so they live here, and the animals that eat them, and the animals that eat those animals, stay close by."
+      ]
+    },
+    {
+      "heading": "A thin, busy layer",
+      "paragraphs": [
+        "Below the sunlight zone lie the twilight and midnight zones, where no photosynthesis is possible and life runs on scraps drifting down from above. Measured against the ocean's average depth of several kilometres, the sunlit layer is a film — yet it holds the great majority of marine life and produces a large share of Earth's oxygen through its plankton.",
+        "It is also the layer we know best and affect most: fishing, shipping and surface pollution all happen in the same bright skin of water where the ocean's food web begins."
+      ]
+    }
+  ],
+  "takeaway": "Most ocean life crowds into the top 200 metres, the photic zone, because that is the only layer with enough light for the plankton photosynthesis the food web stands on.",
+  "fiction": false
+}

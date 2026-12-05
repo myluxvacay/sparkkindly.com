@@ -1,0 +1,70 @@
+{
+  "id": "save-draft-2026-12-05-guess-the-cost-then-chec",
+  "slug": "guess-the-cost-then-check-a-price-detective-game",
+  "brand": "save",
+  "contentType": "activity",
+  "title": "Guess the cost, then check: a price-detective game at home",
+  "description": "Before the next shop, play detective with the things already in your cupboards. Guess what each everyday item costs, write the guess down, then check a receipt or a shop price and score the gap. Knowing what things actually cost is the quiet skill underneath every money decision that follows.",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-05",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/money.webp",
+    "alt": "A pink piggy bank",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "money",
+    "prices",
+    "games"
+  ],
+  "sources": [
+    {
+      "title": "Price | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Price",
+      "accessedAt": "2026-12-05"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-05",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 5 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Set up the case file",
+      "paragraphs": [
+        "Pick eight to ten ordinary items from the kitchen and bathroom — a loaf of bread, a carton of milk, a bar of soap, a roll of tape. For each one, every player writes down a secret guess of its price. No peeking at receipts until all guesses are locked in; the locked guess is what makes the reveal fun.",
+        "Now check the real prices from a recent receipt or the shop's shelf listing, and score each guess: within a tenth of the real price earns three points, within a quarter earns one. Total the points, and crown the family's price detective — this week."
+      ]
+    },
+    {
+      "heading": "What the gaps teach",
+      "paragraphs": [
+        "Look at the biggest misses together. People usually overestimate small treats and underestimate boring staples they buy on autopilot — and it is the autopilot items, bought fifty times a year, where a small price difference quietly becomes real money.",
+        "Replay the game after the next big shop with the new receipt as the answer key. Guesses sharpen fast, and a child who knows what milk, bread and soap cost has a head start on every budget conversation the family will ever have."
+      ]
+    }
+  ],
+  "takeaway": "Guess prices before you check them, score the gaps, and learn what your household's everyday things really cost — the skill underneath every budget.",
+  "fiction": false,
+  "materials": [
+    "8–10 ordinary household items",
+    "Paper and pencil for each player's guesses",
+    "A recent shopping receipt or shelf prices to check against"
+  ],
+  "supervision": "A grown-up supervises, supplies the receipt or prices to check against, and keeps the game good-humoured.",
+  "safetyNotes": [
+    "Use prices and receipts only — no one needs to handle or open cleaning products; look, don't unseal.",
+    "Keep competition friendly; the goal is learning prices, not catching anyone out."
+  ]
+}

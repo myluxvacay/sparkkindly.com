@@ -1,0 +1,58 @@
+{
+  "id": "together-draft-2026-12-05-storytelling-round-the-t",
+  "slug": "storytelling-round-the-table-one-memory-three-tellers",
+  "brand": "together",
+  "contentType": "article",
+  "title": "Storytelling round the table: one memory, three tellers",
+  "description": "Pick a memory the whole family shares — a trip, a disaster dinner, the day the dog escaped — and let three people tell it in turn. Nobody tells it the same way, and the differences are not errors. They are the family's real history: one event, kept in three different heads.",
+  "ageBands": [
+    "family"
+  ],
+  "publishedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-05",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/family.webp",
+    "alt": "A family spending time together outdoors",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "family",
+    "stories",
+    "memory"
+  ],
+  "sources": [
+    {
+      "title": "Storytelling | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Storytelling",
+      "accessedAt": "2026-12-05"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-05",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 5 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "How to run it",
+      "paragraphs": [
+        "Choose an event at least two other people at the table also remember, and keep it light — this is a game about versions, not a courtroom. The first teller gets two uninterrupted minutes. Then the next teller retells the same event, and the only rule is honesty: tell it as you actually remember it, not as the first teller said it was.",
+        "Details will collide. One person swears it rained; another remembers sunshine and sunburn. Small props — a photo, a ticket stub — can settle facts, but let most differences stand. The point is hearing what each person noticed, which is usually what mattered most to them."
+      ]
+    },
+    {
+      "heading": "What the differences teach",
+      "paragraphs": [
+        "Memory is reconstructive: we rebuild events each time we recall them, keeping the parts that carried meaning for us. A child remembers the ice cream; a parent remembers the cost and the traffic. Neither is the 'wrong' version — together they make the fuller one.",
+        "Families that swap stories like this hand their history down without trying. End the round by choosing the version that will be the family's official telling — and expect it to be a blend nobody originally told."
+      ]
+    }
+  ],
+  "takeaway": "One shared memory, told three ways, shows each person kept a different piece of it — the family's real history is the blend.",
+  "fiction": false
+}

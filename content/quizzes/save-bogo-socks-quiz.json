@@ -1,0 +1,42 @@
+{
+  "id": "save-quiz-save-bogo-socks-quiz",
+  "scheduledDate": "2031-06-05",
+  "brand": "save",
+  "prompt": "A shop sells socks at $6 a pair with a 'buy one pair, get one pair free' offer. How much do you pay for two pairs?",
+  "options": [
+    {
+      "id": "a",
+      "text": "$12"
+    },
+    {
+      "id": "b",
+      "text": "$6"
+    },
+    {
+      "id": "c",
+      "text": "$3"
+    },
+    {
+      "id": "d",
+      "text": "$9"
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": "Buy one, get one free means you pay for only the first pair. Two pairs cost $6 in total — the second pair is free under the offer.",
+  "difficulty": "easy",
+  "ageBands": [
+    "6-8",
+    "9-12"
+  ],
+  "sources": [
+    {
+      "title": "Buy one, get one free | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Buy_one,_get_one_free",
+      "accessedAt": "2026-12-05"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-05",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

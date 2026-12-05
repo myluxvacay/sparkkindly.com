@@ -1,0 +1,59 @@
+{
+  "id": "play-draft-2026-12-05-invent-a-card-game-in-a-",
+  "slug": "invent-a-card-game-in-a-notebook",
+  "brand": "play",
+  "contentType": "article",
+  "title": "Invent a card game in a notebook: write the rules, test them, rewrite them",
+  "description": "Every card game in the shop began as somebody's scribbled rules. A notebook, a pack of cards and one honest play-test are all you need to invent your own — and the rewriting, after the first game collapses, is where the real design happens.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-05",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/play.webp",
+    "alt": "A child writing in a notebook",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "games",
+    "card games",
+    "creating"
+  ],
+  "sources": [
+    {
+      "title": "Card game | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Card_game",
+      "accessedAt": "2026-12-05"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-05",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 5 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Start with one sentence",
+      "paragraphs": [
+        "Open the notebook and write your game in a single sentence: 'Players collect sets of three matching cards; the first to three sets wins.' That sentence is the game's spine. Everything else — how many cards each player gets, what happens on a turn, how ties break — gets written underneath, one short rule at a time.",
+        "Keep the first version tiny: two to four players, one pack, a game that ends in ten minutes. A small game you finish beats a grand game you abandon, and every rule you write should answer a question a player will actually ask."
+      ]
+    },
+    {
+      "heading": "Play-test honestly, then rewrite",
+      "paragraphs": [
+        "Play the game exactly as written — no explaining what you 'meant'. Every confusion, argument or boring stretch is data: write it in the notebook the moment it happens. The first version of almost every game is broken in an interesting way.",
+        "Now rewrite. Change one rule at a time and play again, so you know which change fixed what. When friends ask to play it again unprompted, your notebook holds a finished game — sign and date the final rules like a real designer."
+      ]
+    }
+  ],
+  "takeaway": "One sentence, a tiny first version, an honest play-test, then one rule changed at a time — that is how card games are really invented.",
+  "fiction": false
+}

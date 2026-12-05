@@ -1,0 +1,69 @@
+{
+  "id": "grow-draft-2026-12-05-breath-counting-on-a-for",
+  "slug": "breath-counting-on-a-forest-path",
+  "brand": "grow",
+  "contentType": "activity",
+  "title": "Breath counting on a forest path: walk, pause, count to ten",
+  "description": "A sunlit forest path is a good place to practise the simplest attention exercise there is: counting breaths to ten, then starting again. Walking between pauses keeps it from feeling like homework — the path gives your legs something to do while your mind learns to stay in one place.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-05",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/focus.webp",
+    "alt": "A sunlit forest path through tall trees",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "mindfulness",
+    "walking",
+    "calm"
+  ],
+  "sources": [
+    {
+      "title": "Mindfulness | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mindfulness",
+      "accessedAt": "2026-12-05"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-05",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 5 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Walk, pause, count",
+      "paragraphs": [
+        "Walk the path at an easy pace for two minutes. Then stop somewhere pleasant — a patch of sun, a good tree — and stand still. Breathe naturally, and count each out-breath: one, two, three, up to ten. Then let the count go and start again at one.",
+        "You will lose count. Everyone does, usually around four, because a thought carries the counter away. Losing count is not failing the exercise — noticing that you lost it, and returning to one without scolding yourself, is the exercise. That single move, repeated, is the whole training."
+      ]
+    },
+    {
+      "heading": "Make it a path game",
+      "paragraphs": [
+        "Try one round per landmark: count to ten at the big tree, walk to the bend, count again. Three or four pauses make a full session of under ten minutes. On the walk back, compare notes: where did your mind keep wandering — plans, worries, songs? It will be the same few places next time, and recognising them is progress.",
+        "End standing still for one final round, and this time count to ten without restarting, however ragged it gets. Finishing imperfectly, on purpose, is the right note to leave on."
+      ]
+    }
+  ],
+  "takeaway": "Walk, pause, count out-breaths to ten, restart when you lose count — noticing the loss and returning kindly is the training itself.",
+  "fiction": false,
+  "materials": [
+    "A safe, familiar path or park trail",
+    "Comfortable walking shoes",
+    "A watch or phone timer (optional)"
+  ],
+  "supervision": "A grown-up chooses the route, keeps the group together, and supervises younger walkers throughout.",
+  "safetyNotes": [
+    "Stay on marked paths, watch footing on roots and wet leaves, and keep to daylight hours.",
+    "Stop and rest if anyone feels dizzy or unwell; this is a calm exercise, never a test of endurance."
+  ]
+}

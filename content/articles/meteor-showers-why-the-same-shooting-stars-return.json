@@ -1,0 +1,59 @@
+{
+  "id": "discover-draft-2026-12-05-meteor-showers-why-the-s",
+  "slug": "meteor-showers-why-the-same-shooting-stars-return",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "Meteor showers: why the same shooting stars return every year",
+  "description": "The Perseids arrive every August and the Geminids every December, as punctual as birthdays. That regularity is a clue: meteor showers are not random visitors but appointments — Earth keeps a standing date with the dusty trails comets leave behind.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-05",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/space.webp",
+    "alt": "Starry mountains under a night sky, no moon",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "space",
+    "meteors",
+    "astronomy"
+  ],
+  "sources": [
+    {
+      "title": "Meteor shower | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Meteor_shower",
+      "accessedAt": "2026-12-05"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-05",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 5 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "A comet's dusty trail",
+      "paragraphs": [
+        "As a comet swings around the Sun, it sheds dust and grit along its orbit, leaving a long, thin stream of debris in space. The particles are mostly tiny — grains of sand and small pebbles — spread along the path the comet travels again and again.",
+        "Earth's own orbit crosses some of these streams at the same point every year. When we plough through a stream, the particles slam into the upper atmosphere at tens of kilometres per second and burn up in a flash: a meteor, the streak people call a shooting star. Many crossings in a short time make a shower."
+      ]
+    },
+    {
+      "heading": "Why they seem to come from one place",
+      "paragraphs": [
+        "All the meteors in a shower appear to radiate from a single point in the sky, called the radiant — an effect of perspective, like railway lines seeming to meet in the distance. Showers are named for the constellation their radiant sits in: the Perseids radiate from Perseus, the Geminids from Gemini.",
+        "Because the crossing happens at the same point in Earth's orbit each year, the shower returns on nearly the same dates. The appointment was in the calendar long before anyone wrote it down — the debris stream and our orbit simply keep meeting."
+      ]
+    }
+  ],
+  "takeaway": "Showers return yearly because Earth crosses the same comet-debris streams at the same point in its orbit — the Perseids and Geminids are standing appointments.",
+  "fiction": false
+}

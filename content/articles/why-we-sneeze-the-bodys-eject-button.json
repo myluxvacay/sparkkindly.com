@@ -1,0 +1,60 @@
+{
+  "id": "grow-draft-2026-12-05-why-we-sneeze-the-bodys-",
+  "slug": "why-we-sneeze-the-bodys-eject-button",
+  "brand": "grow",
+  "contentType": "article",
+  "title": "Why we sneeze: the body's eject button for the nose",
+  "description": "Dust, pepper, a sudden look at bright light — and the body fires one of its most violent small explosions. A sneeze is a reflex with a clear job: whatever has irritated the lining of your nose gets evicted, at speed, whether you planned it or not.",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-05",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/body.webp",
+    "alt": "An image suggesting the human body and how it works",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "body",
+    "health",
+    "reflexes"
+  ],
+  "sources": [
+    {
+      "title": "Sneeze | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sneeze",
+      "accessedAt": "2026-12-05"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-05",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 5 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "An irritant pulls the trigger",
+      "paragraphs": [
+        "The lining of the nose is studded with sensors. When they detect an irritant — dust, pollen, cold air, a virus inflaming the tissue — a signal races to the brainstem, which runs the sneeze programme without asking your permission: a deep breath in, then a forced blast out through the nose and mouth as the chest and throat muscles contract together.",
+        "The blast is the point. It carries droplets and the offending particles out at high speed, which is why sneezing into an elbow matters: the same eject button that protects you can spray the irritant — or a cold virus — across the room."
+      ]
+    },
+    {
+      "heading": "The bright-light sneeze",
+      "paragraphs": [
+        "A sizeable minority of people sneeze when they step into bright sunlight. This photic sneeze reflex runs in families and seems to come from crossed wiring: the nerve signal that constricts the pupil in bright light spills over into the sneeze circuit nearby. It is harmless, if occasionally inconvenient on sunny doorsteps.",
+        "You cannot reliably stop a sneeze once the programme starts, and trying to pinch it shut is a bad idea — the pressure has to go somewhere. Let it out, into a tissue or an elbow, and thank the eject button for doing its one noisy job well."
+      ]
+    }
+  ],
+  "takeaway": "A sneeze is a brainstem reflex that blasts irritants out of the nose at speed — unstoppable once started, so aim it at an elbow and let it work.",
+  "fiction": false
+}

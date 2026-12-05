@@ -1,0 +1,42 @@
+{
+  "id": "kids-quiz-kids-insect-legs-quiz",
+  "scheduledDate": "2031-06-06",
+  "brand": "kids",
+  "prompt": "How many legs does an insect have?",
+  "options": [
+    {
+      "id": "a",
+      "text": "Four legs"
+    },
+    {
+      "id": "b",
+      "text": "Six legs"
+    },
+    {
+      "id": "c",
+      "text": "Eight legs"
+    },
+    {
+      "id": "d",
+      "text": "Ten legs"
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": "Every insect has six legs. Spiders have eight legs, which is one clue that spiders are not insects.",
+  "difficulty": "easy",
+  "ageBands": [
+    "3-5",
+    "6-8"
+  ],
+  "sources": [
+    {
+      "title": "Insect | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Insect",
+      "accessedAt": "2026-12-05"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-05",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

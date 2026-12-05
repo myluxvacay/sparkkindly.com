@@ -1,0 +1,42 @@
+{
+  "id": "together-quiz-potluck-word-origin-quiz",
+  "scheduledDate": "2031-06-03",
+  "brand": "together",
+  "prompt": "At a potluck meal, every guest brings a dish to share. The word 'potluck' originally described something a surprise visitor might be offered. What was it?",
+  "options": [
+    {
+      "id": "a",
+      "text": "Whatever food happened to be in the pot — the luck of the pot"
+    },
+    {
+      "id": "b",
+      "text": "A dish cooked in a lucky clay pot"
+    },
+    {
+      "id": "c",
+      "text": "A meal paid for by drawing lots"
+    },
+    {
+      "id": "d",
+      "text": "A feast held after a lottery win"
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": "'Potluck' originally meant the luck of the pot: a guest who arrived unexpectedly would eat whatever was already cooking, taking the luck of the pot. It later came to mean a meal where everyone contributes a dish.",
+  "difficulty": "medium",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "sources": [
+    {
+      "title": "Potluck | Merriam-Webster",
+      "url": "https://www.merriam-webster.com/dictionary/potluck",
+      "accessedAt": "2026-12-05"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-05",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}
