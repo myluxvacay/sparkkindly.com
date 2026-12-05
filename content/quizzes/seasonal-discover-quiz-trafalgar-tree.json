@@ -1,0 +1,43 @@
+{
+  "id": "discover-quiz-seasonal-2026-12-05-trafalgar-tree",
+  "scheduledDate": "2031-04-23",
+  "brand": "discover",
+  "prompt": "Every year, a giant Christmas tree stands in Trafalgar Square, London, as a gift from another country. Which country sends it?",
+  "options": [
+    {
+      "id": "a",
+      "text": "Canada"
+    },
+    {
+      "id": "b",
+      "text": "Norway"
+    },
+    {
+      "id": "c",
+      "text": "Germany"
+    },
+    {
+      "id": "d",
+      "text": "Sweden"
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": "The Trafalgar Square Christmas tree is an annual gift from Norway, sent every year since 1947 as a thank-you for Britain's support during the Second World War. The tree is a Norwegian spruce, usually over 20 metres tall.",
+  "difficulty": "medium",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "sources": [
+    {
+      "title": "Trafalgar Square Christmas tree | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Trafalgar_Square_Christmas_tree",
+      "accessedAt": "2026-12-05"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-05",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

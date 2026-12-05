@@ -1,0 +1,62 @@
+{
+  "id": "discover-seasonal-2026-12-05-fact-christmas-336",
+  "slug": "fact-christmas-was-first-celebrated-on-25-december-in-336",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "Fact: Christmas on 25 December was first recorded in Rome in 336 AD",
+  "description": "Christians have not always celebrated Jesus's birth on 25 December. The first recorded Christmas celebration on that date happened in Rome in the year 336 — nearly 1,700 years ago. A short, sourced fact card.",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-05",
+  "hero": {
+    "src": "/images/history.webp",
+    "alt": "Ancient Greek stone ruins under a bright sky",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "christmas",
+    "bible-fact",
+    "history",
+    "rome",
+    "christmas-seasonal-2026"
+  ],
+  "sources": [
+    {
+      "title": "Christmas | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Christmas",
+      "accessedAt": "2026-12-05"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-05",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 5 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "The fact",
+      "paragraphs": [
+        "The Gospels do not give a date for Jesus's birth, and for the first centuries Christians did not celebrate it on 25 December. The first recorded celebration of Christmas on 25 December took place in Rome in 336 AD, during the time of the emperor Constantine. A Roman calendar of the period — the Chronograph of 354 — preserves the record of the feast on that date.",
+        "Liturgical historians generally agree that this part of that calendar text was written in Rome in AD 336, making it the earliest firm evidence for Christmas Day on 25 December."
+      ]
+    },
+    {
+      "heading": "Why that date grew",
+      "paragraphs": [
+        "From Rome, the 25 December feast spread through the Christian world over the following centuries, until it became the date almost everywhere. Mid-winter celebrations of light were already woven through the season in many cultures, and Christmas took its place among them — candles, evergreens and feasts in the darkest days of the year.",
+        "So when your family circles 25 December on the calendar, you are keeping a date first written down in Rome nearly seventeen centuries ago."
+      ]
+    }
+  ],
+  "takeaway": "Fact: the first recorded celebration of Christmas on 25 December was in Rome in 336 AD — the date is not in the Gospels, and the record survives in a Roman calendar of the period.",
+  "fiction": false,
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

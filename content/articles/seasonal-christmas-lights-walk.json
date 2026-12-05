@@ -1,0 +1,81 @@
+{
+  "id": "together-seasonal-2026-12-05-christmas-lights-walk",
+  "slug": "take-a-christmas-lights-walk-together",
+  "brand": "together",
+  "contentType": "activity",
+  "title": "Take a Christmas lights walk together",
+  "description": "After dinner, wrap up warm and walk your own street like tourists. Score the lights, pick a family favourite, and let the slowest walker set the pace — the simplest Christmas tradition there is.",
+  "ageBands": [
+    "3-5",
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-05",
+  "hero": {
+    "src": "/images/family.webp",
+    "alt": "A family holding hands on a walk, with strings of warm lights glowing in the distance",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "christmas",
+    "lights",
+    "walk",
+    "family",
+    "christmas-seasonal-2026"
+  ],
+  "sources": [
+    {
+      "title": "Christmas lights | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Christmas_lights",
+      "accessedAt": "2026-12-05"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-05",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 5 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Your street, lit up like a storybook",
+      "paragraphs": [
+        "In December, ordinary streets turn into open-air galleries. Houses glow with strings of lights, windows shine with candles and trees, and whole gardens sparkle. A Christmas lights walk costs nothing and needs no booking: you just step out after dinner and wander together, looking up.",
+        "Customs of decorating with lights at Christmas grew from older traditions of candles on trees and in windows — lights in the darkest weeks of the year, standing for warmth and hope. Your walk is the newest chapter of a very old idea."
+      ]
+    },
+    {
+      "heading": "Make it a game",
+      "paragraphs": [
+        "Give everyone a job. One person is the Colour Spotter (calls out each new colour), one is the Star Counter (counts stars, angels and snowflakes), and the youngest is the Judge, who awards the evening's Family Favourite house at the end. Take the same route each year and watch how the displays change.",
+        "Walk slowly, cross roads together at crossings, and stay on pavements and public paths — admire gardens from the street, never from someone's lawn. End the walk the official way: with a warm drink at home and the Judge's verdict announced to applause."
+      ]
+    },
+    {
+      "heading": "A tradition that grows",
+      "paragraphs": [
+        "One walk is a lovely evening. The same walk, every December, becomes a family landmark: children remember which house had the reindeer, which one added a train, and the year the whole street went blue. Start this year — the lights are already waiting."
+      ]
+    }
+  ],
+  "takeaway": "Wrap up, step out after dinner and tour your own street's Christmas lights together — with spotting jobs for everyone, a Family Favourite award, and a warm drink to finish.",
+  "fiction": false,
+  "materials": [
+    "Warm coats, hats and gloves",
+    "Comfortable walking shoes",
+    "A torch or phone light for dark pavements (optional)"
+  ],
+  "supervision": "A grown-up walks with the children throughout, holds hands with younger children near roads, and chooses a safe, lit route.",
+  "safetyNotes": [
+    "Stay on pavements and cross roads together at crossings.",
+    "Admire displays from the street only — never enter gardens or touch decorations or cables.",
+    "Dress warmly and head home if fingers or toes feel very cold."
+  ],
+  "screenFreeExtension": "Draw your street from memory when you get home, with every light display in the right place — then check your drawing on tomorrow's walk.",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

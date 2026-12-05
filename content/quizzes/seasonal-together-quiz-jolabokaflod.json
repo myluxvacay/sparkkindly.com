@@ -1,0 +1,43 @@
+{
+  "id": "together-quiz-seasonal-2026-12-05-jolabokaflod",
+  "scheduledDate": "2031-04-24",
+  "brand": "together",
+  "prompt": "In Iceland, Christmas Eve is famous for the Jólabókaflóð — the 'Christmas book flood'. What do people traditionally give each other that evening?",
+  "options": [
+    {
+      "id": "a",
+      "text": "Books"
+    },
+    {
+      "id": "b",
+      "text": "Candles"
+    },
+    {
+      "id": "c",
+      "text": "Chocolate coins"
+    },
+    {
+      "id": "d",
+      "text": "Woollen socks"
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": "In Iceland's Jólabókaflóð (Christmas book flood), families traditionally exchange books on Christmas Eve, then spend the evening reading together, often with hot chocolate. Most new Icelandic books are published in the weeks before Christmas for this tradition.",
+  "difficulty": "medium",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "sources": [
+    {
+      "title": "Jólabókaflóð | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/J%C3%B3lab%C3%B3kafl%C3%B3%C3%B0",
+      "accessedAt": "2026-12-05"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-05",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

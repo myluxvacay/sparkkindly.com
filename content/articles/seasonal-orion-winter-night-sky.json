@@ -1,0 +1,69 @@
+{
+  "id": "discover-seasonal-2026-12-05-orion-winter-sky",
+  "slug": "orion-the-hunter-of-the-christmas-night-sky",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "Orion the Hunter: the star picture of the Christmas night sky",
+  "description": "On clear December evenings, one star picture rules the winter sky: Orion the Hunter, with his belt of three stars in a row. He is easiest to spot at Christmas time — here is how to find him.",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-05",
+  "hero": {
+    "src": "/images/space.webp",
+    "alt": "A starry sky over snowy mountains",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "christmas",
+    "orion",
+    "stars",
+    "winter",
+    "night-sky",
+    "christmas-seasonal-2026"
+  ],
+  "sources": [
+    {
+      "title": "Orion (constellation) | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Orion_(constellation)",
+      "accessedAt": "2026-12-05"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-05",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 5 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "The winter sky's most famous guest",
+      "paragraphs": [
+        "Step outside on a clear December evening and look south: the brightest, boldest star picture of winter is already climbing the sky. Orion the Hunter is a prominent constellation in winter in the Northern Hemisphere, and December and January are his best months — which makes him a Christmas-season regular, shining over rooftops, trees and nativity scenes alike.",
+        "Orion was one of the 48 constellations listed by the astronomer Ptolemy in the 2nd century, and it is still one of the 88 modern constellations today."
+      ]
+    },
+    {
+      "heading": "Find the belt first",
+      "paragraphs": [
+        "Orion is easy to find because of his belt: three bright stars in a short, straight row, evenly spaced, like three buttons down a coat. Once you have the belt, the rest of the Hunter falls into place — two bright shoulder stars above it (one of them, Betelgeuse, glows orange-red) and two knee stars below.",
+        "Hanging from the belt is Orion's sword, and in the middle of the sword sits a fuzzy patch that is not a star at all: the Orion Nebula, a cloud of gas and dust where new stars are being born. Binoculars make it glow even better."
+      ]
+    },
+    {
+      "heading": "A Christmas-sky tradition",
+      "paragraphs": [
+        "For centuries, families have stepped out after Christmas dinner into the cold, clear air — and Orion has been there waiting. Winter air is often steadier and clearer than summer air, and the long nights mean Orion is up for hours. Find his three-star belt this week and you have found the Hunter who keeps watch over the whole Christmas season."
+      ]
+    }
+  ],
+  "takeaway": "Orion, with his unmistakable three-star belt, is the prominent constellation of the winter sky — December is prime time to find him: look south, find the belt, then the shoulders, knees and the fuzzy star-forming nebula in his sword.",
+  "fiction": false,
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

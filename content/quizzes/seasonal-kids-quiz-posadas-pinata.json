@@ -1,0 +1,56 @@
+{
+  "id": "kids-quiz-seasonal-2026-12-05-posadas-pinata",
+  "scheduledDate": "2031-04-25",
+  "brand": "kids",
+  "prompt": "At Las Posadas celebrations in Mexico, children break a star-shaped piñata. How many points does the traditional star piñata have?",
+  "options": [
+    {
+      "id": "a",
+      "text": "Five"
+    },
+    {
+      "id": "b",
+      "text": "Six"
+    },
+    {
+      "id": "c",
+      "text": "Seven"
+    },
+    {
+      "id": "d",
+      "text": "Eight"
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": "The traditional Las Posadas star piñata has seven points. In the tradition, the seven points represent the seven deadly sins, and breaking the piñata open — spilling out fruit and sweets — celebrates good winning over temptation.",
+  "difficulty": "easy",
+  "ageBands": [
+    "3-5",
+    "6-8"
+  ],
+  "sources": [
+    {
+      "title": "Piñata | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Pi%C3%B1ata",
+      "accessedAt": "2026-12-05"
+    },
+    {
+      "title": "Las Posadas | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Las_Posadas",
+      "accessedAt": "2026-12-05"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-05",
+  "ageGuidance": "Ages 3 to 8, answering with a grown-up.",
+  "materials": [
+    "No materials needed"
+  ],
+  "supervision": "A grown-up reads the question and the answers aloud with the child.",
+  "safetyNotes": [
+    "No safety concerns — this is a read-aloud Christmas quiz."
+  ],
+  "screenFreeExtension": "Count the points on a star together: draw a big star, count its points, then draw seven small stars of your own.",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

@@ -1,0 +1,62 @@
+{
+  "id": "discover-seasonal-2026-12-05-fact-first-christmas-card",
+  "slug": "fact-the-first-christmas-cards-were-printed-in-london-in-1843",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "Fact: the first Christmas cards were printed in London in 1843",
+  "description": "Before 1843, nobody bought a Christmas card — because they did not exist. Then a busy London man named Henry Cole had 1,000 cards printed, and started a tradition. A short, sourced fact card.",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-05",
+  "hero": {
+    "src": "/images/art.webp",
+    "alt": "Paintbrushes, a sketchbook and watercolour paints",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "christmas",
+    "cards",
+    "history",
+    "london",
+    "christmas-seasonal-2026"
+  ],
+  "sources": [
+    {
+      "title": "Christmas card | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Christmas_card",
+      "accessedAt": "2026-12-05"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-05",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 5 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "The fact",
+      "paragraphs": [
+        "The first modern Christmas card was commissioned in London in 1843 by Sir Henry Cole and designed by the artist John Calcott Horsley. Cole was a busy man with too many Christmas letters to write by hand, so he had about 1,000 copies of the card printed and sold — and the design showed a family celebrating together, with scenes of people helping the poor on either side.",
+        "The card carried a simple printed message: 'A Merry Christmas and a Happy New Year to You' — words still written on cards today."
+      ]
+    },
+    {
+      "heading": "From 1,000 cards to billions",
+      "paragraphs": [
+        "Cole's idea caught on slowly at first — cards were expensive — but as printing and postage grew cheaper, sending Christmas cards became a beloved habit across Britain, America and the wider world. Families still display strings of cards at home each December.",
+        "And two of Cole's original 1843 cards are famous survivors: they are kept in museum collections, tiny printed great-grandparents of every card on your mantelpiece."
+      ]
+    }
+  ],
+  "takeaway": "Fact: the first commercial Christmas card was commissioned by Henry Cole, designed by John Calcott Horsley, and printed in London in 1843 — about 1,000 copies, with a message cards still use today.",
+  "fiction": false,
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

@@ -1,0 +1,67 @@
+{
+  "id": "discover-seasonal-2026-12-05-fact-wise-men-house",
+  "slug": "fact-matthew-says-the-wise-men-found-jesus-in-a-house",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "Fact: Matthew says the wise men found Jesus in a house, not a stable",
+  "description": "Christmas cards often show the wise men kneeling at the stable on the first night. But Matthew's Gospel says that when the wise men arrived, they went into a house. A short, sourced fact card.",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-05",
+  "hero": {
+    "src": "/images/words.webp",
+    "alt": "A grand library hall glowing warmly",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "christmas",
+    "bible-fact",
+    "wise-men",
+    "matthew",
+    "christmas-seasonal-2026"
+  ],
+  "sources": [
+    {
+      "title": "Biblical Magi | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Biblical_Magi",
+      "accessedAt": "2026-12-05"
+    },
+    {
+      "title": "Matthew 2 (NIV) | Bible Gateway",
+      "url": "https://www.biblegateway.com/passage/?search=Matthew%202&version=NIV",
+      "accessedAt": "2026-12-05"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-05",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 5 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "The fact",
+      "paragraphs": [
+        "Matthew's Gospel tells the wise men's visit like this: 'On coming to the house, they saw the child with his mother Mary, and they bowed down and worshipped him' (Matthew 2:11). A house — Matthew uses the Greek word oikia — not a stable, and not the manger of the birth night in Luke's account.",
+        "Matthew's account gives no hint that the visit happened on the night of the birth itself. The wise men first go to Jerusalem, speak with King Herod, and only then follow the star to Bethlehem — a journey that takes time."
+      ]
+    },
+    {
+      "heading": "Why the pictures mix the two",
+      "paragraphs": [
+        "Christmas art often combines Matthew and Luke into one scene: Luke's manger, shepherds and angels together with Matthew's star and gift-bearing wise men. It makes a beautiful picture — but the two Gospels each tell their own part. Luke gives the birth in Bethlehem with the manger and the shepherds; Matthew gives the star, the wise men, and a child found in a house.",
+        "So the stable full of visitors is the two stories lovingly woven together — and Matthew's thread of the weaving says 'house'."
+      ]
+    }
+  ],
+  "takeaway": "Fact: Matthew 2:11 says the wise men came to a house to see the child — the crowded stable scene in Christmas art blends Matthew's visit with Luke's birth-night account.",
+  "fiction": false,
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}
