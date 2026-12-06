@@ -64,6 +64,15 @@ form:has(select[name="cadence"] option[value="specific_days"]:checked) .chore-da
 .circles-points{list-style:none;margin:0;padding:0;display:grid;gap:12px}
 .circles-points li{margin:0;padding:14px 16px;background:#fff;border:1px solid #d5e5df;border-radius:6px;font-size:13px;color:#4f5a56}
 .circles-points strong{display:block;font-size:15px;color:var(--plum);margin-bottom:2px}
+.hub-feature{display:grid;grid-template-columns:.85fr 1.15fr;gap:40px;align-items:stretch;background:#f3ecf5;border:1px solid #e4d8e8;border-radius:7px;padding:36px 44px}
+.hub-feature-image{display:block}
+.hub-feature-image img{width:100%;height:100%;object-fit:cover;border-radius:5px}
+.hub-feature h2{font-size:34px;margin-bottom:12px}
+.hub-feature p{font-size:14px;color:#55465c;margin-bottom:16px}
+.hub-points{list-style:none;margin:0 0 20px;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.hub-points li{margin:0;padding:14px 16px;background:#fff;border:1px solid #e4d8e8;border-radius:6px;font-size:13px;color:#55465c}
+.hub-points strong{display:block;font-size:15px;color:var(--plum);margin-bottom:2px}
+@media(max-width:800px){.hub-feature{grid-template-columns:1fr;padding:26px 22px;gap:22px}.hub-feature h2{font-size:28px}.hub-feature-image img{height:240px}.hub-points{grid-template-columns:1fr}}
 @media(max-width:800px){.section{padding-block:40px}.circles-feature{grid-template-columns:1fr;padding:26px 22px;gap:22px}.circles-feature h2{font-size:28px}.header-signin{margin-left:auto;margin-right:8px;order:2}.menu-toggle{order:3}}
 @media(max-width:700px){.content-card .image-link{display:none}.card-meta{margin:6px 0 8px}.content-card h3{font-size:22px;margin-bottom:6px}.content-grid{gap:20px}}
 @media(max-width:580px){.section{padding-block:32px}.share-buttons a,.share-client .button{padding:8px 12px}}
@@ -235,6 +244,9 @@ html[data-theme="dark"] .score-you{background:#7a4495}
 html[data-theme="dark"] .circles-feature{background:#1d2a24;border-color:#33503f}
 html[data-theme="dark"] .circles-feature p{color:#c4d6cc}
 html[data-theme="dark"] .circles-points li{background:#26362d;border-color:#33503f;color:#c4d6cc}
+html[data-theme="dark"] .hub-feature{background:#2a1a36;border-color:#4a3560}
+html[data-theme="dark"] .hub-feature p{color:#d8cbe0}
+html[data-theme="dark"] .hub-points li{background:#352244;border-color:#4a3560;color:#d8cbe0}
 html[data-theme="dark"] .archive-grid article{background:#2a1a36}
 html[data-theme="dark"] .grown-ups,html[data-theme="dark"] .takeaway,html[data-theme="dark"] .activity-info,html[data-theme="dark"] .money-disclaimer{color:#302438}
 html[data-theme="dark"] .grown-ups p,html[data-theme="dark"] .takeaway p,html[data-theme="dark"] .activity-info p{color:#302438}
