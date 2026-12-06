@@ -1,0 +1,59 @@
+{
+  "id": "play-draft-2026-12-06-invent-a-riddle-in-your-",
+  "slug": "invent-a-riddle-in-your-notebook",
+  "brand": "play",
+  "contentType": "article",
+  "title": "Invent a riddle in your notebook: hide the answer in plain sight",
+  "description": "The best riddles are not found in books — they are invented, one clue at a time, in a notebook. Pick something in the room, describe it without naming it, and let the answer hide inside the clues.",
+  "ageBands": [
+    "6-8",
+    "9-12"
+  ],
+  "publishedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-06",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/play.webp",
+    "alt": "A child writing in a notebook",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "riddles",
+    "writing",
+    "games"
+  ],
+  "sources": [
+    {
+      "title": "Riddle | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Riddle",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-06",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 6 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "The three-clue recipe",
+      "paragraphs": [
+        "A riddle is a description with the name removed. Choose an everyday object — a kettle, a shadow, a staircase. Write three clues: what it does, what it looks or sounds like, and one clue that only makes sense once you know the answer. That last, backwards clue is what makes solvers groan with delight.",
+        "Keep the clues honest. A riddle may hide its answer, but it may never lie about it: every clue must be true of the answer, or the game feels like a trick instead of a puzzle."
+      ]
+    },
+    {
+      "heading": "Test it fairly",
+      "paragraphs": [
+        "Read your riddle aloud to someone. If they solve it on the first clue, bury that clue deeper or swap it for a vaguer one. If nobody can solve it even after all three clues, the riddle is too hidden — add one clue that points at the room, the season or the object's job.",
+        "Write the answer upside down at the bottom of the page, keep one riddle per page, and date each one. In a month you will own a riddle book nobody else in the world has."
+      ]
+    }
+  ],
+  "takeaway": "Pick an object, write three honest clues, hide the answer upside down — you have invented a riddle.",
+  "fiction": false
+}

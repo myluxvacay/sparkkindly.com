@@ -1,0 +1,59 @@
+{
+  "id": "discover-draft-2026-12-06-the-sea-turtles-salty-te",
+  "slug": "the-sea-turtles-salty-tears-how-it-drinks-the-sea",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "The sea turtle's salty tears: how it can drink the sea",
+  "description": "A sea turtle spends its life in salt water and even drinks it — yet its body stays fresh inside. The trick is a special salt gland near its eyes, which is why a turtle on the beach can look as if it is crying.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-06",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/oceans.webp",
+    "alt": "A sea turtle swimming underwater",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "sea turtles",
+    "ocean",
+    "adaptation"
+  ],
+  "sources": [
+    {
+      "title": "Sea turtle | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sea_turtle",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-06",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 6 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Drinking the ocean without the salt",
+      "paragraphs": [
+        "Most animals cannot drink seawater: the salt pulls water out of the body and leaves them thirstier. Sea turtles swallow seawater as they feed, but large glands beside their eyes collect the extra salt from their blood and flush it out as a concentrated salty liquid — saltier than the sea itself.",
+        "Those drips running from a turtle's eyes are not sadness. They are the turtle's desalination plant at work, and the same system lets females clear salt while they are on land laying eggs, far from anything fresh to drink."
+      ]
+    },
+    {
+      "heading": "A clue in the design",
+      "paragraphs": [
+        "Sea turtles are not the only ocean animals with this trick — sea birds like gulls and albatrosses drip salt from glands near their beaks. Engineers copy the same idea, in reverse, when they design desalination machines for ships and coastal towns.",
+        "Next time you see a photograph of a 'crying' turtle, read it differently: that glisten is one of the neatest plumbing systems in the animal kingdom, quietly keeping the sea out of the sailor."
+      ]
+    }
+  ],
+  "takeaway": "A sea turtle's 'tears' are extra salt leaving its body through glands near its eyes — how it can safely drink the sea.",
+  "fiction": false
+}

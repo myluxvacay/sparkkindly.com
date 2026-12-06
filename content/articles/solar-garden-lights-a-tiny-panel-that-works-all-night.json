@@ -1,0 +1,59 @@
+{
+  "id": "save-draft-2026-12-06-solar-garden-lights-a-ti",
+  "slug": "solar-garden-lights-a-tiny-panel-that-works-all-night",
+  "brand": "save",
+  "contentType": "article",
+  "title": "Solar garden lights: a tiny panel that works all night",
+  "description": "A solar garden light is a whole power station in miniature: a small panel, a rechargeable battery, a light sensor and an LED, all in a stake you push into the soil. Understanding its day explains every big solar farm too.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-06",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/green.webp",
+    "alt": "Solar panels across a green field",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "solar",
+    "energy",
+    "gardens"
+  ],
+  "sources": [
+    {
+      "title": "Solar lamp | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Solar_lamp",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-06",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 6 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "A day in the life of a garden light",
+      "paragraphs": [
+        "All day, the little panel on top turns sunlight into electricity and stores it in its small rechargeable battery. The light does nothing — it is busy saving. Only when the panel notices darkness does a sensor switch the LED on, spending the day's savings through the night.",
+        "That is why a garden light's position matters more than its price: a stake in all-day shade charges a nearly empty battery and glows feebly by nine o'clock, while the same light in full sun runs till dawn. Winter's short days and long nights are its hardest season, exactly as with the panels on a roof."
+      ]
+    },
+    {
+      "heading": "The same idea, field-sized",
+      "paragraphs": [
+        "Scale the garden light up and you have the solar farm in any green field: panels charging, storage filling, power spent after dark. The physics does not change with size — only the batteries get bigger.",
+        "If a garden light dies, check the simplest things first: a dirty panel, a leaf's shadow, a tired rechargeable battery. Small systems teach big-system thinking better than any diagram."
+      ]
+    }
+  ],
+  "takeaway": "A solar garden light saves sunlight in a battery all day and spends it after dark — a whole solar farm in miniature.",
+  "fiction": false
+}

@@ -1,0 +1,41 @@
+{
+  "id": "grow-quiz-grow-ribbon-thirds-quiz",
+  "scheduledDate": "2031-06-13",
+  "brand": "grow",
+  "prompt": "A ribbon is 90 centimetres long. You cut it into 3 pieces of exactly equal length. How long is each piece?",
+  "options": [
+    {
+      "id": "a",
+      "text": "20 centimetres"
+    },
+    {
+      "id": "b",
+      "text": "30 centimetres"
+    },
+    {
+      "id": "c",
+      "text": "45 centimetres"
+    },
+    {
+      "id": "d",
+      "text": "27 centimetres"
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": "90 divided by 3 is 30, so each of the three equal pieces is 30 centimetres long.",
+  "difficulty": "easy",
+  "ageBands": [
+    "6-8"
+  ],
+  "sources": [
+    {
+      "title": "Division | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Division_(mathematics)",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-06",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

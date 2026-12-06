@@ -1,0 +1,59 @@
+{
+  "id": "play-draft-2026-12-06-why-white-moves-first-in",
+  "slug": "why-white-moves-first-in-chess",
+  "brand": "play",
+  "contentType": "article",
+  "title": "Why does White move first in chess?",
+  "description": "Nobody is born knowing it, but every chess game begins the same way: White moves first. That was not always the rule — it settled into the laws of chess only in the late 1800s, and it gives White a small, real head start.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-06",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/games.webp",
+    "alt": "Wooden chess pieces on a board",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "chess",
+    "history",
+    "rules"
+  ],
+  "sources": [
+    {
+      "title": "First-move advantage in chess | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/First-move_advantage_in_chess",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-06",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 6 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "A rule younger than the game",
+      "paragraphs": [
+        "Chess is well over a thousand years old, but for most of that time either player might start, or the choice went to whoever won a draw of lots. The custom of White always moving first became standard in the late nineteenth century, as tournament chess and published opening books needed one fixed starting point everyone could share.",
+        "Once the rule settled, players noticed something else: moving first is worth a little. White can grab central space and develop pieces a half-move ahead, and at the highest level White wins noticeably more often than Black — not because of the colour, but because of that first step."
+      ]
+    },
+    {
+      "heading": "Playing Black on purpose",
+      "paragraphs": [
+        "The first-move edge is small enough that strong players happily take Black, defend carefully and strike back once White's opening energy fades. Choosing Black in a friendly game is also a kind training exercise: you learn to react, wait and spot plans, instead of always dictating them.",
+        "Next time you set up the wooden pieces, try a house rule for one evening — loser of the last game takes White. It shares the head start around, exactly as players did before the rule was fixed."
+      ]
+    }
+  ],
+  "takeaway": "White moves first by a rule settled in the 1800s — and that first step is a small advantage worth sharing around.",
+  "fiction": false
+}

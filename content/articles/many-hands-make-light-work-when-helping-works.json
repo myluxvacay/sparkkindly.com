@@ -1,0 +1,59 @@
+{
+  "id": "together-draft-2026-12-06-many-hands-make-light-wo",
+  "slug": "many-hands-make-light-work-when-helping-works",
+  "brand": "together",
+  "contentType": "article",
+  "title": "Many hands make light work: when helping in a group really works",
+  "description": "The old proverb says many hands make light work — and it is half true. A group genuinely does finish a shared job faster, but only when everyone can see what their own hands are contributing. Otherwise, strangely, people ease off.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-06",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/kindness.webp",
+    "alt": "Friends stacking their hands together",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "helping",
+    "teamwork",
+    "proverbs"
+  ],
+  "sources": [
+    {
+      "title": "Social loafing | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Social_loafing",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-06",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 6 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "The strange tug-of-war finding",
+      "paragraphs": [
+        "In a classic experiment, people pulling a rope pulled measurably less hard when they believed others were pulling with them than when they pulled alone. Psychologists call it social loafing: when effort is pooled and invisible, each person unconsciously spends a little less of it.",
+        "It is not laziness or bad character — the same effect appears in group singing, group brainstorming and group tidying. Where nobody can tell who did what, everybody does slightly less."
+      ]
+    },
+    {
+      "heading": "Making the proverb true",
+      "paragraphs": [
+        "The fix is not fewer helpers but clearer ones. Name each person's piece of the job before you start: you rake, I bag, Sam carries. Small teams loaf less than big ones, and a job with a visible finish line — this room, this hour — keeps everyone's effort switched on.",
+        "Do that, and the proverb earns itself. Many hands do make light work — when every hand knows exactly which part of the work is its own."
+      ]
+    }
+  ],
+  "takeaway": "Groups finish jobs faster only when each person's share is visible and named — that is what makes many hands make light work.",
+  "fiction": false
+}

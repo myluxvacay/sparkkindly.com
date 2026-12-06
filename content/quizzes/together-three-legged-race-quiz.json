@@ -1,0 +1,42 @@
+{
+  "id": "together-quiz-together-three-legged-race-quiz",
+  "scheduledDate": "2031-06-12",
+  "brand": "together",
+  "prompt": "In a three-legged race, two partners stand side by side. Which of their legs are tied together?",
+  "options": [
+    {
+      "id": "a",
+      "text": "Their two outside legs"
+    },
+    {
+      "id": "b",
+      "text": "The two legs next to each other in the middle"
+    },
+    {
+      "id": "c",
+      "text": "Both legs of the faster runner"
+    },
+    {
+      "id": "d",
+      "text": "Their left legs only, whichever side they stand"
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": "Partners tie the legs that touch in the middle — one partner's right leg to the other's left leg — so the pair has three working 'legs' between them and must step in rhythm.",
+  "difficulty": "easy",
+  "ageBands": [
+    "6-8",
+    "9-12"
+  ],
+  "sources": [
+    {
+      "title": "Three-legged race | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Three-legged_race",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-06",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

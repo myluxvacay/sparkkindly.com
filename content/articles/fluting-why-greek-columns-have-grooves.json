@@ -1,0 +1,59 @@
+{
+  "id": "discover-draft-2026-12-06-fluting-why-greek-column",
+  "slug": "fluting-why-greek-columns-have-grooves",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "Fluting: why Greek columns have long grooves",
+  "description": "Look closely at an ancient Greek column and it is not smooth at all — it is carved with long, shallow grooves running from base to capital. Those grooves are called fluting, and they were decoration, shadow-play and clever engineering all at once.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-06",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/history.webp",
+    "alt": "An ancient stone pillar in grass",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "greece",
+    "architecture",
+    "history"
+  ],
+  "sources": [
+    {
+      "title": "Fluting (architecture) | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Fluting_(architecture)",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-06",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 6 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Grooves that catch the light",
+      "paragraphs": [
+        "Fluting is the set of vertical channels carved into a column's shaft. On a sunlit temple they do something a smooth column cannot: each groove holds a thin line of shadow, so the column reads as a bundle of light and shade that changes as the sun moves. The pillar looks slimmer, taller and more alive.",
+        "The grooves also hide the joins. Greek columns were built from stacked stone drums, and the fluting was often finished after the drums were in place, carving straight over the seams so the pillar looks like one single piece of stone."
+      ]
+    },
+    {
+      "heading": "Two orders, two styles",
+      "paragraphs": [
+        "Doric columns — the sturdy, plain-capitaled kind on the Parthenon — usually have twenty sharp-edged flutes. Ionic columns, slimmer and scroll-topped, have more flutes, separated by thin flat strips. Counting the grooves is a quick way to guess which order a ruined temple belonged to.",
+        "Carving flutes by hand into hard marble was slow, expensive work. That temples bothered tells you the effect mattered: the grooves were not leftover decoration, they were the point."
+      ]
+    }
+  ],
+  "takeaway": "Fluting — the grooves on a Greek column — plays with sunlight, hides the stone joins and tells you which order the temple used.",
+  "fiction": false
+}

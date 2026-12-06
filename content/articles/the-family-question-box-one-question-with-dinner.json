@@ -1,0 +1,59 @@
+{
+  "id": "together-draft-2026-12-06-the-family-question-box-",
+  "slug": "the-family-question-box-one-question-with-dinner",
+  "brand": "together",
+  "contentType": "article",
+  "title": "The family question box: one question with dinner",
+  "description": "Put a small box and a stack of blank slips by the table. Anyone, any day, may drop in a question they genuinely want the family to chew on — and at dinner, one slip comes out. The box does the asking, so nobody has to perform.",
+  "ageBands": [
+    "family",
+    "9-12"
+  ],
+  "publishedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-06",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/family.webp",
+    "alt": "A family holding hands while walking",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "family",
+    "conversation",
+    "questions"
+  ],
+  "sources": [
+    {
+      "title": "Oral history | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Oral_history",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-06",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 6 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "How the box works",
+      "paragraphs": [
+        "Questions must be askable of everyone and answerable by everyone: 'What is the bravest thing you have seen someone do?' 'Which smell takes you straight back to childhood?' 'If our family had a motto, what would it be?' Facts are not the point — stories are, and a good question box is really a story-collecting machine.",
+        "Set two gentle rules. Anyone may pass on a question, no questions asked. And the person answering gets to finish — questions at the table are invitations, not interruptions."
+      ]
+    },
+    {
+      "heading": "Saving what surfaces",
+      "paragraphs": [
+        "You will hear things no direct question would ever reach: a grandparent's first job, a parent's childhood fear, a small child's serious theory of the moon. When a story is too good to lose, ask if you may write it on the back of the slip and keep it in the box.",
+        "Oral historians do exactly this at a grander scale — recording ordinary people's spoken memories before they vanish. Your question box is the family-sized version, and it starts with tonight's dinner."
+      ]
+    }
+  ],
+  "takeaway": "One box, blank slips, one question per dinner — a simple machine for collecting the family stories nobody thinks to tell.",
+  "fiction": false
+}

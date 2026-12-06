@@ -1,0 +1,69 @@
+{
+  "id": "kids-draft-2026-12-06-parts-of-a-book-cover-sp",
+  "slug": "parts-of-a-book-cover-spine-and-pages",
+  "brand": "kids",
+  "contentType": "article",
+  "title": "Parts of a book: cover, spine and pages",
+  "description": "Every book has the same three big parts, like a sandwich. The cover is the outside that keeps it safe. The spine is the strong back that holds it together. The pages are the soft middle where the story lives.",
+  "ageBands": [
+    "3-5",
+    "6-8"
+  ],
+  "publishedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-06",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/kids.webp",
+    "alt": "School books with an apple on top",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "books",
+    "reading",
+    "first facts"
+  ],
+  "sources": [
+    {
+      "title": "Book | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Book",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-06",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 6 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Meet the parts",
+      "paragraphs": [
+        "Pick up a book and hold it gently. The cover is the hard or thick outside — it has the title and a picture that tells you what the book might be about. Turn the book sideways: the skinny back edge is the spine. The spine is like the book's backbone, and it often has the title written small, so books can line up on a shelf and still be found.",
+        "Open the cover and you reach the pages. Pages are thin and turn one by one. The very first pages may tell you who wrote the book and who drew the pictures."
+      ]
+    },
+    {
+      "heading": "Be a book's friend",
+      "paragraphs": [
+        "Books last a long time when we are gentle: clean, dry hands, turning pages from the corner, and never bending the spine backwards. When you finish, close the book softly and put it back with its spine facing out, ready for the next reader.",
+        "Try this: line up three books and read the words on their spines. You are already finding books the way librarians do."
+      ]
+    }
+  ],
+  "takeaway": "Cover outside, spine at the back, pages in the middle — and gentle hands keep a book happy.",
+  "fiction": false,
+  "ageGuidance": "Ages 3-8, with a grown-up reading aloud for younger children.",
+  "materials": [
+    "One or more picture books from home or the library"
+  ],
+  "supervision": "A grown-up reads with the child, helps handle books gently and joins in finding the parts.",
+  "safetyNotes": [
+    "Handle books with clean, dry hands only.",
+    "Never bend a book's spine backwards or pull at its pages."
+  ],
+  "screenFreeExtension": "After reading, play 'find the spine' with three books lined up on a shelf, screens away."
+}

@@ -1,0 +1,41 @@
+{
+  "id": "discover-quiz-discover-new-moon-quiz",
+  "scheduledDate": "2031-06-11",
+  "brand": "discover",
+  "prompt": "The Moon sits exactly between the Earth and the Sun, so the side facing us is dark. What is this phase called?",
+  "options": [
+    {
+      "id": "a",
+      "text": "Full moon"
+    },
+    {
+      "id": "b",
+      "text": "New moon"
+    },
+    {
+      "id": "c",
+      "text": "Crescent moon"
+    },
+    {
+      "id": "d",
+      "text": "Gibbous moon"
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": "When the Moon is between the Earth and the Sun, sunlight lights the far side and the side facing us is dark — that is a new moon.",
+  "difficulty": "medium",
+  "ageBands": [
+    "9-12"
+  ],
+  "sources": [
+    {
+      "title": "New moon | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/New_moon",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-06",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

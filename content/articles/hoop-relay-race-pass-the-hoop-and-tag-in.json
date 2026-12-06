@@ -1,0 +1,68 @@
+{
+  "id": "play-draft-2026-12-06-hoop-relay-race-pass-the",
+  "slug": "hoop-relay-race-pass-the-hoop-and-tag-in",
+  "brand": "play",
+  "contentType": "activity",
+  "title": "Hoop relay race: run the course, pass the hoop, tag in your teammate",
+  "description": "A relay with a twist from the garden course: each runner weaves the cones carrying a hoop, then passes the hoop — not a baton — to the next runner. Drop it or clip a cone and that leg starts again.",
+  "ageBands": [
+    "6-8",
+    "9-12"
+  ],
+  "publishedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-06",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/obstacle.webp",
+    "alt": "Children playing on a backyard obstacle course with cones, hoops and a balance beam",
+    "width": 1200,
+    "height": 800,
+    "credit": "AI-generated image · SparkKindly",
+    "rights": "Generated for SparkKindly; owner-approved for publication on 2026-11-16"
+  },
+  "tags": [
+    "games",
+    "relay",
+    "teamwork"
+  ],
+  "sources": [
+    {
+      "title": "Relay race | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Relay_race",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-06",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 6 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "How the race runs",
+      "paragraphs": [
+        "Split into two teams. Set six cones in a zigzag on grass. The first runner holds a hoop, weaves in and out of the cones and back, then hands the hoop to the next teammate — the handover is the whole game, because a dropped hoop sends the runner back to the start line to begin that leg again.",
+        "Everyone runs once; the first team to finish all its legs, with every handover clean, wins. Shout encouragement, not instructions — each runner has to feel the course for themselves."
+      ]
+    },
+    {
+      "heading": "Fair-play variations",
+      "paragraphs": [
+        "For mixed ages, younger runners weave four cones instead of six. For experts, the hoop must be carried flat on one open palm. Finish with a whole-team leg: everyone holds the hoop together and weaves the course as one long caterpillar — slow, silly and strangely hard to keep in step."
+      ]
+    }
+  ],
+  "takeaway": "Weave the cones, pass the hoop cleanly, tag in your teammate — the handover is where relays are won.",
+  "fiction": false,
+  "materials": [
+    "2 hoops",
+    "6 cones or soft markers per team",
+    "A flat grassy area"
+  ],
+  "supervision": "A grown-up lays out the course on a safe flat surface, judges handovers and supervises all runs.",
+  "safetyNotes": [
+    "Use soft plastic hoops and soft markers only.",
+    "Check the ground for holes, stones and slippery patches before starting, and stop if anyone feels dizzy or unwell."
+  ]
+}

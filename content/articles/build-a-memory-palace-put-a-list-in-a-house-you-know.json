@@ -1,0 +1,59 @@
+{
+  "id": "grow-draft-2026-12-06-build-a-memory-palace-pu",
+  "slug": "build-a-memory-palace-put-a-list-in-a-house-you-know",
+  "brand": "grow",
+  "contentType": "article",
+  "title": "Build a memory palace: put a list in a house you know",
+  "description": "Memory champions do not have bigger brains; they have better furniture. The memory palace — an ancient technique — parks each item on a list in a room of a house you know well, then collects them on a mental walk.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-06",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/mind.webp",
+    "alt": "Resting on a bench at a mountain viewpoint",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "memory",
+    "techniques",
+    "focus"
+  ],
+  "sources": [
+    {
+      "title": "Method of loci | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Method_of_loci",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-06",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 6 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Why places remember for you",
+      "paragraphs": [
+        "Your brain is far better at remembering places than lists — finding your way around a familiar house takes no effort at all. The method of loci, used since ancient Rome, borrows that power: link each thing to remember with a spot on a route you could walk blindfolded.",
+        "Make each link a little ridiculous. Need milk, batteries and stamps? Picture a cow standing in your hallway, a giant battery blocking the kitchen door, and a stamp stuck to the bathroom mirror. The sillier the scene, the stickier it is."
+      ]
+    },
+    {
+      "heading": "Try it tonight",
+      "paragraphs": [
+        "Start with five items and one short route: front door, hallway, kitchen, stairs, bedroom. Place one item in each spot, walk the route twice in your mind, then say the list forwards — and, for the real magic trick, backwards, collecting the items in reverse.",
+        "Once five feels easy, add rooms rather than effort. Speakers in the ancient world memorised whole speeches this way, one idea per room. Your shopping list does not stand a chance of being forgotten."
+      ]
+    }
+  ],
+  "takeaway": "Park each item in a room of a house you know, then walk through and collect them — the memory palace in five minutes.",
+  "fiction": false
+}

@@ -1,0 +1,59 @@
+{
+  "id": "discover-draft-2026-12-06-why-stars-shine-in-diffe",
+  "slug": "why-stars-shine-in-different-colours",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "Why stars shine in different colours: blue, white, gold and red",
+  "description": "Stars are not all white. Look carefully on a dark night and some burn blue-white, some golden, and a few glow a deep orange-red. A star's colour is a thermometer you can read from millions of kilometres away.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-06",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/space.webp",
+    "alt": "A starry sky over snowy mountains",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "stars",
+    "space",
+    "colour"
+  ],
+  "sources": [
+    {
+      "title": "Stellar classification | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Stellar_classification",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-06",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 6 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Colour means temperature",
+      "paragraphs": [
+        "The hottest stars shine blue or blue-white — their surfaces can be tens of thousands of degrees. Medium stars like our Sun shine yellow-white at about 5,500 degrees on the surface. The coolest visible stars glow orange or red, at roughly half the Sun's surface temperature — still hot enough to melt any metal, just cooler by star standards.",
+        "It works like a fire or a heating element: red-hot is the coolest glow, then orange, then yellow, then white, then blue-white at the fiercest heat. A star's colour is that same scale written across the sky."
+      ]
+    },
+    {
+      "heading": "Reading the night sky",
+      "paragraphs": [
+        "Try it on a clear night away from streetlights. The bright stars of Orion show the contrast side by side: blue-white Rigel at the hunter's foot and orange-red Betelgeuse at his shoulder, two stars of the same picture at very different temperatures.",
+        "Your eyes see star colours best in genuinely dark places — one more reason snowy mountains and desert skies put on a better show than a lit-up town. Give your eyes twenty minutes to adjust, and the colours sharpen."
+      ]
+    }
+  ],
+  "takeaway": "A star's colour is its temperature: red is coolest, then orange, yellow-white, and blue-white for the hottest stars of all.",
+  "fiction": false
+}

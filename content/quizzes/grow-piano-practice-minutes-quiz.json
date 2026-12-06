@@ -1,0 +1,42 @@
+{
+  "id": "grow-quiz-grow-piano-practice-minutes-quiz",
+  "scheduledDate": "2031-06-14",
+  "brand": "grow",
+  "prompt": "You practise piano for exactly 20 minutes a day, 6 days in a row. How many minutes have you practised in total?",
+  "options": [
+    {
+      "id": "a",
+      "text": "100 minutes"
+    },
+    {
+      "id": "b",
+      "text": "110 minutes"
+    },
+    {
+      "id": "c",
+      "text": "120 minutes"
+    },
+    {
+      "id": "d",
+      "text": "140 minutes"
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": "20 minutes multiplied by 6 days is 120 minutes — two full hours of practice across the six days.",
+  "difficulty": "easy",
+  "ageBands": [
+    "6-8",
+    "9-12"
+  ],
+  "sources": [
+    {
+      "title": "Multiplication | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Multiplication",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-06",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

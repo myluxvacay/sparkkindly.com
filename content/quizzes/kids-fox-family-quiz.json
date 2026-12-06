@@ -1,0 +1,52 @@
+{
+  "id": "kids-quiz-kids-fox-family-quiz",
+  "scheduledDate": "2031-06-17",
+  "brand": "kids",
+  "prompt": "A fox is in the same animal family as one of these pets. Which one?",
+  "options": [
+    {
+      "id": "a",
+      "text": "A cat"
+    },
+    {
+      "id": "b",
+      "text": "A dog"
+    },
+    {
+      "id": "c",
+      "text": "A rabbit"
+    },
+    {
+      "id": "d",
+      "text": "A goldfish"
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": "Foxes belong to the dog family, just like pet dogs and wolves. A fox is a small, wild cousin of the dog.",
+  "difficulty": "easy",
+  "ageBands": [
+    "3-5",
+    "6-8"
+  ],
+  "sources": [
+    {
+      "title": "Red fox | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Red_fox",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-06",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "ageGuidance": "Ages 3-8, with a grown-up reading the question aloud.",
+  "materials": [
+    "Just a grown-up to read the question aloud"
+  ],
+  "supervision": "A grown-up reads the question and choices aloud and talks through the answer.",
+  "safetyNotes": [
+    "This is a talk-and-answer quiz — no materials or movement needed.",
+    "Keep it playful; every guess gets a kind response."
+  ],
+  "screenFreeExtension": "After the quiz, make fox ears with your hands and practise quiet fox steps around the room."
+}
