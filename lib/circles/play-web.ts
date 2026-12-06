@@ -65,8 +65,7 @@ export async function loadScoresPage(db: Db, token: string, slug: string, now: D
   return tallies ? { status: 'ok', circle: named(v.circle), tallies } : { status: 'not_found' };
 }
 
-export async function loadInterestsPage(db: Db, token: string, slug: string): Promise<InterestsPage> {
-  const now = new Date();
+export async function loadInterestsPage(db: Db, token: string, slug: string, now: Date): Promise<InterestsPage> {
   const v = await viewerOf(db, token, slug, now);
   if ('status' in v) return v;
   if (v.profileId !== null) return { status: 'child' };

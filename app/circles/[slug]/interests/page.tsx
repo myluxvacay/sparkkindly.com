@@ -34,7 +34,7 @@ function Boxes({ name, choices, picked, disabled }: { name: string; choices: Cho
 export default async function CircleInterestsPage({ params, searchParams }: Props) {
   const [{ slug }, { r }] = await Promise.all([params, searchParams]);
   const token = (await cookies()).get(ACCOUNT_COOKIE)?.value ?? '';
-  const page = await loadInterestsPage(getDb(), token, slug);
+  const page = await loadInterestsPage(getDb(), token, slug, new Date());
   if (page.status === 'sign_in') return redirect('/account/sign-in/');
   if (page.status === 'child') return redirect(PLAYING_PAGE);
   if (page.status !== 'ok') return notFound();
