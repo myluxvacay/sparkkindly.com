@@ -71,7 +71,7 @@ afterEach(() => {
 const loaders = (token: string, slug: string) => ({
   set: () => loadSetPage(db, token, slug, NOW),
   scores: () => loadScoresPage(db, token, slug, NOW),
-  interests: () => loadInterestsPage(db, token, slug),
+  interests: () => loadInterestsPage(db, token, slug, NOW),
 });
 
 describe('flags and membership', () => {
@@ -126,7 +126,7 @@ describe('the set and scores pages', () => {
     expect(scores.status === 'ok' && scores.tallies.day.find((r) => r.you)?.name).toBe('Mia');
     expect(await loadSetPage(db, mum.session, other.slug, NOW)).toEqual({ status: 'not_found' });
     expect(await loadScoresPage(db, mum.session, other.slug, NOW)).toEqual({ status: 'not_found' });
-    expect(await loadInterestsPage(db, mum.session, c.slug)).toEqual({ status: 'child' });
+    expect(await loadInterestsPage(db, mum.session, c.slug, NOW)).toEqual({ status: 'child' });
     expect((await saveCircleInterestsRequest(post([['world', String(f.worlds.a)]], mum.session), deps(), c.slug)).status).toBe(403);
     expect(await getCircleInterests(db, mum.id, c.slug)).toEqual({ worldIds: [], topicIds: [] });
   });
@@ -147,7 +147,7 @@ describe('interests', () => {
     expect(where(await saveCircleInterestsRequest(post([['world', String(f.worlds.b)]], bea.session), deps(), c.slug))).toEqual(back('not-owner'));
     expect((await saveCircleInterestsRequest(post([], mum.session, 'https://evil.example'), deps(), c.slug)).status).toBe(403);
     expect(await getCircleInterests(db, mum.id, c.slug)).toEqual({ worldIds: [f.worlds.a], topicIds: [f.topics.x] });
-    const page = await loadInterestsPage(db, bea.session, c.slug);
+    const page = await loadInterestsPage(db, bea.session, c.slug, NOW);
     expect(page.status === 'ok' && [page.isOwner, page.interests]).toEqual([false, { worldIds: [f.worlds.a], topicIds: [f.topics.x] }]);
     expect(JSON.stringify(page)).not.toContain('@');
   });
