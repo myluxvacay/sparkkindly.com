@@ -1,0 +1,56 @@
+{
+  "id": "kids-quiz-seasonal-2026-12-06-do-not-be-afraid",
+  "scheduledDate": "2031-04-28",
+  "brand": "kids",
+  "prompt": "In Luke's Christmas story, an angel appeared to shepherds in the fields at night. What did the angel say to them first?",
+  "options": [
+    {
+      "id": "a",
+      "text": "Do not be afraid"
+    },
+    {
+      "id": "b",
+      "text": "Follow that star"
+    },
+    {
+      "id": "c",
+      "text": "Sing a song"
+    },
+    {
+      "id": "d",
+      "text": "Go to sleep"
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": "The shepherds were frightened by the angel and the shining glory around them, so the angel's first words were gentle ones: 'Do not be afraid. I bring you good news that will cause great joy for all the people' (Luke 2:10) — the good news that a baby had been born in Bethlehem.",
+  "difficulty": "easy",
+  "ageBands": [
+    "3-5",
+    "6-8"
+  ],
+  "sources": [
+    {
+      "title": "Luke 2 (NIV) | Bible Gateway",
+      "url": "https://www.biblegateway.com/passage/?search=Luke%202&version=NIV",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Annunciation to the shepherds | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Annunciation_to_the_shepherds",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-06",
+  "ageGuidance": "Ages 3 to 8, answering with a grown-up.",
+  "materials": [
+    "No materials needed"
+  ],
+  "supervision": "A grown-up reads the question and the answers aloud with the child.",
+  "safetyNotes": [
+    "No safety concerns — this is a read-aloud Christmas quiz."
+  ],
+  "screenFreeExtension": "Act out the moment together: one person is the angel with the kind first words, and the others are the surprised shepherds.",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

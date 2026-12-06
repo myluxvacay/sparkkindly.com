@@ -1,0 +1,48 @@
+{
+  "id": "discover-quiz-seasonal-2026-12-06-st-nicholas-shoe",
+  "scheduledDate": "2031-04-26",
+  "brand": "discover",
+  "prompt": "In the Netherlands, St Nicholas Day is celebrated on 6 December. The night before, children leave out a shoe — what do they hope St Nicholas will fill it with?",
+  "options": [
+    {
+      "id": "a",
+      "text": "Sweets and small treats"
+    },
+    {
+      "id": "b",
+      "text": "Snow"
+    },
+    {
+      "id": "c",
+      "text": "Homework"
+    },
+    {
+      "id": "d",
+      "text": "New socks"
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": "For Sinterklaas, Dutch children traditionally leave a shoe out — often by the fireplace or door, sometimes with a carrot or hay for St Nicholas's horse — hoping to find it filled with sweets and small treats, such as chocolate letters and spiced biscuits, on St Nicholas morning.",
+  "difficulty": "easy",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "sources": [
+    {
+      "title": "Saint Nicholas Day | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Saint_Nicholas_Day",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Sinterklaas | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sinterklaas",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-06",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

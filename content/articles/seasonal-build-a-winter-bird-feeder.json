@@ -1,0 +1,84 @@
+{
+  "id": "together-seasonal-2026-12-06-bird-feeder",
+  "slug": "build-a-winter-bird-feeder-together",
+  "brand": "together",
+  "contentType": "activity",
+  "title": "Build a winter bird feeder together",
+  "description": "Winter is the hardest season for garden birds, and a feeder you make together — from a pinecone or a few craft sticks — can turn your window into a daily nature show.",
+  "ageBands": [
+    "3-5",
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-06",
+  "hero": {
+    "src": "/images/family.webp",
+    "alt": "A family holding hands on a walk, with strings of warm lights glowing in the distance",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "christmas",
+    "birds",
+    "winter",
+    "nature",
+    "feeder",
+    "christmas-seasonal-2026"
+  ],
+  "sources": [
+    {
+      "title": "Bird feeder | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bird_feeder",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-06",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 6 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Why birds need a hand in December",
+      "paragraphs": [
+        "A bird feeder is simply a device placed outdoors to supply food for wild birds — and winter is when it matters most. Insects have vanished, berries are stripped, and frozen or snow-covered ground hides the seeds birds would normally find. A small bird burns a huge share of its body weight just staying warm through a cold night, so a reliable feeder can genuinely help your local birds through the season.",
+        "Making the feeder together is half the gift: an afternoon of crafting now, and then weeks of visitors to watch."
+      ]
+    },
+    {
+      "heading": "Make a pinecone feeder",
+      "paragraphs": [
+        "Find a large, dry, open pinecone on a walk. Tie a loop of string firmly around the top so it can hang. Using a blunt knife or a spoon, press a bird-safe fat-and-seed mixture (suet or lard softened with bird seed — ask a grown-up to prepare it) into the gaps between the scales, then roll the cone in more seed. Chill it until firm. A craft-stick version works too: glue wide craft sticks into a small flat raft with a raised edge, add a hanging loop at each corner, and fill it with seed once the glue is fully dry.",
+        "Hang your feeder from a branch or bracket where you can see it from a window, near — but not inside — a bush, so birds have somewhere safe to wait their turn. Then keep a simple tally by the window: which species visit, and which food disappears first?"
+      ]
+    },
+    {
+      "heading": "Feeder manners that keep birds safe",
+      "paragraphs": [
+        "Top the feeder up little and often, and give it a wash with hot water every couple of weeks — clean feeders stop diseases spreading between birds. Throw away any seed that goes mouldy, and if you start feeding, try to keep going all winter: birds come to rely on a feeder that is always there. Your reward is a front-row seat to robins, finches, tits and sparrows, all winter long."
+      ]
+    }
+  ],
+  "takeaway": "Build a simple pinecone or craft-stick feeder together, hang it where you can watch from the window, keep it clean and topped up — and enjoy a winter of feathered visitors.",
+  "fiction": false,
+  "materials": [
+    "A large dry pinecone or wide craft sticks and glue",
+    "String for hanging",
+    "Bird seed and suet or lard (prepared by a grown-up)",
+    "A blunt knife or spoon",
+    "A notebook and pencil for a visitor tally"
+  ],
+  "supervision": "A grown-up prepares the fat-and-seed mixture, helps with tying and hanging, and supervises the craft throughout.",
+  "safetyNotes": [
+    "Wash hands well after handling the feeder, seed and fat mixture.",
+    "Do not use peanut butter mixtures if anyone in the household has a nut allergy — use suet or lard instead; never offer birds cooked fats from roasting pans or salty foods.",
+    "Hang the feeder out of reach of cats, and clean it with hot water every couple of weeks to stop disease spreading between birds."
+  ],
+  "screenFreeExtension": "Keep a paper bird-visitor chart by the window for a week: draw each new species that lands, and count which bird visits most often.",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

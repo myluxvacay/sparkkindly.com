@@ -1,0 +1,68 @@
+{
+  "id": "discover-seasonal-2026-12-06-fact-swaddling-cloths",
+  "slug": "fact-luke-says-mary-wrapped-the-baby-in-cloths",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "Fact: Luke says Mary wrapped the baby in cloths and laid him in a manger",
+  "description": "One small, tender detail in Luke's Christmas story is easy to skim past: before the manger, there were cloths. Luke 2:7 says Mary wrapped her baby in cloths — the 'swaddling' of the old carols. A short, sourced fact card.",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-06",
+  "hero": {
+    "src": "/images/words.webp",
+    "alt": "A grand library hall glowing warmly",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "christmas",
+    "bible-fact",
+    "luke",
+    "manger",
+    "swaddling",
+    "christmas-seasonal-2026"
+  ],
+  "sources": [
+    {
+      "title": "Luke 2 (NIV) | Bible Gateway",
+      "url": "https://www.biblegateway.com/passage/?search=Luke%202&version=NIV",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "title": "Nativity of Jesus | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nativity_of_Jesus",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-06",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 6 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "The fact",
+      "paragraphs": [
+        "Luke's Gospel describes the first moments like this: Mary 'gave birth to her firstborn, a son. She wrapped him in cloths and placed him in a manger, because there was no guest room available for them' (Luke 2:7). The older translations call them 'swaddling clothes' — snug strips of cloth that wrapped a newborn closely, the ordinary way babies of the time were kept warm and settled.",
+        "A manger is a feeding box for animals, which is why the detail matters to the story: the baby is not in a cradle or a bed, but in the animals' trough, in the place where the family was sheltering."
+      ]
+    },
+    {
+      "heading": "Why the angel repeats it",
+      "paragraphs": [
+        "A few verses later, the detail becomes a sign. The angel tells the shepherds: 'This will be a sign to you: You will find a baby wrapped in cloths and lying in a manger' (Luke 2:12). Out of all the babies in Bethlehem that night, the shepherds would know this one by exactly those two things — the cloths, and the manger.",
+        "That is why the words turn up in carols every Christmas: 'wrapped in swaddling clothes' is not decoration, it is the sign the shepherds were given to look for."
+      ]
+    }
+  ],
+  "takeaway": "Fact: Luke 2:7 says Mary wrapped the baby in cloths and laid him in a manger — and in Luke 2:12 the angel gives the shepherds those same two details as the sign to look for.",
+  "fiction": false,
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

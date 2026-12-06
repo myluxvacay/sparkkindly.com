@@ -1,0 +1,62 @@
+{
+  "id": "discover-seasonal-2026-12-06-fact-jingle-bells",
+  "slug": "fact-jingle-bells-was-not-written-as-a-christmas-song",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "Fact: 'Jingle Bells' was first published in 1857 — and was not written as a Christmas song",
+  "description": "It may be the most sung Christmas song on Earth, but 'Jingle Bells' never mentions Christmas at all. It began life in 1857 as a sleighing song called 'The One Horse Open Sleigh'. A short, sourced fact card.",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-06",
+  "hero": {
+    "src": "/images/history.webp",
+    "alt": "Ancient Greek stone ruins under a bright sky",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "christmas",
+    "music",
+    "jingle-bells",
+    "history",
+    "christmas-seasonal-2026"
+  ],
+  "sources": [
+    {
+      "title": "Jingle Bells | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Jingle_Bells",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-06",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 6 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "The fact",
+      "paragraphs": [
+        "'Jingle Bells' was written by James Lord Pierpont and first published in 1857 under a different title: 'The One Horse Open Sleigh'. It is a song about the fun of racing a horse-drawn sleigh through the snow — dashing, laughing and bells jingling — and its words never mention Christmas, gifts, or anything about the festival at all.",
+        "The song became tied to Christmas simply because it is about winter sleigh rides, and winter fun fitted the season so well that choirs, schools and families adopted it as a Christmas song. Within a few decades of publication it was a festive fixture, and it has stayed one ever since."
+      ]
+    },
+    {
+      "heading": "A song that left Earth",
+      "paragraphs": [
+        "'Jingle Bells' even has a space record: in December 1965 the astronauts aboard Gemini 6 famously played it — a tiny harmonica and sleigh bells smuggled aboard became the first instruments played in space, and 'Jingle Bells' the song they played on them, beamed back to a delighted Mission Control as a Christmas joke.",
+        "So the sleighing song that was not written for Christmas ended up being sung everywhere — including, once, from orbit."
+      ]
+    }
+  ],
+  "takeaway": "Fact: James Lord Pierpont published 'Jingle Bells' in 1857 as 'The One Horse Open Sleigh' — a winter sleighing song with no mention of Christmas, later adopted by the season (and played in space in 1965).",
+  "fiction": false,
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

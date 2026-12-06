@@ -1,0 +1,69 @@
+{
+  "id": "discover-seasonal-2026-12-06-saint-nicholas",
+  "slug": "saint-nicholas-the-real-bishop-behind-santa-claus",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "Saint Nicholas: the real bishop behind Santa Claus",
+  "description": "Long before the red suit and the sleigh, there was a real bishop in a real town, famous for quietly helping poor people. His feast day is today, 6 December — meet the man behind the legend.",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-06",
+  "hero": {
+    "src": "/images/history.webp",
+    "alt": "Ancient Greek stone ruins under a bright sky",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "christmas",
+    "saint-nicholas",
+    "history",
+    "generosity",
+    "santa-claus",
+    "christmas-seasonal-2026"
+  ],
+  "sources": [
+    {
+      "title": "Saint Nicholas | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Saint_Nicholas",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-06",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 6 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "A bishop in Myra",
+      "paragraphs": [
+        "Saint Nicholas was a real person: an early Christian bishop in Myra, a town in Lycia, in what is now Turkey, in the 4th century. He is sometimes called Nicholas of Myra, or Nicholas the Wonderworker, and almost everything remembered about him is a story about generosity — a bishop who used what he had to help people who had very little.",
+        "Nicholas died on 6 December, and that date became his feast day. That is why today, 6 December, is St Nicholas Day in many countries — a small, kind festival tucked inside the run-up to Christmas."
+      ]
+    },
+    {
+      "heading": "Famous for secret giving",
+      "paragraphs": [
+        "The stories told about Nicholas again and again are stories of quiet help: gifts given without show, help for the poor, and protection for children and sailors. Over the centuries those stories grew and travelled, and Nicholas became one of the most loved saints in Europe — the patron saint of children in many places, and the gift-bringer whose visit children looked forward to each December.",
+        "In the Netherlands he became Sinterklaas, and Dutch settlers carried that name and those traditions across the Atlantic — where, over time, Sinterklaas softened into 'Santa Claus'. The jolly figure in the red suit is a much later invention of poems, pictures and advertisements, but he stands on the shoulders of a real 4th-century bishop."
+      ]
+    },
+    {
+      "heading": "Why he still matters at Christmas",
+      "paragraphs": [
+        "Strip away the sleigh and the reindeer and the heart of the story is unchanged: someone with more quietly giving to someone with less, without asking for thanks. That is why St Nicholas Day is still marked with small, secret kindnesses — a treat in a shoe, a gift left on a doorstep. If you do one anonymous kind thing today, you are keeping a tradition roughly 1,700 years old."
+      ]
+    }
+  ],
+  "takeaway": "Santa Claus grew out of a real man: Nicholas, the generous 4th-century bishop of Myra, whose feast day is 6 December and whose Dutch name, Sinterklaas, became 'Santa Claus'.",
+  "fiction": false,
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

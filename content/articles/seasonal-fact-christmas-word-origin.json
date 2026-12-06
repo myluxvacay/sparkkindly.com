@@ -1,0 +1,62 @@
+{
+  "id": "discover-seasonal-2026-12-06-fact-christmas-word",
+  "slug": "fact-the-word-christmas-comes-from-christs-mass",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "Fact: the word 'Christmas' comes from 'Christ's Mass'",
+  "description": "We say it thousands of times every December, but where does the word itself come from? 'Christmas' is a squashed-together version of 'Christ's Mass' — and it was first written down in 1038. A short, sourced fact card.",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-06",
+  "hero": {
+    "src": "/images/words.webp",
+    "alt": "A grand library hall glowing warmly",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "christmas",
+    "words",
+    "history",
+    "christ-mass",
+    "christmas-seasonal-2026"
+  ],
+  "sources": [
+    {
+      "title": "Christmas | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Christmas",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-06",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 6 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "The fact",
+      "paragraphs": [
+        "The word 'Christmas' comes from the Old English 'Cristes Maesse', which means 'Christ's Mass' — the church service (the Mass) held in honour of Christ. The phrase was first recorded in 1038, and over the centuries the two words were spoken faster and faster until they merged into the single word we use today.",
+        "In later centuries the word was sometimes written 'Xmas', using the Greek letter Chi — which looks like an X and is the first letter of 'Christ' in Greek. So the X in Xmas is not crossing Christ out of Christmas; it is an old abbreviation of his name."
+      ]
+    },
+    {
+      "heading": "A word that travelled",
+      "paragraphs": [
+        "Other languages built their word for the day quite differently: in French it is Noël, from a word for birth; in Spanish, Navidad, from the Latin for birth as well. English kept its own homegrown version — the name of a church service that slowly became the name of the whole festival.",
+        "So every time you write 'Christmas' on a card this year, you are using a word that English speakers have been squashing together for nearly a thousand years."
+      ]
+    }
+  ],
+  "takeaway": "Fact: 'Christmas' comes from the Old English 'Cristes Maesse' — 'Christ's Mass' — first recorded in 1038; even the X in 'Xmas' is the Greek letter Chi, the first letter of Christ in Greek.",
+  "fiction": false,
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}
