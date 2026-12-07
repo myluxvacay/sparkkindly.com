@@ -1,0 +1,43 @@
+{
+  "id": "discover-quiz-seasonal-2026-12-07-japan-kfc",
+  "scheduledDate": "2031-04-29",
+  "brand": "discover",
+  "prompt": "In Japan, one fast-food meal has become a famous Christmas tradition, ordered in party buckets for Christmas Eve. What is it?",
+  "options": [
+    {
+      "id": "a",
+      "text": "Fried chicken from KFC"
+    },
+    {
+      "id": "b",
+      "text": "Burgers and fries"
+    },
+    {
+      "id": "c",
+      "text": "Pizza"
+    },
+    {
+      "id": "d",
+      "text": "Sushi platters"
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": "In Japan, eating KFC at Christmas became a widely practised custom after KFC Japan promoted fried chicken 'party barrels' as a Christmas meal from 1970 and expanded the 'Kentucky for Christmas' campaign nationwide in 1974. Christmas Eve KFC sales now account for nearly five percent of KFC Japan's annual revenue.",
+  "difficulty": "easy",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "sources": [
+    {
+      "title": "KFC in Japan | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/KFC_in_Japan",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-07",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

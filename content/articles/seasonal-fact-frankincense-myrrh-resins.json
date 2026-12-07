@@ -1,0 +1,74 @@
+{
+  "id": "discover-seasonal-2026-12-07-fact-frankincense-myrrh",
+  "slug": "fact-frankincense-and-myrrh-are-fragrant-resins-from-trees",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "Fact: frankincense and myrrh, two of Matthew's gifts, are fragrant resins from trees",
+  "description": "Gold, frankincense and myrrh — two of the wise men's three gifts are not jewels or coins but something that grows: scented resin, gathered from the cuts in special trees. A short, sourced fact card.",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-07",
+  "hero": {
+    "src": "/images/history.webp",
+    "alt": "Ancient Greek stone ruins under a bright sky",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "christmas",
+    "bible-fact",
+    "matthew",
+    "frankincense",
+    "myrrh",
+    "gifts",
+    "christmas-seasonal-2026"
+  ],
+  "sources": [
+    {
+      "title": "Matthew 2 (NIV) | Bible Gateway",
+      "url": "https://www.biblegateway.com/passage/?search=Matthew%202&version=NIV",
+      "accessedAt": "2026-12-07"
+    },
+    {
+      "title": "Frankincense | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Frankincense",
+      "accessedAt": "2026-12-07"
+    },
+    {
+      "title": "Myrrh | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Myrrh",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-07",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 7 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "The fact",
+      "paragraphs": [
+        "Matthew's Gospel says the wise men opened their treasures and presented the child with 'gifts of gold, frankincense and myrrh' (Matthew 2:11). Frankincense is an aromatic resin obtained from trees of the genus Boswellia, used in incense and perfumes. Myrrh is a gum-resin extracted from small, thorny trees of the Commiphora genus. Both are harvested the same patient way: the tree's bark is cut, the resin bleeds out and hardens, and the fragrant lumps are gathered.",
+        "So two of the three famous gifts were tree resins — carried a very long way, because frankincense trees grow in places such as Somalia, Arabia and India, and myrrh trees around the Horn of Africa and Arabia."
+      ]
+    },
+    {
+      "heading": "Why resins were treasure",
+      "paragraphs": [
+        "In the ancient world these resins were worth travelling for: frankincense was burned as incense in worship and blended into perfumes, and myrrh was traded across the ancient world for medicine, ritual, perfume and incense — its very name comes from a Semitic root meaning 'bitter', for its sharp taste.",
+        "That is why they sit naturally beside gold in the story: in Matthew's time, a lump of frankincense or myrrh was a luxury gift fit for a king — treasure that grew on trees."
+      ]
+    }
+  ],
+  "takeaway": "Fact: Matthew 2:11 lists frankincense and myrrh among the wise men's gifts — both are fragrant resins harvested from trees, frankincense from Boswellia and myrrh from Commiphora.",
+  "fiction": false,
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

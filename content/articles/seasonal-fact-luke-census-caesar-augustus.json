@@ -1,0 +1,68 @@
+{
+  "id": "discover-seasonal-2026-12-07-fact-luke-census",
+  "slug": "fact-lukes-story-begins-with-a-census-ordered-by-caesar-augustus",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "Fact: Luke's story begins with a census ordered by Caesar Augustus",
+  "description": "The Christmas story in Luke does not start with angels or a baby — it starts with paperwork. Luke 2:1-2 opens with a census ordered by the emperor himself. A short, sourced fact card.",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-07",
+  "hero": {
+    "src": "/images/words.webp",
+    "alt": "A grand library hall glowing warmly",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "christmas",
+    "bible-fact",
+    "luke",
+    "census",
+    "caesar-augustus",
+    "christmas-seasonal-2026"
+  ],
+  "sources": [
+    {
+      "title": "Luke 2 (NIV) | Bible Gateway",
+      "url": "https://www.biblegateway.com/passage/?search=Luke%202&version=NIV",
+      "accessedAt": "2026-12-07"
+    },
+    {
+      "title": "Census of Quirinius | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Census_of_Quirinius",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-07",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 7 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "The fact",
+      "paragraphs": [
+        "Luke's Gospel opens the Christmas story like this: 'In those days Caesar Augustus issued a decree that a census should be taken of the entire Roman world. (This was the first census that took place while Quirinius was governor of Syria.) And everyone went to their own town to register' (Luke 2:1-3). A census is a count of all the people — the emperor wanted everyone counted, and counted in their own town.",
+        "That one decree is what moves the whole story: it is why Joseph and Mary travel from Nazareth to Bethlehem, and why the baby is born there rather than at home."
+      ]
+    },
+    {
+      "heading": "Why Luke names the emperor",
+      "paragraphs": [
+        "Caesar Augustus was the first Roman emperor, and Quirinius was the governor of the Roman province of Syria — Luke pins his story to real rulers and a real Roman practice, the census taken so the empire could tax and administer its provinces.",
+        "Historians still discuss exactly how Luke's dating fits the known dates of Quirinius's governorship and of Herod the Great, and the Census of Quirinius page sets out that discussion in detail. What is not in doubt is what Luke says: in his telling, the biggest ruler on Earth issues an order — and, without knowing it, sets the Christmas journey in motion."
+      ]
+    }
+  ],
+  "takeaway": "Fact: Luke 2:1-2 says Caesar Augustus ordered a census of the entire Roman world, taken while Quirinius was governor of Syria — the decree that sends Joseph and Mary to Bethlehem.",
+  "fiction": false,
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

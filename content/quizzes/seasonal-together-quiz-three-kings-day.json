@@ -1,0 +1,43 @@
+{
+  "id": "together-quiz-seasonal-2026-12-07-three-kings-day",
+  "scheduledDate": "2031-04-30",
+  "brand": "together",
+  "prompt": "Three Kings Day — the feast of Epiphany, remembering the wise men's visit to the child Jesus — is celebrated on which date?",
+  "options": [
+    {
+      "id": "a",
+      "text": "6 January"
+    },
+    {
+      "id": "b",
+      "text": "25 December"
+    },
+    {
+      "id": "c",
+      "text": "1 January"
+    },
+    {
+      "id": "d",
+      "text": "26 December"
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": "Epiphany, also called Three Kings' Day in some traditions, has its traditional date on 6 January. In Western Christianity the feast principally commemorates the visit of the Magi — the wise men — to the Christ child, and popular customs include Three Kings Cake and chalking the door.",
+  "difficulty": "medium",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "sources": [
+    {
+      "title": "Epiphany (holiday) | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Epiphany_(holiday)",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-07",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

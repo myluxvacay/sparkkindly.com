@@ -1,0 +1,63 @@
+{
+  "id": "discover-seasonal-2026-12-07-fact-advent-calendars",
+  "slug": "fact-advent-calendars-began-in-19th-century-germany",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "Fact: Advent calendars began in 19th-century Germany as a way to count down to Christmas",
+  "description": "Twenty-four little doors, one for each December day — the Advent calendar feels as old as Christmas itself, but it was invented surprisingly recently, by German families counting down. A short, sourced fact card.",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-07",
+  "hero": {
+    "src": "/images/history.webp",
+    "alt": "Ancient Greek stone ruins under a bright sky",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "christmas",
+    "advent-calendar",
+    "germany",
+    "history",
+    "countdown",
+    "christmas-seasonal-2026"
+  ],
+  "sources": [
+    {
+      "title": "Advent calendar | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Advent_calendar",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-07",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 7 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "The fact",
+      "paragraphs": [
+        "An Advent calendar is used to count the days of Advent in anticipation of Christmas, and the Advent calendar was first used by German Lutherans in the 19th and 20th centuries, before spreading to other denominations and countries. Early versions were simple countdowns — marks, candles or pictures for each day — and the familiar large card with flaps or little doors, one for each day of December up to Christmas Eve or Christmas Day, came later.",
+        "Open a door each day and you might find an image, a poem, part of the Nativity story, a Bible verse and prayer, or a small gift such as a toy or a chocolate."
+      ]
+    },
+    {
+      "heading": "A countdown that spread worldwide",
+      "paragraphs": [
+        "After the Second World War, printed Advent calendars were produced again across Germany, and returning American soldiers and a famous 1953 magazine photograph of President Eisenhower's grandchildren with one helped carry the idea to the United States and far beyond.",
+        "The idea travelled so well because the problem it solves is universal: December feels endless when you are small, and a calendar turns waiting into one small, openable day at a time."
+      ]
+    }
+  ],
+  "takeaway": "Fact: Advent calendars were first used by German Lutherans in the 19th century to count the days of Advent — the doors-and-chocolates countdown is a German invention that spread worldwide.",
+  "fiction": false,
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

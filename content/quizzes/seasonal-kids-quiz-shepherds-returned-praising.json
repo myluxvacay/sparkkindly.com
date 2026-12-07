@@ -1,0 +1,51 @@
+{
+  "id": "kids-quiz-seasonal-2026-12-07-shepherds-returned",
+  "scheduledDate": "2031-05-01",
+  "brand": "kids",
+  "prompt": "In Luke's Christmas story, after the shepherds had visited the baby in Bethlehem, what did they do as they went back to their fields?",
+  "options": [
+    {
+      "id": "a",
+      "text": "They returned, glorifying and praising God"
+    },
+    {
+      "id": "b",
+      "text": "They went straight to sleep"
+    },
+    {
+      "id": "c",
+      "text": "They kept it a secret"
+    },
+    {
+      "id": "d",
+      "text": "They built a stable"
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": "Luke says: 'The shepherds returned, glorifying and praising God for all the things they had heard and seen, which were just as they had been told' (Luke 2:20). Before going back, they had also spread the word about what they had been told concerning the child (Luke 2:17).",
+  "difficulty": "easy",
+  "ageBands": [
+    "3-5",
+    "6-8"
+  ],
+  "sources": [
+    {
+      "title": "Luke 2 (NIV) | Bible Gateway",
+      "url": "https://www.biblegateway.com/passage/?search=Luke%202&version=NIV",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-07",
+  "ageGuidance": "Ages 3 to 8, answering with a grown-up.",
+  "materials": [
+    "No materials needed"
+  ],
+  "supervision": "A grown-up reads the question and the answers aloud with the child.",
+  "safetyNotes": [
+    "No safety concerns — this is a read-aloud Christmas quiz."
+  ],
+  "screenFreeExtension": "Walk a short 'shepherds' walk' around the room or garden together, saying thank you out loud for good things you have seen today — just like the shepherds praising God on their way back.",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}
