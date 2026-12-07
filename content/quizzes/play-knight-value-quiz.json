@@ -1,0 +1,42 @@
+{
+  "id": "play-quiz-play-knight-value-quiz",
+  "scheduledDate": "2031-07-01",
+  "brand": "play",
+  "prompt": "In chess, players often trade pieces using rough point values. About how many pawns is a knight usually said to be worth?",
+  "options": [
+    {
+      "id": "a",
+      "text": "One pawn"
+    },
+    {
+      "id": "b",
+      "text": "Two pawns"
+    },
+    {
+      "id": "c",
+      "text": "Three pawns"
+    },
+    {
+      "id": "d",
+      "text": "Five pawns"
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": "A knight is usually valued at about three pawns — roughly equal to a bishop, and less than a rook (about five) or a queen (about nine).",
+  "difficulty": "easy",
+  "ageBands": [
+    "6-8",
+    "9-12"
+  ],
+  "sources": [
+    {
+      "title": "Chess piece relative value | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Chess_piece_relative_value",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-07",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

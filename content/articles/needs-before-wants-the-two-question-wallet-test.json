@@ -1,0 +1,58 @@
+{
+  "id": "save-draft-2026-12-07-needs-before-wants-the",
+  "slug": "needs-before-wants-the-two-question-wallet-test",
+  "brand": "save",
+  "contentType": "article",
+  "title": "Needs before wants: the two-question wallet test",
+  "description": "Before anything goes in the basket, two questions: do I need it, and if I only want it, will I still want it next week? The two-question test costs nothing, takes ten seconds, and quietly rescues more money than most budgeting apps.",
+  "ageBands": [
+    "family"
+  ],
+  "publishedAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-07",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/money.webp",
+    "alt": "A pink piggy bank",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "budgeting",
+    "spending",
+    "habits"
+  ],
+  "sources": [
+    {
+      "title": "Needs and wants | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Needs_and_wants",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-07",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 7 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Question one: need or want?",
+      "paragraphs": [
+        "Needs keep you fed, housed, warm, healthy and able to work. Almost everything else is a want — which is not an insult. Wants are where the fun lives; the test is not about banning them, it is about knowing which pile you are spending from, because needs deserve first call on the money and wants deserve honesty.",
+        "The grey zone is where the money leaks: the premium version of a need, bought as if the upgrade were the need itself. Food is a need; the most expensive food is partly a want wearing a need's coat."
+      ]
+    },
+    {
+      "heading": "Question two: next week?",
+      "paragraphs": [
+        "For wants, add a delay: write it down, wait a week, and buy it only if it is still wanted. Most impulse wants quietly expire within days — they were borrowing excitement from the moment, not from the object. The ones that survive the week are usually the purchases people stay glad about.",
+        "Keep the written list. A month of it is the most honest spending diary you will ever read, and it usually writes its own lesson."
+      ]
+    }
+  ],
+  "takeaway": "Need it? Buy it well. Only want it? Let a week vote first — most wants resign on their own.",
+  "fiction": false
+}

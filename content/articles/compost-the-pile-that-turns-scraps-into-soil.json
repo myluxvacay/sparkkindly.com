@@ -1,0 +1,58 @@
+{
+  "id": "save-draft-2026-12-07-compost-the-pile-that-",
+  "slug": "compost-the-pile-that-turns-scraps-into-soil",
+  "brand": "save",
+  "contentType": "article",
+  "title": "Compost: the pile that turns scraps into soil",
+  "description": "A compost heap is a savings account for the garden: peelings, leaves and grass go in as waste, and months later dark, rich soil comes out — material gardeners otherwise buy in bags, made free by worms, fungi and time.",
+  "ageBands": [
+    "family"
+  ],
+  "publishedAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-07",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/plants.webp",
+    "alt": "Young green sprouts",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "gardening",
+    "recycling",
+    "soil"
+  ],
+  "sources": [
+    {
+      "title": "Compost | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Compost",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-07",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 7 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Greens, browns and patience",
+      "paragraphs": [
+        "Compost runs on a rough recipe: 'greens' — vegetable peelings, coffee grounds, grass clippings — for nitrogen and moisture, and 'browns' — dry leaves, cardboard, straw — for carbon and air. Mixed in layers and kept about as damp as a wrung-out sponge, the pile heats up as microbes feast, and the original scraps become unrecognisable.",
+        "What stays out matters too: meat, dairy and cooked food attract pests, and glossy paper and pet waste from meat-eating animals do not belong in a home heap. Keep the recipe simple and the pile behaves."
+      ]
+    },
+    {
+      "heading": "What the saving looks like",
+      "paragraphs": [
+        "A household that composts sends far less to landfill, buys fewer bags of compost and soil improver, and grows plants in material whose entire ingredient list it knows. The heap pays slowly — a season, not a week — but it pays every year, in soil that gets better each time it is fed.",
+        "Start with one bin and the autumn leaves. The worms will find it; they always do."
+      ]
+    }
+  ],
+  "takeaway": "Greens plus browns plus time equals free soil — compost is the garden's slowest, surest savings account.",
+  "fiction": false
+}

@@ -1,0 +1,58 @@
+{
+  "id": "together-draft-2026-12-07-the-family-height-wall",
+  "slug": "the-family-height-wall-pencil-marks-that-become-a-history",
+  "brand": "together",
+  "contentType": "article",
+  "title": "The family height wall: pencil marks that become a history",
+  "description": "A doorframe, a pencil, a date. Families have kept growth charts on kitchen walls for generations, and the humble column of marks becomes something no photograph quite matches: a history of the household, written in centimetres.",
+  "ageBands": [
+    "family"
+  ],
+  "publishedAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-07",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/family.webp",
+    "alt": "A family spending time together outdoors",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "family",
+    "home",
+    "memories"
+  ],
+  "sources": [
+    {
+      "title": "Human height | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Human_height",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-07",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 7 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "How the tradition works",
+      "paragraphs": [
+        "Stand tall, heels to the wall, a book flat on the head, and mark where the book meets the doorframe. Add a name and a date. Do it on birthdays, or the first day of the school year, and the marks begin to tell stories: the year someone shot up, the year a grandparent's mark was finally passed, the visiting cousin squeezed in between.",
+        "Children typically grow fastest in their first years and again in the growth spurts of adolescence — which is exactly what the wall shows, the marks bunching and then suddenly leaping."
+      ]
+    },
+    {
+      "heading": "Saving the wall",
+      "paragraphs": [
+        "The one sadness of a height wall is moving house. Families solve it in different ways: a removable board screwed beside the door, a tall strip of wood that travels with you, or photographs of the wall before the move, marks and all.",
+        "However it is kept, the ritual is the point: everyone gathered, someone on tiptoes being told to stand properly, and a small ceremony that says — you are growing, and we noticed."
+      ]
+    }
+  ],
+  "takeaway": "A pencil mark, a name and a date on the same wall each year becomes a family history measured in centimetres.",
+  "fiction": false
+}

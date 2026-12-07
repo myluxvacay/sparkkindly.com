@@ -1,0 +1,59 @@
+{
+  "id": "discover-draft-2026-12-07-the-oceans-twilight-zo",
+  "slug": "the-oceans-twilight-zone-where-sunlight-runs-out",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "The ocean's twilight zone: where sunlight runs out",
+  "description": "Between the bright surface waters and the pitch-black deep lies the ocean's twilight zone — a dim blue world, roughly 200 to 1,000 metres down, where there is too little light for plants but just enough to hunt and hide by.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-07",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/ocean.webp",
+    "alt": "Open ocean water",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "oceans",
+    "deep-sea",
+    "animals"
+  ],
+  "sources": [
+    {
+      "title": "Mesopelagic zone | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mesopelagic_zone",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-07",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 7 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Not day, not night",
+      "paragraphs": [
+        "Sunlight fades fast in water. By 200 metres down, only a faint blue glow remains — enough for big-eyed fish to see silhouettes, but far too little for seaweed or plankton to grow food from light. Everything in the twilight zone lives on what drifts down from the sunny world above: a slow snowfall of crumbs called marine snow.",
+        "Many of its residents solve the food problem by commuting. Each night, vast numbers of twilight-zone fish and squid rise to the surface to feed under cover of darkness, then sink back before dawn — the largest daily migration on Earth, happening unnoticed every single night."
+      ]
+    },
+    {
+      "heading": "Built for the dim",
+      "paragraphs": [
+        "Twilight-zone creatures carry strange equipment: eyes like telescopes, silvery bellies that match the faint light from above, and lanterns of their own — many make light with photophores, using it to signal, startle or disappear. Scientists estimate this zone may hold more fish than all the world's fisheries combined, yet it remains one of the least explored places on the planet.",
+        "It is a reminder that 'the ocean' is not one world but a stack of them, each with its own light, rules and residents."
+      ]
+    }
+  ],
+  "takeaway": "The twilight zone runs on crumbs from the sunny surface and a nightly migration — a dim world stacked between two others.",
+  "fiction": false
+}

@@ -1,0 +1,59 @@
+{
+  "id": "discover-draft-2026-12-07-lava-lakes-windows-int",
+  "slug": "lava-lakes-windows-into-a-volcano-that-never-sleeps",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "Lava lakes: windows into a volcano that never sleeps",
+  "description": "Most volcanoes erupt and then rest. A rare few hold open lakes of molten rock for years — churning, glowing pools that let scientists watch a volcano's inner workings without waiting for an explosion.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-07",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/earth.webp",
+    "alt": "A volcano erupting under a wide sky",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "volcanoes",
+    "earth",
+    "geology"
+  ],
+  "sources": [
+    {
+      "title": "Lava lake | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lava_lake",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-07",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 7 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "A pool that should not exist",
+      "paragraphs": [
+        "Lava exposed to the air should cool, crust over and freeze — and on a lava lake, it constantly tries to. What keeps a lake liquid is supply: fresh molten rock rises from below as fast as the surface loses heat, so the lake churns like a slow pot, its dark crust cracking, drifting and sinking back into the glow.",
+        "Only a handful of persistent lava lakes exist on Earth at any time. Famous examples have included Erta Ale in Ethiopia, Mount Erebus in Antarctica and Kīlauea in Hawaii, whose lake has come and gone with its eruptions."
+      ]
+    },
+    {
+      "heading": "Why scientists watch them",
+      "paragraphs": [
+        "A lava lake is a gauge. Its level rises and falls with the pressure of magma below, so a lake that suddenly drops can warn that molten rock is moving somewhere else in the volcano — sometimes towards a new eruption site. Gas measurements above the lake add more clues.",
+        "They are also simply extraordinary: one of the few places where the planet's interior is on open display, doing its slow, bright work in full view."
+      ]
+    }
+  ],
+  "takeaway": "A lava lake stays liquid because fresh magma rises as fast as the surface cools — a living gauge of the volcano below.",
+  "fiction": false
+}

@@ -1,0 +1,59 @@
+{
+  "id": "discover-draft-2026-12-07-greek-temples-were-pai",
+  "slug": "greek-temples-were-painted-the-white-ruins-were-once-bright",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "Greek temples were painted: the white ruins were once bright",
+  "description": "The calm white marble of Greek ruins is an accident of time. When the temples were new, their statues and columns blazed with colour — red, blue, gold and black — and the whiteness we admire today is simply what 2,000 years of weather left behind.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-07",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/history.webp",
+    "alt": "Ancient Greek stone ruins under a bright sky",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "ancient-greece",
+    "history",
+    "art"
+  ],
+  "sources": [
+    {
+      "title": "Polychromy | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Polychromy",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-07",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 7 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Traces in the stone",
+      "paragraphs": [
+        "Paint does not survive millennia — but it leaves ghosts. Under ultraviolet light and close inspection, researchers find pigment specks in carving grooves, patterns preserved where a surface was sheltered, and chemical traces of Egyptian blue and red ochre on statues that look bare white to the eye.",
+        "Ancient writers describe coloured statues, and other cultures of the time painted theirs without apology. The idea that Greek art was meant to be white was a later invention — Renaissance and modern admirers mistook the weathered remains for the original intention."
+      ]
+    },
+    {
+      "heading": "Seeing them as their builders did",
+      "paragraphs": [
+        "Museums now build painted reconstructions: the same statue twice, once white, once in its reconstructed colours. Many visitors find the coloured version startling, even gaudy — which says more about our training than about Greek taste. To an ancient worshipper, a painted god looked alive; a white one would have looked unfinished.",
+        "Next time you see a photograph of the ruins in the picture above, imagine them dressed: blue backgrounds, red drapery, gold details catching the sun."
+      ]
+    }
+  ],
+  "takeaway": "Greek temples and statues were painted in bright colours — the famous white marble is just what time washed away.",
+  "fiction": false
+}

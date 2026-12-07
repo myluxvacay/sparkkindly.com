@@ -1,0 +1,67 @@
+{
+  "id": "together-draft-2026-12-07-pass-the-smile-a-circl",
+  "slug": "pass-the-smile-a-circle-game-where-a-grin-travels",
+  "brand": "together",
+  "contentType": "activity",
+  "title": "Pass the smile: a circle game where a grin travels",
+  "description": "Everyone sits in a circle with the straightest faces they can manage. One person smiles — a real, wide smile — then 'wipes' it off with a hand and passes it to the next person. The grin travels round the circle; anyone who laughs is out, until one champion of the straight face remains.",
+  "ageBands": [
+    "family"
+  ],
+  "publishedAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-07",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/together.webp",
+    "alt": "A group of friends with their hands joined together",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "games",
+    "family",
+    "laughter"
+  ],
+  "sources": [
+    {
+      "title": "Parlour game | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Parlour_game",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-07",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 7 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "How to play",
+      "paragraphs": [
+        "Sit in a circle. The first player smiles broadly at the group, then draws a hand across their face, 'wiping' the smile away and returning to a serious expression, and turns to the next player, who must now produce the smile. No tickling, no silly voices — the only weapon is the smile itself.",
+        "Anyone who giggles, snorts or smiles out of turn is out and joins the judges. The game speeds up as the circle shrinks, and the final face-off between the last two players is reliably the funniest part."
+      ]
+    },
+    {
+      "heading": "Why it works",
+      "paragraphs": [
+        "Smiles are contagious — seeing one makes your own face want to copy it, which is the whole difficulty and the whole joke. The game needs no equipment, no winner's prize and about four square metres, which is why it has survived in parlours, classrooms and camps for generations.",
+        "For a gentler version with younger children, drop the elimination: just pass the smile round and let everyone laugh as much as they like."
+      ]
+    }
+  ],
+  "takeaway": "One smile, wiped off and passed hand to hand around a circle — the last straight face wins.",
+  "fiction": false,
+  "materials": [
+    "No materials needed — just a circle of chairs or floor space"
+  ],
+  "supervision": "A grown-up joins the circle when young children play, and runs the gentler no-elimination version for under-6s.",
+  "safetyNotes": [
+    "Play seated, so laughing fits do not turn into falls.",
+    "No tickling or physical contact — the smile is the only tool.",
+    "Stop if a child finds being watched uncomfortable; they can be a judge instead."
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "together-quiz-together-good-loser-quiz",
+  "scheduledDate": "2031-07-03",
+  "brand": "together",
+  "prompt": "You have just lost a board game to a close friend, and you feel frustrated. Which response best protects the friendship?",
+  "options": [
+    {
+      "id": "a",
+      "text": "Say the game was unfair and refuse to play again"
+    },
+    {
+      "id": "b",
+      "text": "Congratulate your friend, and ask for a rematch another day"
+    },
+    {
+      "id": "c",
+      "text": "Go quiet and stop answering their messages"
+    },
+    {
+      "id": "d",
+      "text": "Point out every lucky move they made"
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": "Congratulating the winner and treating the loss lightly is good sportsmanship: it shows the friendship matters more than one result, and a rematch keeps the fun alive.",
+  "difficulty": "easy",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "sources": [
+    {
+      "title": "Sportsmanship | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sportsmanship",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-07",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

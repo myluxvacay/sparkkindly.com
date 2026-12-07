@@ -1,0 +1,71 @@
+{
+  "id": "grow-draft-2026-12-07-water-a-plant-by-the-f",
+  "slug": "water-a-plant-by-the-finger-test",
+  "brand": "grow",
+  "contentType": "activity",
+  "title": "Water a plant by the finger test",
+  "description": "More houseplants die from too much water than from too little. Gardeners use a beautifully low-tech gauge — a finger. Push it into the soil up to the first knuckle: dry means water, damp means wait. This activity turns that test into a week of plant detective work.",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-07",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/plants.webp",
+    "alt": "Young green sprouts",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "plants",
+    "gardening",
+    "observation"
+  ],
+  "sources": [
+    {
+      "title": "Houseplant | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Houseplant",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-07",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 7 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "The test",
+      "paragraphs": [
+        "Choose one potted plant and check it at the same time each day. Finger in, up to the first knuckle. If soil sticks and feels cool and damp, the plant is fine — walk away. If it feels dry and dusty, water slowly until a little runs from the drainage hole, then empty the saucer so the roots never sit in a puddle.",
+        "Keep a simple log: date, damp or dry, watered or not. Within a week a pattern appears — most plants settle into a rhythm of a drink every few days, and it is rarely the daily soaking they were getting."
+      ]
+    },
+    {
+      "heading": "Why roots hate puddles",
+      "paragraphs": [
+        "Roots breathe. Soil soaked for days has no air pockets left, and roots in airless mud weaken and rot — the plant wilts even though it is drowning, which tricks many owners into watering more. The finger test prevents the whole tragedy with five seconds of detective work.",
+        "Different plants, different thirsts: a fern likes steady dampness, a succulent wants a proper drought between drinks. The test works for all of them — you just learn each plant's answer."
+      ]
+    }
+  ],
+  "takeaway": "A fingertip in the soil tells you more than any schedule: dry to the first knuckle means water, damp means wait.",
+  "fiction": false,
+  "materials": [
+    "One potted plant with a drainage hole and saucer",
+    "A notebook and pencil for the log",
+    "A small watering can or jug"
+  ],
+  "supervision": "A grown-up supervises younger children, lifts any heavy pots, and handles any plant fertiliser — children do the finger test and the log only.",
+  "safetyNotes": [
+    "Wash hands after touching soil.",
+    "Keep electrical items and sockets away from watering.",
+    "Never taste soil or plant leaves; some houseplants are harmful if eaten — keep them away from toddlers and pets."
+  ]
+}

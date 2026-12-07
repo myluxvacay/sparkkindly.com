@@ -1,0 +1,42 @@
+{
+  "id": "save-quiz-save-three-tens-quiz",
+  "scheduledDate": "2031-07-05",
+  "brand": "save",
+  "prompt": "You pay with three $10 notes for a game that costs $17. How much money do you have left from those notes?",
+  "options": [
+    {
+      "id": "a",
+      "text": "$3"
+    },
+    {
+      "id": "b",
+      "text": "$7"
+    },
+    {
+      "id": "c",
+      "text": "$13"
+    },
+    {
+      "id": "d",
+      "text": "$23"
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": "Three $10 notes make $30. $30 − $17 = $13 left. Checking by counting up from $17 to $30 also gives $13.",
+  "difficulty": "easy",
+  "ageBands": [
+    "6-8",
+    "9-12"
+  ],
+  "sources": [
+    {
+      "title": "Subtraction | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Subtraction",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-07",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

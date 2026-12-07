@@ -1,0 +1,59 @@
+{
+  "id": "play-draft-2026-12-07-the-pin-the-chess-tact",
+  "slug": "the-pin-the-chess-tactic-where-moving-means-losing",
+  "brand": "play",
+  "contentType": "article",
+  "title": "The pin: the chess tactic where moving means losing",
+  "description": "A pinned piece is frozen by a threat behind it: move it, and something dearer is captured. Learning to see pins — and to create them — is one of the fastest ways to stop losing pieces for free.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-07",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/games.webp",
+    "alt": "Wooden chess pieces on a board",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "chess",
+    "tactics",
+    "games"
+  ],
+  "sources": [
+    {
+      "title": "Pin (chess) | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Pin_(chess)",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-07",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 7 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Frozen by what stands behind",
+      "paragraphs": [
+        "A pin happens when a piece is attacked by a rook, bishop or queen, and a more valuable piece stands directly behind it on the same line. If the front piece moves, the piece behind it is lost — so the front piece is not really free to move at all. A pin against the king is absolute: moving the pinned piece would expose the king to check, which the rules forbid outright.",
+        "Pins are why experienced players glance along ranks, files and diagonals before every move. The question is never only 'is my piece attacked?' but also 'what stands behind it if it steps aside?'"
+      ]
+    },
+    {
+      "heading": "Setting a pin of your own",
+      "paragraphs": [
+        "Look for enemy pieces lined up in front of their king or queen, then bring a bishop or rook onto that line. Even when the pinned piece can be defended, the pin taxes your opponent: a defender is tied down, plans stall, and sometimes the pinned piece can be attacked again by a humble pawn until it simply runs out of help.",
+        "Start by hunting pins in games you have already played. They hide in almost every game — the skill is noticing them while they can still change the result."
+      ]
+    }
+  ],
+  "takeaway": "A pin freezes a piece by threatening what stands behind it — see the line, not just the piece.",
+  "fiction": false
+}

@@ -1,0 +1,42 @@
+{
+  "id": "grow-quiz-grow-two-and-a-half-hours-quiz",
+  "scheduledDate": "2031-07-04",
+  "brand": "grow",
+  "prompt": "A film club watches one long film. How many minutes are there in 2 hours and a half?",
+  "options": [
+    {
+      "id": "a",
+      "text": "120 minutes"
+    },
+    {
+      "id": "b",
+      "text": "135 minutes"
+    },
+    {
+      "id": "c",
+      "text": "150 minutes"
+    },
+    {
+      "id": "d",
+      "text": "200 minutes"
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": "One hour is 60 minutes, so 2 hours is 120 minutes. Half an hour is 30 minutes. 120 + 30 = 150 minutes.",
+  "difficulty": "easy",
+  "ageBands": [
+    "6-8",
+    "9-12"
+  ],
+  "sources": [
+    {
+      "title": "Hour | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hour",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-07",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

@@ -1,0 +1,57 @@
+{
+  "id": "together-draft-2026-12-07-kindness-you-cannot-se",
+  "slug": "kindness-you-cannot-see-the-anonymous-good-deed",
+  "brand": "together",
+  "contentType": "article",
+  "title": "Kindness you cannot see: the anonymous good deed",
+  "description": "Some kindness arrives with a name attached, and some arrives like weather — a paid-for coffee, a cleared path, a note with no signature. Anonymous good deeds have a strange extra power: they cannot be repaid, so they tend to be passed on instead.",
+  "ageBands": [
+    "family"
+  ],
+  "publishedAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-07",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/kindness.webp",
+    "alt": "Friends stacking their hands together",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "kindness",
+    "community"
+  ],
+  "sources": [
+    {
+      "title": "Kindness | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kindness",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-07",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 7 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Why hiding the giver changes things",
+      "paragraphs": [
+        "A thanked kindness completes a circle: gift, gratitude, done. An anonymous one leaves the circle open. The receiver cannot settle the debt, so the goodwill often travels — researchers who study pay-it-forward behaviour find that people who receive an unexplained kindness become more likely to do one for a stranger.",
+        "Anonymity also protects the deed itself. With no audience and no credit, the motive stays clean, and the receiver is spared any sense of owing — the kindness is purely a gift, with no bill attached."
+      ]
+    },
+    {
+      "heading": "Small and truly hidden",
+      "paragraphs": [
+        "The classic forms are tiny: coins in an expired parking meter, a neighbour's bin brought in, the next person's coffee quietly covered, a sincere compliment left where the right person will find it unsigned. The discipline is in the hiding — telling everyone about your anonymous deed quietly cancels the best part.",
+        "Try one this week, and keep it so well that even this paragraph never learns what it was."
+      ]
+    }
+  ],
+  "takeaway": "Anonymous kindness cannot be repaid, so it gets passed on — keep the deed small, and keep it hidden.",
+  "fiction": false
+}

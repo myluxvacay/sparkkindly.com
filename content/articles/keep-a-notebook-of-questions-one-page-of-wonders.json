@@ -1,0 +1,60 @@
+{
+  "id": "play-draft-2026-12-07-keep-a-notebook-of-que",
+  "slug": "keep-a-notebook-of-questions-one-page-of-wonders",
+  "brand": "play",
+  "contentType": "article",
+  "title": "Keep a notebook of questions: one page of wonders",
+  "description": "Not answers — questions. A notebook where every page holds something you genuinely wonder, from why the moon follows the car to how a fridge stays cold, becomes a map of your own curiosity that you can return to for years.",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-07",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/play.webp",
+    "alt": "A child writing in a notebook",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "notebooks",
+    "curiosity",
+    "writing"
+  ],
+  "sources": [
+    {
+      "title": "Curiosity | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Curiosity",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-07",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 7 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Questions first, answers later",
+      "paragraphs": [
+        "Write the question exactly as it arrived, even if it sounds silly. 'Why is the sky blue?' sat in notebooks for centuries before anyone could answer it well. A question you have written down is a promise to your future self; a question you only thought is usually gone by Friday.",
+        "Leave space under each question. When you learn something that belongs there — from a book, a teacher, an experiment — add it in a different colour, with the date. The notebook becomes a conversation between you now and you later."
+      ]
+    },
+    {
+      "heading": "A page a week is plenty",
+      "paragraphs": [
+        "You do not need a question a day. One honest wonder a week fills a notebook in a school year, and rereading old pages shows how much your thinking has grown: the questions get sharper, stranger and more your own.",
+        "Some questions will never get full answers. Those are often the best pages in the book."
+      ]
+    }
+  ],
+  "takeaway": "Write the question down, leave space beneath it, and let your future self answer in a different colour.",
+  "fiction": false
+}

@@ -1,0 +1,59 @@
+{
+  "id": "grow-draft-2026-12-07-sleep-on-it-how-a-nigh",
+  "slug": "sleep-on-it-how-a-night-turns-practice-into-skill",
+  "brand": "grow",
+  "contentType": "article",
+  "title": "Sleep on it: how a night turns practice into skill",
+  "description": "Practise a piano phrase in the evening and it stumbles; play it after a night's sleep and your fingers suddenly know it. That overnight improvement is real — sleep is when the brain files the day's practice into long-term skill.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-07",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/grow.webp",
+    "alt": "Green shoots growing in soft light",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "sleep",
+    "learning",
+    "practice"
+  ],
+  "sources": [
+    {
+      "title": "Sleep and memory | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sleep_and_memory",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-07",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 7 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "The brain's night shift",
+      "paragraphs": [
+        "While you sleep, the brain replays the day's new patterns — the finger movements, the spellings, the dance steps — and strengthens the connections that carry them. Studies of motor learning consistently find that performance on a practised task improves after sleep, even with no extra practice, while the same hours spent awake bring no such gain.",
+        "This is why cramming a skill into one marathon session disappoints. Three shorter practices on three days, each followed by a night's sleep, usually beat one heroic afternoon."
+      ]
+    },
+    {
+      "heading": "Using the night shift",
+      "paragraphs": [
+        "Put the hardest new material near the end of the day, practise it briefly and well, then protect the sleep that follows. Reviewing something once more shortly before bed gives the night shift fresh material to file.",
+        "It also means a bad night has a real cost to learning — one more reason sleep is training, not time off from it."
+      ]
+    }
+  ],
+  "takeaway": "Sleep replays and strengthens the day's practice — spread practice across days, and let each night file its share.",
+  "fiction": false
+}

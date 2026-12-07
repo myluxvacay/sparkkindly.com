@@ -1,0 +1,42 @@
+{
+  "id": "discover-quiz-discover-lunar-eclipse-red-moon-quiz",
+  "scheduledDate": "2031-07-02",
+  "brand": "discover",
+  "prompt": "During a total lunar eclipse, Earth sits between the Sun and the Moon — yet the Moon often turns a deep red instead of going completely dark. Why?",
+  "options": [
+    {
+      "id": "a",
+      "text": "The Moon makes its own red light"
+    },
+    {
+      "id": "b",
+      "text": "Earth's air bends sunlight around Earth and filters it red, like a sunset"
+    },
+    {
+      "id": "c",
+      "text": "The Moon moves closer to Mars"
+    },
+    {
+      "id": "d",
+      "text": "Dust on the Moon's surface glows"
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": "Earth's atmosphere bends some sunlight around the planet onto the Moon, scattering away the blue light and leaving the red — the Moon is lit by every sunrise and sunset on Earth at once.",
+  "difficulty": "medium",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "sources": [
+    {
+      "title": "Lunar eclipse | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lunar_eclipse",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-07",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}
