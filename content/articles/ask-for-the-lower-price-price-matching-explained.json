@@ -1,0 +1,58 @@
+{
+  "id": "save-draft-2026-12-08-ask-for-the-lower-pric",
+  "slug": "ask-for-the-lower-price-price-matching-explained",
+  "brand": "save",
+  "contentType": "article",
+  "title": "Ask for the lower price: price-matching explained",
+  "description": "Many shops quietly promise to match a competitor's lower price on the same item — but the promise only pays people who ask. Price-matching is the politest saving in retail: no haggling, no argument, just the shop's own policy, politely invoked.",
+  "ageBands": [
+    "family"
+  ],
+  "publishedAt": "2026-12-08",
+  "updatedAt": "2026-12-08",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-08",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/money.webp",
+    "alt": "A pink piggy bank",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "shopping",
+    "prices",
+    "saving"
+  ],
+  "sources": [
+    {
+      "title": "Price matching | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Price_matching",
+      "accessedAt": "2026-12-08"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-08",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 8 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "How the promise works",
+      "paragraphs": [
+        "Retailers offer price matches to stop shoppers leaving for a rival: if you find the identical item cheaper at a recognised competitor, the shop will sell it to you at that price. The conditions are usually precise — same model, in stock at both places, a current advertised price, and often only named competitors count.",
+        "That precision is why preparation matters: have the rival's listing open on your phone, showing the item, the price and the date, before you reach the till. Staff can approve a clear match in seconds; a vague memory of a cheaper price somewhere cannot be approved at all."
+      ]
+    },
+    {
+      "heading": "When it pays most",
+      "paragraphs": [
+        "Price-matching pays best on big, standardised purchases — appliances, electronics, tools — where prices differ by real money between shops and the item is identical everywhere. It stacks with convenience: you get the rival's price with your preferred shop's delivery, warranty handling and returns desk.",
+        "Asking costs one sentence and a little courage: 'Do you price-match? I found this at…'. The worst available outcome is the price you were already going to pay."
+      ]
+    }
+  ],
+  "takeaway": "Price-matching pays only those who ask: arrive with the rival's live listing, name the policy, and keep it polite.",
+  "fiction": false
+}

@@ -1,0 +1,59 @@
+{
+  "id": "play-draft-2026-12-08-where-our-letters-came",
+  "slug": "where-our-letters-came-from-pictures-that-became-an-alphabet",
+  "brand": "play",
+  "contentType": "article",
+  "title": "Where our letters came from: pictures that became an alphabet",
+  "description": "The letter A was once a drawing of an ox's head, and B was a house. Our alphabet began as small pictures, simplified over thousands of years by traders and scribes until the pictures turned into the letters on this page.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-08",
+  "updatedAt": "2026-12-08",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-08",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/words.webp",
+    "alt": "Printed words on a page",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "alphabet",
+    "writing",
+    "history"
+  ],
+  "sources": [
+    {
+      "title": "History of the alphabet | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_the_alphabet",
+      "accessedAt": "2026-12-08"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-08",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 8 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "An ox, a house, a camel",
+      "paragraphs": [
+        "The alphabet's ancestors were picture-signs used in the ancient Near East. Early writers took a shortcut: instead of drawing a whole word, they used a picture for just its first sound. The ox — 'alp in one early language — stood for the 'a' sound, the house — 'bet — for 'b'. Turn the old ox-head drawing upside down and simplify it for a few thousand years, and you can still just about see our letter A in it.",
+        "Phoenician traders carried this lean system around the Mediterranean because it was easy to learn: a couple of dozen signs instead of hundreds of picture-symbols."
+      ]
+    },
+    {
+      "heading": "Greece, Rome, and your notebook",
+      "paragraphs": [
+        "The Greeks borrowed the Phoenician letters and made a famous improvement: they turned some signs into vowels, so writing could capture the full sound of speech. The Romans adapted the Greek version, and their capitals — carved on stone monuments — are recognisably the letters we still print today.",
+        "So every time you write your name, you are using a technology refined by ox-herders, sea traders, Greek scribes and Roman stonecutters. The pictures are gone, but their shapes survived."
+      ]
+    }
+  ],
+  "takeaway": "A began as an ox's head and B as a house — our letters are ancient pictures, simplified for 3,000 years.",
+  "fiction": false
+}

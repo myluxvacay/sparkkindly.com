@@ -1,0 +1,42 @@
+{
+  "id": "grow-quiz-grow-estimate-49-times-6-quiz",
+  "scheduledDate": "2031-08-04",
+  "brand": "grow",
+  "prompt": "Which of these is the best estimate for 49 × 6, found by rounding 49 to a friendlier number first?",
+  "options": [
+    {
+      "id": "a",
+      "text": "About 30"
+    },
+    {
+      "id": "b",
+      "text": "About 300"
+    },
+    {
+      "id": "c",
+      "text": "About 3,000"
+    },
+    {
+      "id": "d",
+      "text": "About 60"
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": "Round 49 up to 50, then 50 × 6 = 300. The exact answer is 294, so an estimate of about 300 is spot on — and it instantly rules out answers like 30 or 3,000.",
+  "difficulty": "easy",
+  "ageBands": [
+    "6-8",
+    "9-12"
+  ],
+  "sources": [
+    {
+      "title": "Estimation | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Estimation",
+      "accessedAt": "2026-12-08"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-08",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

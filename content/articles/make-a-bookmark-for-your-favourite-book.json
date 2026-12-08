@@ -1,0 +1,72 @@
+{
+  "id": "kids-draft-2026-12-08-make-a-bookmark-for-yo",
+  "slug": "make-a-bookmark-for-your-favourite-book",
+  "brand": "kids",
+  "contentType": "activity",
+  "title": "Make a bookmark for your favourite book",
+  "description": "A bookmark keeps your place so the story can wait for you. Make your own from a strip of card: draw your favourite character on it, add your name in big letters, and slide it into your book tonight.",
+  "ageBands": [
+    "3-5",
+    "6-8"
+  ],
+  "publishedAt": "2026-12-08",
+  "updatedAt": "2026-12-08",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-08",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/kids.webp",
+    "alt": "School books with an apple on top",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "books",
+    "craft",
+    "reading"
+  ],
+  "sources": [
+    {
+      "title": "Bookmark | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bookmark",
+      "accessedAt": "2026-12-08"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-08",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 8 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "How to make it",
+      "paragraphs": [
+        "Ask a grown-up to cut a strip of stiff card, about as long as your hand and as wide as two fingers. That is your bookmark! Draw on it with crayons or felt-tips: your favourite character from a book, a rainbow, a rocket — anything you would like to meet when you open your book again.",
+        "Write your name in your biggest, best letters. If a letter is tricky, a grown-up can write it lightly in pencil first, and you can go over it in colour."
+      ]
+    },
+    {
+      "heading": "Look after your bookmark",
+      "paragraphs": [
+        "A bookmark's job is to be flat and kind to pages. Never fold a page corner instead — that hurts the book. Keep your bookmark inside your book when you finish reading, so it is always ready for tomorrow's chapter.",
+        "You could make a second bookmark for somebody you love. Giving a bookmark is a way of saying: I hope you enjoy your story."
+      ]
+    }
+  ],
+  "takeaway": "Cut, draw, sign: your own bookmark keeps your place and is kind to the pages.",
+  "fiction": false,
+  "ageGuidance": "Ages 3-8, with a grown-up cutting the card and helping with letters.",
+  "materials": [
+    "A strip of stiff card, cut by a grown-up",
+    "Crayons or felt-tip pens",
+    "A favourite book to put it in"
+  ],
+  "supervision": "A grown-up does all cutting, supervises drawing, and helps with any letter-writing the child asks for.",
+  "safetyNotes": [
+    "Only grown-ups use scissors for the card strip.",
+    "Use washable, non-toxic pens and crayons only.",
+    "No small decorations that could come off and be swallowed — drawings only, no glued beads or sequins."
+  ],
+  "screenFreeExtension": "After making it, use the bookmark tonight: read together, mark the page, and say goodnight to the story."
+}

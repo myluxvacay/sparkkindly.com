@@ -1,0 +1,43 @@
+{
+  "id": "together-quiz-together-keeping-a-promise-quiz",
+  "scheduledDate": "2031-08-03",
+  "brand": "together",
+  "prompt": "You promised to help your friend practise for a test on Saturday, but on Friday a much more fun plan comes up with other friends. What best protects the friendship?",
+  "options": [
+    {
+      "id": "a",
+      "text": "Go to the fun plan and say nothing — they may not notice"
+    },
+    {
+      "id": "b",
+      "text": "Keep your promise; if you truly must change it, tell your friend early, apologise and arrange another time"
+    },
+    {
+      "id": "c",
+      "text": "Send a message during the test practice saying you are busy"
+    },
+    {
+      "id": "d",
+      "text": "Tell your friend the fun plan is their fault for booking a boring one"
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": "Promises are the load-bearing walls of a friendship. Keeping them — or, when that is genuinely impossible, renegotiating early and honestly with a new arrangement — is what makes a friend trustworthy.",
+  "difficulty": "easy",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "sources": [
+    {
+      "title": "Friendship | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Friendship",
+      "accessedAt": "2026-12-08"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-08",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

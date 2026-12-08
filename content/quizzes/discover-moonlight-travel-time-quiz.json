@@ -1,0 +1,42 @@
+{
+  "id": "discover-quiz-discover-moonlight-travel-time-quiz",
+  "scheduledDate": "2031-08-02",
+  "brand": "discover",
+  "prompt": "Light travels extremely fast, but the Moon is about 384,000 km away. About how long does moonlight take to reach Earth?",
+  "options": [
+    {
+      "id": "a",
+      "text": "About a millisecond"
+    },
+    {
+      "id": "b",
+      "text": "About 1.3 seconds"
+    },
+    {
+      "id": "c",
+      "text": "About a minute"
+    },
+    {
+      "id": "d",
+      "text": "About an hour"
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": "Light travels at about 300,000 km per second, so moonlight covers the roughly 384,000 km from the Moon in about 1.3 seconds — you always see the Moon as it was just over a second ago.",
+  "difficulty": "medium",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "sources": [
+    {
+      "title": "Moon | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Moon",
+      "accessedAt": "2026-12-08"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-08",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

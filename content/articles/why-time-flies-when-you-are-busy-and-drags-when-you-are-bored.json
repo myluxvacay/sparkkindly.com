@@ -1,0 +1,59 @@
+{
+  "id": "grow-draft-2026-12-08-why-time-flies-when-yo",
+  "slug": "why-time-flies-when-you-are-busy-and-drags-when-you-are-bored",
+  "brand": "grow",
+  "contentType": "article",
+  "title": "Why time flies when you are busy and drags when you are bored",
+  "description": "An hour of absorbed work vanishes; ten minutes in a waiting room lasts a week. The clock is innocent — the difference is in how your brain counts time, which depends on attention while it happens and on memories when you look back.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-08",
+  "updatedAt": "2026-12-08",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-08",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/mind.webp",
+    "alt": "A calm, thoughtful scene",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "mind",
+    "time",
+    "attention"
+  ],
+  "sources": [
+    {
+      "title": "Time perception | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Time_perception",
+      "accessedAt": "2026-12-08"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-08",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 8 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Two clocks that disagree",
+      "paragraphs": [
+        "While an experience is happening, attention is the metronome: bored, you keep checking the time and noticing every second crawl; absorbed, you never look, and the hour slips by uncounted. Psychologists call this prospective timing — time as it feels in the moment.",
+        "Looking back, a different rule applies: the brain judges a past stretch by how many distinct memories it holds. A packed day of new places feels long in memory; a routine week leaves almost no markers and collapses, in hindsight, to nothing. So the busy holiday flies while you live it and stretches long when you remember it — the famous paradox of time."
+      ]
+    },
+    {
+      "heading": "Using the paradox kindly",
+      "paragraphs": [
+        "If routine weeks keep vanishing, the fix suggested by the research is novelty in small doses: a new route, a new recipe, a new skill. Each new marker gives memory something to hold, and the week, looked back on, regains its length.",
+        "Time is not only spent; it is also recorded. Spend it on things that leave marks."
+      ]
+    }
+  ],
+  "takeaway": "Busy time flies in the living but stretches in the memory; routine time does the opposite — novelty is what leaves the marks.",
+  "fiction": false
+}

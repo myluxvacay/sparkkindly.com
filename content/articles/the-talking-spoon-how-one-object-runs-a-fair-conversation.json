@@ -1,0 +1,68 @@
+{
+  "id": "together-draft-2026-12-08-the-talking-spoon-how-",
+  "slug": "the-talking-spoon-how-one-object-runs-a-fair-conversation",
+  "brand": "together",
+  "contentType": "activity",
+  "title": "The talking spoon: how one object runs a fair conversation",
+  "description": "One wooden spoon, one simple rule: only the person holding it may speak. The talking spoon turns family dinners and group discussions from a contest of who can interrupt fastest into a conversation where finishing a thought is actually allowed.",
+  "ageBands": [
+    "family"
+  ],
+  "publishedAt": "2026-12-08",
+  "updatedAt": "2026-12-08",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-08",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/together.webp",
+    "alt": "A group of friends with their hands joined together",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "conversation",
+    "family",
+    "listening"
+  ],
+  "sources": [
+    {
+      "title": "Talking stick | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Talking_stick",
+      "accessedAt": "2026-12-08"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-08",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 8 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "How it works",
+      "paragraphs": [
+        "Put the spoon in the middle of the table. Whoever wants to speak picks it up; everyone else listens until the spoon goes down or is passed on. A gentle time guide helps — about a minute per turn at a family table — and the holder may always say 'pass' and hand the spoon along without speaking.",
+        "The idea has deep roots: talking sticks and similar objects have been used for centuries in council traditions, including among Indigenous peoples of North America, to make sure every voice in a circle is heard in full."
+      ]
+    },
+    {
+      "heading": "What changes",
+      "paragraphs": [
+        "Two things happen quickly. Quiet people speak more, because the floor is genuinely theirs; and fluent talkers listen better, because holding a thought while someone else talks turns out to be a skill that improves with practice. Disagreements slow down to a speed where they can actually be solved.",
+        "Keep it light: the spoon is a kindness, not a courtroom. The moment it becomes a weapon — 'you can't talk, I have the spoon!' — it has stopped doing its job."
+      ]
+    }
+  ],
+  "takeaway": "Only the spoon-holder speaks: a one-object rule that gives quiet voices room and teaches loud ones to listen.",
+  "fiction": false,
+  "materials": [
+    "One wooden spoon (or any agreed talking object)",
+    "A table or circle of chairs"
+  ],
+  "supervision": "A grown-up introduces the rule, keeps turns gentle and steps in if the spoon is used to tease or exclude anyone.",
+  "safetyNotes": [
+    "The spoon is passed hand to hand — never thrown.",
+    "Anyone may pass their turn; nobody is forced to speak.",
+    "Stop the game if it stops feeling kind; it is a listening tool, not a punishment."
+  ]
+}

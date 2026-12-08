@@ -1,0 +1,58 @@
+{
+  "id": "save-draft-2026-12-08-off-peak-hours-running",
+  "slug": "off-peak-hours-running-machines-when-energy-is-cheaper",
+  "brand": "save",
+  "contentType": "article",
+  "title": "Off-peak hours: running machines when energy is cheaper",
+  "description": "Electricity has rush hours. On time-of-use tariffs, the same wash load costs more at 6 pm than at midnight, because the grid strains at teatime and idles overnight. Shifting flexible jobs into the quiet hours is a saving that asks for no sacrifice — only timing.",
+  "ageBands": [
+    "family"
+  ],
+  "publishedAt": "2026-12-08",
+  "updatedAt": "2026-12-08",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-08",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/green.webp",
+    "alt": "Solar panels under a blue sky",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "energy",
+    "electricity",
+    "tariffs"
+  ],
+  "sources": [
+    {
+      "title": "Load shifting | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Load_shifting",
+      "accessedAt": "2026-12-08"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-08",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 8 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Why timing changes the price",
+      "paragraphs": [
+        "Demand for electricity peaks in the early evening, when cooking, heating, lighting and screens all switch on together. Meeting that peak is expensive — extra generators fire up for a few hours a day — while overnight, power stations and wind turbines produce energy that few people are awake to use. Time-of-use prices simply pass that reality on.",
+        "Not every tariff works this way, so the first step is reading your own: if your price never changes by the hour, timing saves the grid a favour but not you money. If it does vary, the gap can be large."
+      ]
+    },
+    {
+      "heading": "What to shift, and what to leave",
+      "paragraphs": [
+        "The champion shifters are machines with timers: dishwashers, washing machines, tumble dryers, and electric cars charging overnight. Batch the flexible jobs into the cheap window and let the delay-start button earn its keep.",
+        "Leave alone anything that affects safety or sleep quality — a dryer running unwatched overnight deserves a second thought, and no saving justifies a disturbed household. Shift what is easy, bank the difference, and let the peak look after itself."
+      ]
+    }
+  ],
+  "takeaway": "If your tariff varies by the hour, timers on washers, dishwashers and chargers move real money — shift the flexible jobs off-peak.",
+  "fiction": false
+}

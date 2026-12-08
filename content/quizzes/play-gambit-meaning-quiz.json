@@ -1,0 +1,42 @@
+{
+  "id": "play-quiz-play-gambit-meaning-quiz",
+  "scheduledDate": "2031-08-01",
+  "brand": "play",
+  "prompt": "In chess, what does it mean when a player offers a 'gambit' in the opening?",
+  "options": [
+    {
+      "id": "a",
+      "text": "They offer to swap queens at once"
+    },
+    {
+      "id": "b",
+      "text": "They deliberately give up a pawn to gain time, open lines or a faster attack"
+    },
+    {
+      "id": "c",
+      "text": "They ask for the game to be a draw"
+    },
+    {
+      "id": "d",
+      "text": "They move their king two squares"
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": "A gambit is a deliberate sacrifice, usually of a pawn, made in the opening to gain development, open lines or attacking chances in return.",
+  "difficulty": "easy",
+  "ageBands": [
+    "6-8",
+    "9-12"
+  ],
+  "sources": [
+    {
+      "title": "Gambit | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Gambit",
+      "accessedAt": "2026-12-08"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-08",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

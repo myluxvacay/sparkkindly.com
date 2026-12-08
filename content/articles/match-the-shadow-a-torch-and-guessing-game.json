@@ -1,0 +1,72 @@
+{
+  "id": "play-draft-2026-12-08-match-the-shadow-a-tor",
+  "slug": "match-the-shadow-a-torch-and-guessing-game",
+  "brand": "play",
+  "contentType": "activity",
+  "title": "Match the shadow: a torch-and-guessing game",
+  "description": "Hang up a sheet, shine a torch from behind it, and hold household objects in the beam. Everyone else guesses the object from its shadow alone — and discovers how a spoon can impersonate a lollipop, and a teapot can pass for an elephant.",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-08",
+  "updatedAt": "2026-12-08",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-08",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/shadows.webp",
+    "alt": "Long shadows stretching across the ground",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "shadows",
+    "games",
+    "light"
+  ],
+  "sources": [
+    {
+      "title": "Shadow | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shadow",
+      "accessedAt": "2026-12-08"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-08",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 8 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Set up the shadow screen",
+      "paragraphs": [
+        "Hang a pale bedsheet across a doorway or between two chairs and switch off the room lights. One player — the shadow-maker — sits behind the sheet with a torch pointing at it and a box of mystery objects. The guessers sit on the other side, where only the shadows appear.",
+        "Hold each object close to the sheet for a small, sharp shadow, or near the torch for a giant wobbly one. Turning an object sideways changes its shadow completely, which is where the best tricks live."
+      ]
+    },
+    {
+      "heading": "Scoring the guesses",
+      "paragraphs": [
+        "One point for each correct guess, and a bonus point for the shadow-maker whenever an object fools everyone for a full minute. Work through cups, keys, brushes, toys and kitchen tools, then swap roles so everyone gets a turn behind the sheet.",
+        "Finish with a championship round: the shadow-maker may slowly rotate one object so its shadow melts from one thing into another."
+      ]
+    }
+  ],
+  "takeaway": "A sheet, a torch and a box of ordinary objects: guess the thing from its shadow alone.",
+  "fiction": false,
+  "materials": [
+    "A pale bedsheet or large piece of light fabric",
+    "A torch",
+    "A box of safe household objects to shadow-guess",
+    "Two chairs or a doorway to hang the sheet"
+  ],
+  "supervision": "A grown-up hangs the sheet securely, supervises the darkened room and handles any mains-powered lamp — a battery torch is best.",
+  "safetyNotes": [
+    "Use a battery torch, not a candle or any naked flame.",
+    "Make sure the sheet is fixed so it cannot fall on anyone, and clear the floor so nobody trips in the dark.",
+    "Keep small objects in the game box only — nothing sharp, heavy or breakable."
+  ]
+}

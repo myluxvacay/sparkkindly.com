@@ -1,0 +1,58 @@
+{
+  "id": "play-draft-2026-12-08-the-gambit-giving-up-a",
+  "slug": "the-gambit-giving-up-a-pawn-to-buy-a-better-position",
+  "brand": "play",
+  "contentType": "article",
+  "title": "The gambit: giving up a pawn to buy a better position",
+  "description": "A gambit is a deliberate sacrifice in the opening: you hand your opponent a pawn and, in exchange, buy time, open lines and a faster attack. It is chess's oldest bargain — material now, momentum instead.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-08",
+  "updatedAt": "2026-12-08",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-08",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/games.webp",
+    "alt": "Wooden chess pieces on a board",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "chess",
+    "openings",
+    "strategy"
+  ],
+  "sources": [
+    {
+      "title": "Gambit | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Gambit",
+      "accessedAt": "2026-12-08"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-08",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 8 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "What the pawn buys",
+      "paragraphs": [
+        "When you offer a gambit pawn, you are not really giving something for nothing. If your opponent takes it, they spend a move capturing and often drag a piece offside, while you develop your own pieces onto strong squares, open a file for your rook or a diagonal for your bishop, and start asking questions before their king has found safety.",
+        "Famous gambits have names and centuries of analysis behind them — the King's Gambit and Queen's Gambit have been played, refuted, revived and argued over for generations, which is part of their charm."
+      ]
+    },
+    {
+      "heading": "Should you accept one?",
+      "paragraphs": [
+        "The old advice is to accept a gambit pawn but be ready to give it back at the right moment. Clinging to the extra pawn while your pieces stay home is how gambits earn their fearsome reputation. And before offering one yourself, count what you actually get: if the answer is only 'it feels attacking', keep your pawn."
+      ]
+    }
+  ],
+  "takeaway": "A gambit trades a pawn for time and open lines — offer one only when you can name what the pawn buys.",
+  "fiction": false
+}

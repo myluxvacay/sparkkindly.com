@@ -1,0 +1,58 @@
+{
+  "id": "together-draft-2026-12-08-movie-night-without-th",
+  "slug": "movie-night-without-the-argument-the-pick-rota",
+  "brand": "together",
+  "contentType": "article",
+  "title": "Movie night without the argument: the pick rota",
+  "description": "The film itself takes two hours; choosing it can take three. A simple rota — one person's pick each week, written on the calendar, no vetoes except genuine age or scare limits — turns movie night back into the treat it was supposed to be.",
+  "ageBands": [
+    "family"
+  ],
+  "publishedAt": "2026-12-08",
+  "updatedAt": "2026-12-08",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-08",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/family.webp",
+    "alt": "A family spending time together outdoors",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "family",
+    "films",
+    "routines"
+  ],
+  "sources": [
+    {
+      "title": "Decision-making | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Decision-making",
+      "accessedAt": "2026-12-08"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-08",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 8 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "How the rota runs",
+      "paragraphs": [
+        "Write the order of pickers where everyone can see it. On your week, you choose — within the house rules — and the rest of the family's job is to give the film a fair chance. Keep a short list of your future picks so your week never arrives with a blank mind, and let each picker introduce their film in one sentence, like a tiny film festival of one.",
+        "The rota's secret is that it removes negotiation, which was never really about films. Arguing over the choice was a contest; taking turns is a system, and systems do not need winners."
+      ]
+    },
+    {
+      "heading": "What families discover",
+      "paragraphs": [
+        "Left to pure voting, households watch the same safe favourites forever. The rota smuggles in variety: the black-and-white classic somebody secretly loves, the documentary nobody would have chosen and everybody talks about for a week.",
+        "Keep a line of stars in the rota notebook — a rating from each viewer after every film. A year of it is a portrait of the family's taste, arguments included, happily retired."
+      ]
+    }
+  ],
+  "takeaway": "One picker per week, no vetoes, a star rating afterwards: a rota ends the choosing argument and widens what a family watches.",
+  "fiction": false
+}

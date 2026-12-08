@@ -1,0 +1,59 @@
+{
+  "id": "discover-draft-2026-12-08-the-forest-has-floors-",
+  "slug": "the-forest-has-floors-from-canopy-to-carpet",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "The forest has floors: from canopy to carpet",
+  "description": "A forest is less like a park and more like a block of flats. From the sunlit roof of the canopy down through a middle storey of young trees and shrubs to the dim carpet of the forest floor, each level has its own light, its own weather and its own tenants.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-08",
+  "updatedAt": "2026-12-08",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-08",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/focus.webp",
+    "alt": "A sunlit forest path",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "forests",
+    "ecology",
+    "plants"
+  ],
+  "sources": [
+    {
+      "title": "Canopy (biology) | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Canopy_(biology)",
+      "accessedAt": "2026-12-08"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-08",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 8 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Life in the layers",
+      "paragraphs": [
+        "The canopy — the interlocking crowns of the tallest trees — catches most of the sunlight and most of the rain, and hums with birds, insects and climbing mammals. Below it, the understorey of saplings and shade-tolerant shrubs waits in green half-light, growing slowly and seizing any gap where a fallen giant lets the sun pour in.",
+        "The forest floor receives as little as two per cent of the sunlight that strikes the roof. It belongs to fungi, mosses, beetles and decomposers, who run the forest's recycling: every fallen leaf and dead branch is dismantled there and returned to the soil that feeds the canopy above."
+      ]
+    },
+    {
+      "heading": "One building, many climates",
+      "paragraphs": [
+        "On a hot day the canopy can be scorching while the floor below stays cool and damp; on a windy day the roof thrashes while the floor is still. Animals commute between the floors — feeding in one, hiding in another, sleeping in a third.",
+        "Next time you walk a forest path, look up, then down. You are standing in the basement of a building whose roof you can barely see, and every floor is occupied."
+      ]
+    }
+  ],
+  "takeaway": "Canopy, understorey and floor: a forest is a stacked building, and each level runs its own climate and community.",
+  "fiction": false
+}

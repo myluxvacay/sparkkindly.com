@@ -1,0 +1,52 @@
+{
+  "id": "kids-quiz-kids-full-moon-shape-quiz",
+  "scheduledDate": "2031-08-06",
+  "brand": "kids",
+  "prompt": "When the Moon is full, it shines its brightest and roundest in the night sky. What shape is a full Moon?",
+  "options": [
+    {
+      "id": "a",
+      "text": "A banana shape"
+    },
+    {
+      "id": "b",
+      "text": "A round circle"
+    },
+    {
+      "id": "c",
+      "text": "A triangle"
+    },
+    {
+      "id": "d",
+      "text": "A long line"
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": "A full Moon is a round circle of light. On other nights it can look like a banana (a crescent) or a half-circle, but the full Moon is completely round.",
+  "difficulty": "easy",
+  "ageBands": [
+    "3-5",
+    "6-8"
+  ],
+  "sources": [
+    {
+      "title": "Full moon | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Full_moon",
+      "accessedAt": "2026-12-08"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-08",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "ageGuidance": "Ages 3-8, with a grown-up reading the question aloud.",
+  "materials": [
+    "Just a grown-up to read the question aloud"
+  ],
+  "supervision": "A grown-up reads the question and choices aloud and talks through the answer.",
+  "safetyNotes": [
+    "This is a talk-and-answer quiz — no materials or movement needed.",
+    "Keep it playful; every guess gets a kind response."
+  ],
+  "screenFreeExtension": "After the quiz, look for the Moon together before bed and say what shape it is tonight."
+}

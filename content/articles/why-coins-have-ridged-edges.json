@@ -1,0 +1,58 @@
+{
+  "id": "save-draft-2026-12-08-why-coins-have-ridged-",
+  "slug": "why-coins-have-ridged-edges",
+  "brand": "save",
+  "contentType": "article",
+  "title": "Why coins have ridged edges",
+  "description": "Run a thumb around the edge of many coins and you will feel fine ridges — milling, it is called. Those ridges are a 300-year-old security feature, invented when coins were made of real silver and gold and shaving the edges was a quiet way to steal.",
+  "ageBands": [
+    "family"
+  ],
+  "publishedAt": "2026-12-08",
+  "updatedAt": "2026-12-08",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-08",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/money.webp",
+    "alt": "A pink piggy bank",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "money",
+    "coins",
+    "history"
+  ],
+  "sources": [
+    {
+      "title": "Reeding | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Reeding",
+      "accessedAt": "2026-12-08"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-08",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 8 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "The crime the ridges stopped",
+      "paragraphs": [
+        "When coins carried their value in precious metal, clipping was rampant: trim a sliver of silver from every coin that passed through your hands, melt the slivers, and pass the slightly smaller coins on at full value. A clipped coin looked nearly right and weighed only a little less — hard to police, coin by coin.",
+        "Milled edges, pressed into the coin at the mint — a process Isaac Newton championed while running England's Royal Mint — made clipping instantly visible. A coin with damaged ridges announced its own tampering."
+      ]
+    },
+    {
+      "heading": "Why the ridges stayed",
+      "paragraphs": [
+        "Modern coins are tokens, worth more as money than as metal, so clipping is pointless — yet the ridges remain, partly as tradition and partly because they still work: they help distinguish coins by touch, which is genuinely useful for blind and partially sighted people, and different ridge patterns help vending machines and fingers tell denominations apart.",
+        "Next time a coin crosses your palm, read its edge. You are holding a security device older than the steam engine, still quietly on duty."
+      ]
+    }
+  ],
+  "takeaway": "Coin ridges — milling — were invented to expose edge-clipping thieves, and survive because they still help hands tell coins apart.",
+  "fiction": false
+}

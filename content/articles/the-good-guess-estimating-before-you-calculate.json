@@ -1,0 +1,59 @@
+{
+  "id": "grow-draft-2026-12-08-the-good-guess-estimat",
+  "slug": "the-good-guess-estimating-before-you-calculate",
+  "brand": "grow",
+  "contentType": "article",
+  "title": "The good guess: estimating before you calculate",
+  "description": "Before you reach for exact arithmetic, take a swing at the answer. Estimation — rounding numbers to friendly sizes and calculating with those — is not sloppy maths; it is the skill that catches absurd answers and runs every market stall, kitchen and building site.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-08",
+  "updatedAt": "2026-12-08",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-08",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/maths.webp",
+    "alt": "Maths working and numbers",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "maths",
+    "estimation",
+    "numbers"
+  ],
+  "sources": [
+    {
+      "title": "Estimation | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Estimation",
+      "accessedAt": "2026-12-08"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-08",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 8 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Round, then reckon",
+      "paragraphs": [
+        "To estimate 49 × 6, round 49 to 50 and do the easy sum: about 300. The exact answer is 294, and your estimate told you in two seconds that any answer like 2,940 or 29 must be wrong. That error-catching is the point: an estimate is a fence around the answer before you compute it.",
+        "Estimators round with intent — prices up when budgeting, so the total never shocks; times down when planning, so you are never late. Choosing which way to round is a judgement, and it improves fast with practice."
+      ]
+    },
+    {
+      "heading": "A skill hiding everywhere",
+      "paragraphs": [
+        "Cooks estimate whether the pan fits the onions; shoppers estimate whether the basket fits the budget; builders estimate loads before an engineer confirms them. Fermi, the physicist, was famous for estimating wildly unlikely quantities — piano tuners in a city, from a few reasonable guesses multiplied together.",
+        "Try the habit for a week: estimate first, calculate second, and keep score of how close your guesses land. Most people are surprised how quickly the fence tightens."
+      ]
+    }
+  ],
+  "takeaway": "Estimate first, calculate second: a good guess fences in the answer and catches the absurd ones before they escape.",
+  "fiction": false
+}

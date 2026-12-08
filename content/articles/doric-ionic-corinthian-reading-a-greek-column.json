@@ -1,0 +1,59 @@
+{
+  "id": "discover-draft-2026-12-08-doric-ionic-corinthian",
+  "slug": "doric-ionic-corinthian-reading-a-greek-column",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "Doric, Ionic, Corinthian: reading a Greek column",
+  "description": "Greek temples may share the same white stone, but their columns speak three different dialects. Learn to read the capitals — the carved tops — and you can name a temple's style at a glance: plain Doric, scrolled Ionic, or leafy Corinthian.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-08",
+  "updatedAt": "2026-12-08",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-08",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/history.webp",
+    "alt": "Ancient Greek stone ruins under a bright sky",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "ancient-greece",
+    "architecture",
+    "history"
+  ],
+  "sources": [
+    {
+      "title": "Classical order | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Classical_order",
+      "accessedAt": "2026-12-08"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-08",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 8 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Three capitals, three characters",
+      "paragraphs": [
+        "The Doric order is the oldest and plainest: a sturdy column with simple grooves, no base, and a capital like a plain cushion of stone. It suits the Parthenon's solid, serious mood. Ionic columns are slimmer and stand on a base, and their capital curls into two scrolls — volutes — like a rolled scroll or a ram's horns.",
+        "Corinthian, the youngest of the three, dresses its capital in carved acanthus leaves, as if the column were sprouting. It became a favourite of the Romans, who liked their public buildings with a little more flourish."
+      ]
+    },
+    {
+      "heading": "Why the orders mattered",
+      "paragraphs": [
+        "The orders were a shared design language. A builder in any Greek city could specify 'Doric' and everyone knew the proportions, the spacing and the mood — an early standard that let temples be designed, costed and built by people who had never met.",
+        "The language never died: banks, museums, courthouses and parliaments still borrow Greek columns today, usually to borrow a little of that old dignity along with them. Once you can read the capitals, half the grand buildings in any capital city start telling you which dialect they are speaking."
+      ]
+    }
+  ],
+  "takeaway": "Plain cushion, twin scrolls, or a burst of stone leaves — a column's capital names its order: Doric, Ionic or Corinthian.",
+  "fiction": false
+}

@@ -1,0 +1,60 @@
+{
+  "id": "grow-draft-2026-12-08-plants-lean-towards-th",
+  "slug": "plants-lean-towards-the-light",
+  "brand": "grow",
+  "contentType": "article",
+  "title": "Plants lean towards the light",
+  "description": "Leave a pot plant on a windowsill for a week and it will be leaning like a spectator at a fence. Plants grow towards light — phototropism — because a hormone tells the shaded side of the stem to grow faster, bending the plant into the sun.",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-08",
+  "updatedAt": "2026-12-08",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-08",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/plants.webp",
+    "alt": "Young green sprouts",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "plants",
+    "growth",
+    "light"
+  ],
+  "sources": [
+    {
+      "title": "Phototropism | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Phototropism",
+      "accessedAt": "2026-12-08"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-08",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 8 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "A hormone that moves away from light",
+      "paragraphs": [
+        "The bending is driven by auxin, a growth hormone made near the shoot tip. Light makes auxin drift to the shaded side of the stem, and there it speeds growth up. The shaded side grows longer than the lit side, so the stem curves — towards the light, like a rowing boat pulling harder on one side.",
+        "Darwin himself experimented on this, showing with his son Francis that the tip of the shoot senses the light while the bending happens lower down — the plant passes the message along its own stem."
+      ]
+    },
+    {
+      "heading": "Turning the pot",
+      "paragraphs": [
+        "Gardeners use the trick in reverse: give a windowsill plant a quarter-turn every few days and it grows straight and even instead of lopsided, because no side gets to hog the hormone effect for long.",
+        "Outdoors, the same leaning fills whole forests with strategy — seedlings race upwards and bend towards any shaft of light a fallen tree leaves behind. Light is food to a plant, and phototropism is how it reaches for its dinner."
+      ]
+    }
+  ],
+  "takeaway": "A hormone piles up on the stem's shaded side and grows it faster — that lopsided growth is what bends a plant towards the light.",
+  "fiction": false
+}
