@@ -1,0 +1,43 @@
+{
+  "id": "discover-quiz-seasonal-2026-12-08-ptarmigan",
+  "scheduledDate": "2031-05-02",
+  "brand": "discover",
+  "prompt": "The rock ptarmigan is a bird of cold mountains whose feathers change colour with the seasons. What colour is its plumage in winter?",
+  "options": [
+    {
+      "id": "a",
+      "text": "White"
+    },
+    {
+      "id": "b",
+      "text": "Bright red"
+    },
+    {
+      "id": "c",
+      "text": "Blue"
+    },
+    {
+      "id": "d",
+      "text": "Green"
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": "The rock ptarmigan is camouflaged to match the seasons: its feathers moult from white in winter to grey and brown in spring or summer. The white winter plumage hides it against the snow.",
+  "difficulty": "easy",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "sources": [
+    {
+      "title": "Rock ptarmigan | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Rock_ptarmigan",
+      "accessedAt": "2026-12-08"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-08",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

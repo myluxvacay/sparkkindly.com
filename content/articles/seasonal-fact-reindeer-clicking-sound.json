@@ -1,0 +1,62 @@
+{
+  "id": "discover-seasonal-2026-12-08-fact-reindeer-clicking",
+  "slug": "fact-reindeer-make-a-clicking-sound-when-they-walk",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "Fact: reindeer make a clicking sound when they walk",
+  "description": "Santa's reindeer are usually described as silent on rooftops — but a real walking reindeer clicks with every step, and the sound is made inside its feet. A short, sourced fact card.",
+  "publishedAt": "2026-12-08",
+  "updatedAt": "2026-12-08",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-08",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "hero": {
+    "src": "/images/animals.webp",
+    "alt": "A red fox standing in deep snow",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "christmas",
+    "reindeer",
+    "winter-animals",
+    "clicking",
+    "christmas-seasonal-2026"
+  ],
+  "sources": [
+    {
+      "title": "Reindeer | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Reindeer",
+      "accessedAt": "2026-12-08"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-08",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 8 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "The fact",
+      "paragraphs": [
+        "Many reindeer are adapted to produce a clicking sound as they walk. The click is made in the feet: small tendons slip over bone protuberances called sesamoid bones, and each step gives a little snap. A walking herd is therefore not silent at all — it clicks its way across the snow, step by step.",
+        "The sound seems to carry information, too: research has found that loud knee- and foot-clicking is an honest signal of body size, so a reindeer's clicks tell the rest of the herd something true about how big it is."
+      ]
+    },
+    {
+      "heading": "Why a click helps a herd",
+      "paragraphs": [
+        "On dark, snowy ground where animals cannot always see each other clearly, sound is useful. Scientists studying the clicks describe them as a form of non-vocal communication — the herd can hear where its members are and how big they are, without a single call.",
+        "So if you ever hear a real reindeer walk, listen carefully: click, click, click. It is not magic on the roof — it is tendons, bones and a very practical Arctic design."
+      ]
+    }
+  ],
+  "takeaway": "Fact: reindeer make a clicking sound as they walk, produced by tendons slipping over sesamoid bones in their feet — and louder clicks honestly signal a bigger animal.",
+  "fiction": false
+}

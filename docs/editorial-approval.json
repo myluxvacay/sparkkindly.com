@@ -55388,6 +55388,126 @@
         "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
         "factualClaimsReviewedAt": "2026-12-07"
       }
+    },
+    {
+      "kind": "quiz",
+      "id": "discover-quiz-seasonal-2026-12-08-ptarmigan",
+      "priorHash": "1436540001087a2e3a34ff1d015cd86d322acc6f8c723822fd1dd36aef5133fc",
+      "approvedHash": "c482a3035f2e0db1de1eca632b03e28bae8b02fb1003813e74cc566e724936b1",
+      "fields": {
+        "reviewStatus": "approved",
+        "reviewer": "SparkKindly reviewer agent",
+        "reviewedAt": "2026-12-08",
+        "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+      }
+    },
+    {
+      "kind": "article",
+      "id": "discover-seasonal-2026-12-08-fact-reindeer-clicking",
+      "priorHash": "e26e13dd01db117dd811f66cf8481d4370d7df476a4b8d22466bfcc84b8fbcd4",
+      "approvedHash": "44ab80b37413bdb254bb5bfeacdb5ee173003cf06d3e70483895497aacd11fbe",
+      "fields": {
+        "publishedAt": "2026-12-08",
+        "reviewStatus": "approved",
+        "reviewer": "SparkKindly reviewer agent",
+        "reviewedAt": "2026-12-08",
+        "factualClaimsReviewedAt": "2026-12-08",
+        "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+      }
+    },
+    {
+      "kind": "article",
+      "id": "discover-seasonal-2026-12-08-fact-reindeer-names-1823",
+      "priorHash": "cb7a1e55f9a65f2c34f5501a86fde6165f4869e79de0273866cb5e5a89b62d5b",
+      "approvedHash": "4c1c906ee889f2c9f797177a270450ba2cfacadd6245389e59fd250483963e34",
+      "fields": {
+        "publishedAt": "2026-12-08",
+        "reviewStatus": "approved",
+        "reviewer": "SparkKindly reviewer agent",
+        "reviewedAt": "2026-12-08",
+        "factualClaimsReviewedAt": "2026-12-08",
+        "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+      }
+    },
+    {
+      "kind": "article",
+      "id": "discover-seasonal-2026-12-08-fact-shepherds-fields",
+      "priorHash": "3ae2ed3db1d64ce0933fa126417447f0d26b375e69bb4331503694c69edeccfe",
+      "approvedHash": "1aba5ef4a514bfb5b6ed586e4e3c9e502757a98321ed611960bb348d20a7aec5",
+      "fields": {
+        "publishedAt": "2026-12-08",
+        "reviewStatus": "approved",
+        "reviewer": "SparkKindly reviewer agent",
+        "reviewedAt": "2026-12-08",
+        "factualClaimsReviewedAt": "2026-12-08",
+        "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+      }
+    },
+    {
+      "kind": "article",
+      "id": "kids-seasonal-2026-12-08-be-a-winter-animal",
+      "priorHash": "1e936d0e67614aa650bb1bc171172ae2d7bf698a36d945a0f6a0ee33489a255d",
+      "approvedHash": "3c13baad5b180b92312805c2375d49ee5cc52c8422849dba004a982d03e58dab",
+      "fields": {
+        "publishedAt": "2026-12-08",
+        "reviewStatus": "approved",
+        "reviewer": "SparkKindly reviewer agent",
+        "reviewedAt": "2026-12-08",
+        "factualClaimsReviewedAt": "2026-12-08",
+        "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+      }
+    },
+    {
+      "kind": "quiz",
+      "id": "kids-quiz-seasonal-2026-12-08-arctic-hare",
+      "priorHash": "1b6b7133d420b91cb3b33aba0b54759a705aad7f01abca8823858512d5f0b868",
+      "approvedHash": "f89712556076a22ce1e3fd746651029b56381d1d8492277c7eb6e1df68716701",
+      "fields": {
+        "reviewStatus": "approved",
+        "reviewer": "SparkKindly reviewer agent",
+        "reviewedAt": "2026-12-08",
+        "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+      }
+    },
+    {
+      "kind": "article",
+      "id": "together-seasonal-2026-12-08-pinecone-reindeer",
+      "priorHash": "3b7283aea27d74e00d6f7605a36033157fdee5a7c47e652af5fa50f3dae56ee2",
+      "approvedHash": "fa4421b832d762d260d607de1dbacc7bbdf9c83a09de831409d99629cea9fce1",
+      "fields": {
+        "publishedAt": "2026-12-08",
+        "reviewStatus": "approved",
+        "reviewer": "SparkKindly reviewer agent",
+        "reviewedAt": "2026-12-08",
+        "factualClaimsReviewedAt": "2026-12-08",
+        "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+      }
+    },
+    {
+      "kind": "article",
+      "id": "discover-seasonal-2026-12-08-reindeer-eyes",
+      "priorHash": "c239ab516a0cba8ac1f18ebf1366dd8b22f9da3feadca5af33706158d5802380",
+      "approvedHash": "bb614a2c491dbf655386e3559d727ff5bd438e526664def64a10cf123f802ef7",
+      "fields": {
+        "publishedAt": "2026-12-08",
+        "reviewStatus": "approved",
+        "reviewer": "SparkKindly reviewer agent",
+        "reviewedAt": "2026-12-08",
+        "factualClaimsReviewedAt": "2026-12-08",
+        "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+      }
+    },
+    {
+      "kind": "quiz",
+      "id": "together-quiz-seasonal-2026-12-08-donner-blitzen",
+      "priorHash": "e7d4b374c143d68f7f57c0f06ffbd41e0f2eb95f33ffc6a4ec4f795200ec418c",
+      "approvedHash": "75a98799fdbaaed68ec0b8d0b98c6a2de8e42de5cc95d8b5652725e94afad4a2",
+      "fields": {
+        "reviewStatus": "approved",
+        "reviewer": "SparkKindly reviewer agent",
+        "reviewedAt": "2026-12-08",
+        "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+      }
     }
   ]
 }

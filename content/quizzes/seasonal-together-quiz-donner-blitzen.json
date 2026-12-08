@@ -1,0 +1,43 @@
+{
+  "id": "together-quiz-seasonal-2026-12-08-donner-blitzen",
+  "scheduledDate": "2031-05-03",
+  "brand": "together",
+  "prompt": "Two of Santa's reindeer, Donner and Blitzen, have names that come from words for stormy weather. What do their names mean?",
+  "options": [
+    {
+      "id": "a",
+      "text": "Thunder and lightning"
+    },
+    {
+      "id": "b",
+      "text": "Snow and ice"
+    },
+    {
+      "id": "c",
+      "text": "Wind and rain"
+    },
+    {
+      "id": "d",
+      "text": "Star and moon"
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": "In the original 1823 poem the last two reindeer were 'Dunder' and 'Blixem', from a Dutch expression meaning 'thunder' and 'lightning'. The names later became Donder and Blitzen, and then Donner and Blitzen — Donner is the German word for thunder.",
+  "difficulty": "medium",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "sources": [
+    {
+      "title": "Santa Claus's reindeer | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Santa_Claus%27s_reindeer",
+      "accessedAt": "2026-12-08"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-08",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

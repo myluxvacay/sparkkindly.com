@@ -1,0 +1,42 @@
+{
+  "id": "kids-quiz-seasonal-2026-12-08-arctic-hare",
+  "scheduledDate": "2031-05-04",
+  "brand": "kids",
+  "prompt": "When winter comes, the arctic hare grows a new coat. What colour is its winter coat, so it can hide in the snow?",
+  "options": [
+    {
+      "id": "a",
+      "text": "White"
+    },
+    {
+      "id": "b",
+      "text": "Purple"
+    },
+    {
+      "id": "c",
+      "text": "Orange"
+    },
+    {
+      "id": "d",
+      "text": "Black"
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": "The arctic hare's fur turns white in winter. The white coat is camouflage — it hides the hare against the snow — and its bright fur also reflects the sun so the hare does not get too hot in the daytime.",
+  "difficulty": "easy",
+  "ageBands": [
+    "3-5",
+    "6-8"
+  ],
+  "sources": [
+    {
+      "title": "Arctic hare | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Arctic_hare",
+      "accessedAt": "2026-12-08"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-08",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

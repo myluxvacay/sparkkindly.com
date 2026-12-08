@@ -1,0 +1,62 @@
+{
+  "id": "discover-seasonal-2026-12-08-fact-shepherds-fields",
+  "slug": "fact-luke-says-the-shepherds-were-living-in-the-fields-keeping-watch-at-night",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "Fact: Luke says the shepherds were living in the fields, keeping watch at night",
+  "description": "The first people to hear the Christmas news in Luke's Gospel were not in a palace or a temple — they were outdoors, on the night shift, watching sheep. A short, sourced fact card.",
+  "publishedAt": "2026-12-08",
+  "updatedAt": "2026-12-08",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-08",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "hero": {
+    "src": "/images/words.webp",
+    "alt": "A grand library hall glowing warmly",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "christmas",
+    "bible-fact",
+    "luke",
+    "shepherds",
+    "christmas-seasonal-2026"
+  ],
+  "sources": [
+    {
+      "title": "Luke 2 (NIV) | Bible Gateway",
+      "url": "https://www.biblegateway.com/passage/?search=Luke%202&version=NIV",
+      "accessedAt": "2026-12-08"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-08",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 8 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "The fact",
+      "paragraphs": [
+        "Luke 2:8 introduces the shepherds like this: 'And there were shepherds living out in the fields near by, keeping watch over their flocks at night.' Luke's wording says they were not just visiting the fields — they were living out in them, and their work went on through the night, guarding the sheep in the dark.",
+        "It is to these night workers that Luke says the angel appeared, with the announcement of 'good news that will cause great joy for all the people' (Luke 2:10) — the news of the baby born in Bethlehem, lying in a manger (Luke 2:12)."
+      ]
+    },
+    {
+      "heading": "A sign made for shepherds",
+      "paragraphs": [
+        "The sign the angel gives them fits their own world: 'You will find a baby wrapped in cloths and lying in a manger' (Luke 2:12). A manger is a feeding trough for animals — the very thing shepherds knew best. Luke then says the shepherds hurried off, found Mary, Joseph and the baby, and spread the word about what they had been told (Luke 2:16-17).",
+        "In Luke's telling, the biggest announcement in his story is made first not to rulers or priests, but to ordinary people doing an ordinary, muddy, night-time job — and the sign they are given is from their own working lives."
+      ]
+    }
+  ],
+  "takeaway": "Fact: Luke 2:8 says the shepherds were living out in the fields nearby, keeping watch over their flocks at night, when the angel brought them the news of the baby in the manger.",
+  "fiction": false
+}

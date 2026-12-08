@@ -1,0 +1,69 @@
+{
+  "id": "discover-seasonal-2026-12-08-reindeer-eyes",
+  "slug": "reindeer-eyes-change-colour-with-the-seasons",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "Reindeer eyes change colour with the seasons",
+  "description": "A reindeer's eyes are not the same colour all year. The mirror layer inside them is gold in summer and blue in winter — a change scientists found helps them see through the long Arctic dark.",
+  "publishedAt": "2026-12-08",
+  "updatedAt": "2026-12-08",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-08",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "hero": {
+    "src": "/images/animals.webp",
+    "alt": "A red fox standing in deep snow",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "christmas",
+    "reindeer",
+    "winter-animals",
+    "eyes",
+    "arctic",
+    "christmas-seasonal-2026"
+  ],
+  "sources": [
+    {
+      "title": "Reindeer | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Reindeer",
+      "accessedAt": "2026-12-08"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-08",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 8 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "A mirror inside the eye",
+      "paragraphs": [
+        "Behind the retina of a reindeer's eye sits a shiny layer called the tapetum lucidum — a kind of mirror that reflects light back through the eye and helps the animal see in dim light. It is the same layer that makes many animals' eyes glow when a light shines on them at night.",
+        "Researchers from University College London found that in Arctic reindeer this mirror changes colour with the seasons: it is gold in summer and blue in winter. No other animal was known to do this — the reindeer's eyes quite literally change with the calendar."
+      ]
+    },
+    {
+      "heading": "Why blue helps in winter",
+      "paragraphs": [
+        "The Arctic winter brings months of continuous darkness, and the blue winter tapetum scatters and reflects light differently from the gold summer one. The change is thought to improve the reindeer's vision during those dark months, and perhaps to help it spot predators moving against the snow and twilight.",
+        "Reindeer vision holds another surprise: a 2011 UCL study found that reindeer can see ultraviolet light, down to wavelengths of about 320 nanometres — well below the human limit of about 400. In a white landscape, ultraviolet helps things like wolf fur and urine stand out against the snow."
+      ]
+    },
+    {
+      "heading": "Built for the far north",
+      "paragraphs": [
+        "Put the two tricks together — a mirror that turns blue for the dark months, and eyes that can see a kind of light we cannot — and you get an animal remarkably well fitted to the place Christmas stories chose for it: the snowy far north, in the darkest weeks of the year. Santa's reindeer may be storybook, but real reindeer eyes are stranger than the stories."
+      ]
+    }
+  ],
+  "takeaway": "The tapetum lucidum in a reindeer's eye — the mirror layer behind the retina — is gold in summer and blue in winter, helping it see through the long Arctic darkness; reindeer can also see ultraviolet light.",
+  "fiction": false
+}
