@@ -1,0 +1,58 @@
+{
+  "id": "play-draft-2026-12-09-why-e-is-worth-one-til",
+  "slug": "why-e-is-worth-one-tile-values-follow-how-often-letters-appear",
+  "brand": "play",
+  "contentType": "article",
+  "title": "Why E is worth one: tile values follow how often letters appear",
+  "description": "In word-tile games the commonest letter in English, E, is worth a single point, while Q and Z are worth ten. That is not an insult to E — it is the game's whole balancing act, printed on the tiles.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-09",
+  "updatedAt": "2026-12-09",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-09",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/words.webp",
+    "alt": "Printed words on a page",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "word-games",
+    "letters",
+    "scoring"
+  ],
+  "sources": [
+    {
+      "title": "Scrabble letter distributions | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Scrabble_letter_distributions",
+      "accessedAt": "2026-12-09"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-09",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 9 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Common letters, small scores",
+      "paragraphs": [
+        "When Alfred Butts designed his tile game in the 1930s, he counted letters on the front page of a newspaper to decide how many of each tile to make and what each should score. Frequent letters got many tiles and low values; rare letters got few tiles and high values. E appears in about an eighth of English text, so the bag holds twelve E tiles worth one point each.",
+        "The system keeps every rack playable: a bag full of ten-point letters would stall the game, and a bag of one-point letters would make it dull."
+      ]
+    },
+    {
+      "heading": "Playing the values well",
+      "paragraphs": [
+        "Good players treat the values as prices, not rankings. A one-point E that completes a word across two bonus squares beats a ten-point Q parked on a plain square — and knowing which letters are scarce helps you decide whether to hold a tile or play it now."
+      ]
+    }
+  ],
+  "takeaway": "Tile values mirror letter frequency: E is everywhere so it scores one; Q and Z are rare, so they score ten.",
+  "fiction": false
+}

@@ -1,0 +1,70 @@
+{
+  "id": "play-draft-2026-12-09-a-kite-log-record-the-",
+  "slug": "a-kite-log-record-the-wind-the-height-and-the-crashes",
+  "brand": "play",
+  "contentType": "activity",
+  "title": "A kite log: record the wind, the height and the crashes",
+  "description": "Turn kite flying into field science. Each flight gets a log page — wind feel, kite behaviour, best height guess and what went wrong — so the next outing starts from evidence, not memory.",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-09",
+  "updatedAt": "2026-12-09",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-09",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/kite.webp",
+    "alt": "A red-and-yellow kite flying over a meadow",
+    "width": 1200,
+    "height": 800,
+    "credit": "AI-generated image · SparkKindly",
+    "rights": "Generated for SparkKindly; owner-approved for publication on 2026-11-16"
+  },
+  "tags": [
+    "kites",
+    "wind",
+    "records"
+  ],
+  "sources": [
+    {
+      "title": "Kite | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kite",
+      "accessedAt": "2026-12-09"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-09",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 9 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "What to write down",
+      "paragraphs": [
+        "Before launch, note the wind three ways: what the trees are doing, what a ribbon or grass seed does when tossed, and how the kite pulls once it is up. After landing, record the longest steady flight, the highest point against a landmark, and every crash with its likely cause — too little wind, a sudden gust, a dive from turning too sharply.",
+        "Rate each flight out of five and sketch the kite's path. Three or four logged sessions reveal patterns no single flight shows: the field that always works, the hour the wind steadies, the bridle setting that stops the spinning."
+      ]
+    },
+    {
+      "heading": "Fly it safely, log it honestly",
+      "paragraphs": [
+        "Choose open ground well away from roads, power lines and trees, and stop if a storm is anywhere near. The log's most valuable entries are the honest failures — a crash written up properly is a lesson the next flight does not have to repeat."
+      ]
+    }
+  ],
+  "takeaway": "Wind, height, crashes, lessons: a one-page log turns kite flying into an experiment that improves every flight.",
+  "fiction": false,
+  "materials": [
+    "A kite and line",
+    "A notebook and pencil for the log",
+    "A ribbon or grass seeds for testing the wind"
+  ],
+  "supervision": "A grown-up chooses the flying field, keeps everyone clear of roads and power lines and calls a stop if the weather turns.",
+  "safetyNotes": [
+    "Never fly near power lines, roads or airports, and never in or near a thunderstorm.",
+    "Keep the line away from fingers when the kite pulls hard; gloves help on windy days.",
+    "Walk, do not run, while looking up at the kite — watch for holes and obstacles."
+  ]
+}

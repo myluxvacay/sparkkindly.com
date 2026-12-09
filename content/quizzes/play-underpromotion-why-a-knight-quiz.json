@@ -1,0 +1,42 @@
+{
+  "id": "play-quiz-play-underpromotion-why-a-knight-quiz",
+  "scheduledDate": "2031-09-01",
+  "brand": "play",
+  "prompt": "A pawn reaches the last rank and could become a queen — but becoming a queen would leave the opponent with no legal move and the game drawn by stalemate, while becoming a knight gives check and wins. What is this rare choice called?",
+  "options": [
+    {
+      "id": "a",
+      "text": "Castling"
+    },
+    {
+      "id": "b",
+      "text": "Underpromotion"
+    },
+    {
+      "id": "c",
+      "text": "A gambit"
+    },
+    {
+      "id": "d",
+      "text": "En passant"
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": "Promoting to a piece weaker than a queen is called underpromotion. It is rare, but it wins games when a queen would cause stalemate or a knight's check decides the game.",
+  "difficulty": "medium",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "sources": [
+    {
+      "title": "Underpromotion | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Underpromotion",
+      "accessedAt": "2026-12-09"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-09",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

@@ -1,0 +1,58 @@
+{
+  "id": "play-draft-2026-12-09-zugzwang-the-position-",
+  "slug": "zugzwang-the-position-where-moving-makes-it-worse",
+  "brand": "play",
+  "contentType": "article",
+  "title": "Zugzwang: the position where moving makes it worse",
+  "description": "In most positions, having the move is an advantage. In zugzwang it is a curse: every legal move damages your position, and passing — which chess forbids — is the one move you wish you had.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-09",
+  "updatedAt": "2026-12-09",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-09",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/games.webp",
+    "alt": "Wooden chess pieces on a board",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "chess",
+    "strategy",
+    "endgames"
+  ],
+  "sources": [
+    {
+      "title": "Zugzwang | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Zugzwang",
+      "accessedAt": "2026-12-09"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-09",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 9 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "The move you do not want",
+      "paragraphs": [
+        "Zugzwang is a German word meaning 'compulsion to move'. It appears most often in endgames with few pieces, where a king and pawn are locked in a standoff: whoever has to move steps aside, and the other king walks in and wins the pawn. The position itself is balanced — the obligation to move is what loses.",
+        "Beginners find this baffling because new players think of moves as pure opportunity. Zugzwang teaches the deeper truth: a move is also a commitment, and some positions have no move that keeps everything guarded."
+      ]
+    },
+    {
+      "heading": "Spotting it early",
+      "paragraphs": [
+        "Strong players steer towards zugzwang on purpose, shuffling a spare move — a waiting move — so the burden lands on the opponent. When you review a game and a position collapses 'for no reason', look for it: often nothing went wrong except that somebody ran out of harmless moves."
+      ]
+    }
+  ],
+  "takeaway": "Zugzwang: a position so tight that the player who must move loses ground — chess's proof that a move can be a burden.",
+  "fiction": false
+}

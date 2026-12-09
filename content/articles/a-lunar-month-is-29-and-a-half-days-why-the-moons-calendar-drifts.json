@@ -1,0 +1,58 @@
+{
+  "id": "discover-draft-2026-12-09-a-lunar-month-is-29-an",
+  "slug": "a-lunar-month-is-29-and-a-half-days-why-the-moons-calendar-drifts",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "A lunar month is 29½ days: why the Moon's calendar drifts",
+  "description": "From one new Moon to the next takes about 29.5 days — awkwardly, not a whole number, and not a divisor of the year. That single awkward number is why Moon-based calendars slide through the seasons.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-09",
+  "updatedAt": "2026-12-09",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-09",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/moonphases.webp",
+    "alt": "The Moon shown in crescent, half, gibbous and full phases",
+    "width": 1200,
+    "height": 800,
+    "credit": "AI-generated image · SparkKindly",
+    "rights": "Generated for SparkKindly; owner-approved for publication on 2026-11-16"
+  },
+  "tags": [
+    "moon",
+    "calendars",
+    "cycles"
+  ],
+  "sources": [
+    {
+      "title": "Lunar month | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lunar_month",
+      "accessedAt": "2026-12-09"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-09",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 9 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Why 29 and a half?",
+      "paragraphs": [
+        "The Moon takes about 27.3 days to orbit Earth once against the stars, but during that trip Earth has moved along its own orbit around the Sun, so the Moon needs about two extra days to return to the same alignment with the Sun — the alignment that makes a new Moon. The phase cycle, new to new, is therefore about 29.5 days.",
+        "Because a phase month cannot be a whole number of days, lunar calendars alternate 29- and 30-day months to keep step with the real Moon."
+      ]
+    },
+    {
+      "heading": "Twelve moons do not make a year",
+      "paragraphs": [
+        "Twelve lunar months total about 354 days — eleven days short of the solar year. Purely lunar calendars therefore drift: a festival fixed in a lunar month visits every season over about 33 years. Calendars that add an extra month in some years — a leap month — are compromising between the Moon's 29.5 and the Sun's 365."
+      ]
+    }
+  ],
+  "takeaway": "New Moon to new Moon is 29.5 days, so twelve moons fall 11 days short of a year — and lunar calendars drift.",
+  "fiction": false
+}

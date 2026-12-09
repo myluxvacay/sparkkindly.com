@@ -1,0 +1,43 @@
+{
+  "id": "together-quiz-together-friend-is-quietly-sad-quiz",
+  "scheduledDate": "2031-09-03",
+  "brand": "together",
+  "prompt": "Your friend has been quiet all week and today tells you, with tears close, that their dog died at the weekend. Which response is kindest?",
+  "options": [
+    {
+      "id": "a",
+      "text": "'At least he was old — you'll get another one'"
+    },
+    {
+      "id": "b",
+      "text": "'I'm so sorry. Do you want to tell me about him, or shall we just sit together a bit?'"
+    },
+    {
+      "id": "c",
+      "text": "'Cheer up — let's talk about something fun instead'"
+    },
+    {
+      "id": "d",
+      "text": "Change the subject quickly so they do not cry"
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": "Acknowledging the loss and offering a choice — talking or quiet company — respects the grief instead of minimising it or hurrying the person out of it.",
+  "difficulty": "easy",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "sources": [
+    {
+      "title": "Empathy | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Empathy",
+      "accessedAt": "2026-12-09"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-09",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

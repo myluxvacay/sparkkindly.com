@@ -1,0 +1,58 @@
+{
+  "id": "discover-draft-2026-12-09-when-lava-cracks-into-",
+  "slug": "when-lava-cracks-into-columns-the-basalt-hexagons",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "When lava cracks into columns: the basalt hexagons",
+  "description": "Some lava flows cool into ranks of tall stone columns, many with six sides, packed like pencils in a box. The Giant's Causeway in Ireland and Fingal's Cave in Scotland are built from this slow, orderly cracking.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-09",
+  "updatedAt": "2026-12-09",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-09",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/earth.webp",
+    "alt": "A volcano erupting",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "volcanoes",
+    "rocks",
+    "patterns"
+  ],
+  "sources": [
+    {
+      "title": "Giant's Causeway | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Giant%27s_Causeway",
+      "accessedAt": "2026-12-09"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-09",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 9 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Cooling, shrinking, cracking",
+      "paragraphs": [
+        "A thick lava flow cools from its surfaces inward and shrinks as it cools. The shrinking pulls the rock apart into cracks, and cracks that spread evenly settle into polygonal columns — often hexagons, because that pattern relieves the stress with the least cracking, the same geometry mud makes as it dries, scaled up enormously.",
+        "The columns stand perpendicular to the cooling surface, so a flat flow makes vertical pillars, while lava that pooled in a valley can leave columns leaning or fanned like organ pipes."
+      ]
+    },
+    {
+      "heading": "Myth and measurement",
+      "paragraphs": [
+        "Legend said a giant built the Causeway as a stepping-stone bridge to Scotland — and the matching columns at Fingal's Cave, across the sea, made the story feel half true. Geology tells a better one: one ancient lava landscape, split by the Atlantic, cracking by the same physics on both shores."
+      ]
+    }
+  ],
+  "takeaway": "Cooling lava shrinks and cracks into polygonal — often six-sided — columns: physics, not giants, built the Causeway.",
+  "fiction": false
+}

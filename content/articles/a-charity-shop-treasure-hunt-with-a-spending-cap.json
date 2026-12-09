@@ -1,0 +1,68 @@
+{
+  "id": "save-draft-2026-12-09-a-charity-shop-treasur",
+  "slug": "a-charity-shop-treasure-hunt-with-a-spending-cap",
+  "brand": "save",
+  "contentType": "activity",
+  "title": "A charity-shop treasure hunt with a spending cap",
+  "description": "Set a small cap — say five pounds or dollars each — and a category to hunt: the best book, the funniest mug, the most useful kitchen tool. Charity shops reward slow looking, and the cap turns browsing into a game with a finish line.",
+  "ageBands": [
+    "family"
+  ],
+  "publishedAt": "2026-12-09",
+  "updatedAt": "2026-12-09",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-09",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/money.webp",
+    "alt": "A pink piggy bank",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "second-hand",
+    "charity-shops",
+    "budgeting"
+  ],
+  "sources": [
+    {
+      "title": "Charity shop | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Charity_shop",
+      "accessedAt": "2026-12-09"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-09",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 9 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "How the hunt runs",
+      "paragraphs": [
+        "Agree the cap, the category and the time — half an hour is plenty — before you go in. Each hunter may hold one candidate at a time; finding a better one means putting the first back. At the till, each hunter presents their find and its price, and the group votes a winner on usefulness, delight and money left unspent.",
+        "Everything bought should pass the home test: where will it live, and what will it replace? A treasure that becomes clutter was not a bargain at any price."
+      ]
+    },
+    {
+      "heading": "Why it is a money lesson in disguise",
+      "paragraphs": [
+        "Second-hand prices teach value fast: last year's expensive gadget costs less than a new cheap one, and quality shows. The hunt also normalises the best saving habit of all — enjoying the search as much as the purchase, and sometimes winning by buying nothing."
+      ]
+    }
+  ],
+  "takeaway": "A small cap, one category, half an hour: a charity-shop hunt that teaches value, patience and when to buy nothing.",
+  "fiction": false,
+  "materials": [
+    "A small agreed spending cap per person",
+    "A category for the hunt, agreed in advance",
+    "A bag for finds"
+  ],
+  "supervision": "A grown-up holds younger children's money, agrees the cap and checks that finds are safe, clean and age-appropriate before purchase.",
+  "safetyNotes": [
+    "Check second-hand items for damage, sharp edges and working parts before buying; wash or clean finds at home before use.",
+    "Electrical items should only be bought where they have been safety-tested by the shop.",
+    "Respect the shop's rules and other shoppers — the hunt never means hiding items or blocking aisles."
+  ]
+}

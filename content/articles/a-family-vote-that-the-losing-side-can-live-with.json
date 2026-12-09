@@ -1,0 +1,58 @@
+{
+  "id": "together-draft-2026-12-09-a-family-vote-that-the",
+  "slug": "a-family-vote-that-the-losing-side-can-live-with",
+  "brand": "together",
+  "contentType": "article",
+  "title": "A family vote that the losing side can live with",
+  "description": "Votes settle questions; they do not settle feelings. A family vote done well — clear options, a fair count, and a small consolation built in for the losers — leaves nobody campaigning for a recount at bedtime.",
+  "ageBands": [
+    "family"
+  ],
+  "publishedAt": "2026-12-09",
+  "updatedAt": "2026-12-09",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-09",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/together.webp",
+    "alt": "A group of friends with their hands joined together",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "family",
+    "decisions",
+    "fairness"
+  ],
+  "sources": [
+    {
+      "title": "Voting | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Voting",
+      "accessedAt": "2026-12-09"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-09",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 9 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Run the vote properly",
+      "paragraphs": [
+        "State the question in one sentence and list the real options — two or three, all genuinely acceptable to the grown-ups, because a vote with a forbidden winner is a trick, not a vote. Let each side give one short reason, count hands or slips of paper openly, and announce the result once, clearly.",
+        "Secret ballots suit prickly questions; open hands suit easy ones. Either way, agree the method before the arguments start."
+      ]
+    },
+    {
+      "heading": "Look after the losers",
+      "paragraphs": [
+        "The losing side gets the next best thing the winners can honestly offer: their option goes first next time, or a small piece of it survives — the runner-up film becomes next week's, the losing dessert is Sunday's. Rotation is the family's pressure valve: today’s losers can live with a result they know will reverse.",
+        "And some things should never be voted on — safety, kindness, anyone's dignity. Naming those exceptions out loud is part of the lesson."
+      ]
+    }
+  ],
+  "takeaway": "Clear options, an open count, and a consolation that rotates: a fair family vote protects the losers as well as the result.",
+  "fiction": false
+}

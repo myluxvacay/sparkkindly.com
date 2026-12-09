@@ -1,0 +1,69 @@
+{
+  "id": "grow-draft-2026-12-09-a-colour-in-habit-trac",
+  "slug": "a-colour-in-habit-tracker-one-square-a-day",
+  "brand": "grow",
+  "contentType": "activity",
+  "title": "A colour-in habit tracker: one square a day",
+  "description": "Draw a grid of thirty squares, write one small habit above it, and colour a square on every day you do it. The tracker works because the growing chain of colour is more motivating than the habit's first results.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-09",
+  "updatedAt": "2026-12-09",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-09",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/grow.webp",
+    "alt": "A young plant growing towards the light",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "habits",
+    "tracking",
+    "goals"
+  ],
+  "sources": [
+    {
+      "title": "Habit | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Habit",
+      "accessedAt": "2026-12-09"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-09",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 9 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Make the tracker",
+      "paragraphs": [
+        "Choose one habit small enough to survive a bad day — five minutes of practice, one page read, a short walk. Rule a grid, four rows of seven plus two, and put it where the habit happens: by the instrument, the shoes, the bedside table. Colour the day's square as soon as the habit is done; the immediacy is part of the reward.",
+        "Miss a day? Leave the square blank and colour the next one. The rule that saves trackers is 'never miss twice' — a single blank is information, a second is the start of a new, unwanted chain."
+      ]
+    },
+    {
+      "heading": "Read the grid at thirty days",
+      "paragraphs": [
+        "At the month's end the grid tells the truth kindly: clusters of blanks expose the hard days of the week, and long colour runs show what your routine already supports. Shrink the habit or move its cue before blaming your willpower — the tracker is a diagnostic, not a judge."
+      ]
+    }
+  ],
+  "takeaway": "One small habit, thirty squares, colour on completion: a paper tracker that motivates with the chain and diagnoses the misses.",
+  "fiction": false,
+  "materials": [
+    "Paper and a ruler",
+    "Colouring pens or pencils",
+    "A place to display the tracker where the habit happens"
+  ],
+  "supervision": "For younger children a grown-up helps choose a realistically small habit and keeps the tone encouraging — blanks are never punished.",
+  "safetyNotes": [
+    "Choose habits that are safe and age-appropriate; exercise and food habits for children belong with a grown-up's guidance.",
+    "The tracker records effort, not worth — never use it to shame.",
+    "Keep pens and paper away from very young children unsupervised."
+  ]
+}
