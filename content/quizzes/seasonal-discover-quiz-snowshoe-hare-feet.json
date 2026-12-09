@@ -1,0 +1,43 @@
+{
+  "id": "discover-quiz-seasonal-2026-12-09-snowshoe-hare",
+  "scheduledDate": "2031-05-05",
+  "brand": "discover",
+  "prompt": "The snowshoe hare is named for its very large back feet. How do those big feet help the hare in deep snow?",
+  "options": [
+    {
+      "id": "a",
+      "text": "They spread its weight out, like snowshoes, so it does not sink"
+    },
+    {
+      "id": "b",
+      "text": "They work like skis for sliding downhill"
+    },
+    {
+      "id": "c",
+      "text": "They dig burrows under the snow"
+    },
+    {
+      "id": "d",
+      "text": "They make loud thumps to warn other hares"
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": "The snowshoe hare's large hind feet prevent it from sinking into soft snow, much like snowshoes: the wide feet spread the hare's weight over a bigger area. Stiff hairs on the soles of its hind feet form the 'snowshoe' itself.",
+  "difficulty": "easy",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "sources": [
+    {
+      "title": "Snowshoe hare | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Snowshoe_hare",
+      "accessedAt": "2026-12-09"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-09",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

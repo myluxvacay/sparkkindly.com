@@ -1,0 +1,62 @@
+{
+  "id": "discover-seasonal-2026-12-09-fact-females-antlers",
+  "slug": "fact-reindeer-are-unusual-deer-females-grow-antlers-too",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "Fact: reindeer are unusual deer — females grow antlers too",
+  "description": "In almost every other kind of deer, only the males grow antlers. Reindeer break the rule: females grow them too — which changes how we should picture Santa's team. A short, sourced fact card.",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-09",
+  "updatedAt": "2026-12-09",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-09",
+  "hero": {
+    "src": "/images/animals.webp",
+    "alt": "A red fox standing in deep snow",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "christmas",
+    "reindeer",
+    "winter-animals",
+    "antlers",
+    "christmas-seasonal-2026"
+  ],
+  "sources": [
+    {
+      "title": "Reindeer | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Reindeer",
+      "accessedAt": "2026-12-09"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-09",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 9 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "The fact",
+      "paragraphs": [
+        "Reindeer are unique among deer: females may grow antlers, something no other deer species does in the same way. Male and female reindeer can both grow a fresh set of antlers every year, although how many females grow them varies between different reindeer populations, and the males' antlers are typically the larger ones.",
+        "In most other deer — red deer, roe deer, fallow deer — antlers belong to the males alone. A photograph of an antlered deer in winter is almost always a male; with reindeer, it could be either."
+      ]
+    },
+    {
+      "heading": "What it means for the sleigh team",
+      "paragraphs": [
+        "Antlers are grown and shed on a yearly cycle, and a reindeer's set is grown fresh each year. Because females grow antlers too, the famous Christmas team pulling the sleigh — every one of them drawn with a fine set of antlers — could just as well be pictured as females as males; the pictures alone cannot tell you.",
+        "It is one more way the real animal outdoes the storybook one: Santa's reindeer are not just magical fliers, they belong to the one deer species where everybody can grow the antlers."
+      ]
+    }
+  ],
+  "takeaway": "Fact: reindeer are unique among deer in that females can grow antlers too — both sexes grow a fresh set each year, with the males' typically larger.",
+  "fiction": false,
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

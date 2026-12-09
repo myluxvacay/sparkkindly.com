@@ -1,0 +1,51 @@
+{
+  "id": "kids-quiz-seasonal-2026-12-09-antlers",
+  "scheduledDate": "2031-05-07",
+  "brand": "kids",
+  "prompt": "A reindeer grows a new set of antlers every year. What happens to the old antlers?",
+  "options": [
+    {
+      "id": "a",
+      "text": "They fall off, and a new set grows"
+    },
+    {
+      "id": "b",
+      "text": "They stay forever and keep growing longer"
+    },
+    {
+      "id": "c",
+      "text": "They turn into branches"
+    },
+    {
+      "id": "d",
+      "text": "They melt in the spring rain"
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": "Reindeer shed their antlers: the old set falls off, and a brand-new set grows each year. Both boy and girl reindeer can grow antlers — reindeer are the only deer where the females grow them too.",
+  "difficulty": "easy",
+  "ageBands": [
+    "3-5",
+    "6-8"
+  ],
+  "sources": [
+    {
+      "title": "Reindeer | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Reindeer",
+      "accessedAt": "2026-12-09"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-09",
+  "ageGuidance": "Ages 3 to 8, answering with a grown-up.",
+  "materials": [
+    "No materials needed"
+  ],
+  "supervision": "A grown-up reads the question and the answers aloud with the child.",
+  "safetyNotes": [
+    "No safety concerns — this is a read-aloud Christmas quiz."
+  ],
+  "screenFreeExtension": "Draw a reindeer twice: once with its big finished antlers, and once with tiny new antlers just starting to grow — which picture is spring, and which is winter?",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

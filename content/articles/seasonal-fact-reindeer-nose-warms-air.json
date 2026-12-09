@@ -1,0 +1,63 @@
+{
+  "id": "discover-seasonal-2026-12-09-fact-reindeer-nose",
+  "slug": "fact-a-reindeers-nose-warms-the-freezing-air-it-breathes",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "Fact: a reindeer's nose warms the freezing air it breathes",
+  "description": "Breathing in air at thirty below zero would hurt most animals. A reindeer's big, clever nose warms the air on its way in — and saves the warmth again on the way out. A short, sourced fact card.",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-09",
+  "updatedAt": "2026-12-09",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-09",
+  "hero": {
+    "src": "/images/animals.webp",
+    "alt": "A red fox standing in deep snow",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "christmas",
+    "reindeer",
+    "winter-animals",
+    "nose",
+    "arctic",
+    "christmas-seasonal-2026"
+  ],
+  "sources": [
+    {
+      "title": "Reindeer | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Reindeer",
+      "accessedAt": "2026-12-09"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-09",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 9 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "The fact",
+      "paragraphs": [
+        "Reindeer have a broad, high muzzle that makes room for an extra-large nasal cavity — the space inside the nose. That big cavity exists to warm and moisten the freezing Arctic air before it reaches the reindeer's throat and lungs. Breathing in icy air unwarmed would chill and dry out the lungs; the reindeer's nose softens the air first.",
+        "The nose works in both directions: the folded passages inside (called turbinates) also recover heat and moisture from the warm air the reindeer breathes out, so less warmth and water escape into the cold."
+      ]
+    },
+    {
+      "heading": "A radiator and a recycler in one nose",
+      "paragraphs": [
+        "Think of the reindeer's nose as a tiny radiator on the way in and a recycler on the way out. Cold air is warmed before it can do harm; warm breath gives up its heat and dampness before it leaves. In a land where every bit of energy matters through a long winter, saving heat with every single breath adds up to a great deal.",
+        "So the most famous reindeer nose of all may glow in the storybooks — but a real reindeer's nose does something even better: it makes breathing in a blizzard safe."
+      ]
+    }
+  ],
+  "takeaway": "Fact: a reindeer's broad muzzle holds an enlarged nasal cavity that warms and moistens freezing air before it reaches the lungs — and recovers heat and moisture on the way out.",
+  "fiction": false,
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

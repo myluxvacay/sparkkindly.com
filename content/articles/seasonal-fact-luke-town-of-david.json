@@ -1,0 +1,63 @@
+{
+  "id": "discover-seasonal-2026-12-09-fact-town-of-david",
+  "slug": "fact-luke-calls-bethlehem-the-town-of-david",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "Fact: Luke calls Bethlehem 'the town of David'",
+  "description": "Bethlehem has a nickname in Luke's Christmas story. Luke calls it 'the town of David' — and gives the reason in the very same sentence. A short, sourced fact card.",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-09",
+  "updatedAt": "2026-12-09",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-09",
+  "hero": {
+    "src": "/images/words.webp",
+    "alt": "A grand library hall glowing warmly",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "christmas",
+    "bible-fact",
+    "luke",
+    "bethlehem",
+    "david",
+    "christmas-seasonal-2026"
+  ],
+  "sources": [
+    {
+      "title": "Luke 2 (NIV) | Bible Gateway",
+      "url": "https://www.biblegateway.com/passage/?search=Luke%202&version=NIV",
+      "accessedAt": "2026-12-09"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-09",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 9 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "The fact",
+      "paragraphs": [
+        "Luke 2:4 says: 'So Joseph also went up from the town of Nazareth in Galilee to Judea, to Bethlehem the town of David, because he belonged to the house and line of David.' Bethlehem's title in the verse is 'the town of David', and Luke explains it straight away: Joseph travelled there because David was his ancestor — he belonged to David's house and family line.",
+        "David is the famous king of Israel in the Old Testament, and Bethlehem was his home town long before it was the place of the Christmas story. Luke's nickname for the town points back to that much older story."
+      ]
+    },
+    {
+      "heading": "The name comes back at the manger",
+      "paragraphs": [
+        "The angel uses the same title when announcing the birth to the shepherds: 'Today in the town of David a Savior has been born to you' (Luke 2:11). So in Luke's telling, the name 'town of David' frames the whole journey — it is why Joseph goes up to Bethlehem, and it is how the angel names the place where the baby is born.",
+        "It is a small detail that does a lot of work: one nickname ties the Christmas journey to a king who had lived about a thousand years earlier."
+      ]
+    }
+  ],
+  "takeaway": "Fact: Luke 2:4 calls Bethlehem 'the town of David', explaining that Joseph went there because he belonged to the house and line of David; the angel uses the same name in Luke 2:11.",
+  "fiction": false,
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

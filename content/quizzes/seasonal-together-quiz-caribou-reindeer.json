@@ -1,0 +1,43 @@
+{
+  "id": "together-quiz-seasonal-2026-12-09-caribou",
+  "scheduledDate": "2031-05-06",
+  "brand": "together",
+  "prompt": "In North America, the same animal that Europeans call a reindeer has another name: caribou. Caribou and reindeer are…",
+  "options": [
+    {
+      "id": "a",
+      "text": "The same species — caribou is the North American name"
+    },
+    {
+      "id": "b",
+      "text": "Cousins, but different species"
+    },
+    {
+      "id": "c",
+      "text": "The same only at Christmas"
+    },
+    {
+      "id": "d",
+      "text": "Unrelated animals that look alike"
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": "Caribou and reindeer are the same species, Rangifer tarandus. 'Reindeer' is the European name for the species, while in North America the animal is known as caribou — wild North American animals are called caribou, and domesticated ones reindeer.",
+  "difficulty": "medium",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "sources": [
+    {
+      "title": "Reindeer | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Reindeer",
+      "accessedAt": "2026-12-09"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-09",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}
