@@ -1,0 +1,43 @@
+{
+  "id": "together-quiz-seasonal-2026-12-10-yule-lads",
+  "scheduledDate": "2031-05-09",
+  "brand": "together",
+  "prompt": "In Iceland, children leave a shoe in the window before Christmas for the visiting Yule Lads. How many Yule Lads are there in the traditional tales?",
+  "options": [
+    {
+      "id": "a",
+      "text": "Thirteen"
+    },
+    {
+      "id": "b",
+      "text": "Three"
+    },
+    {
+      "id": "c",
+      "text": "Seven"
+    },
+    {
+      "id": "d",
+      "text": "Twenty-five"
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": "Iceland's traditional Yule Lads number thirteen. They visit one by one on the thirteen nights before Christmas, and children who leave a shoe in the window may find a small gift in it — or, in the old tales, a potato if they have been naughty.",
+  "difficulty": "medium",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "sources": [
+    {
+      "title": "Yule Lads | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Yule_Lads",
+      "accessedAt": "2026-12-10"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-10",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

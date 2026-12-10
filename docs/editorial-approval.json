@@ -56140,6 +56140,126 @@
         "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
         "factualClaimsReviewedAt": "2026-12-09"
       }
+    },
+    {
+      "kind": "quiz",
+      "id": "discover-quiz-seasonal-2026-12-10-hoof-grip",
+      "priorHash": "c8968c6bbd79706f86d904a0f067ca3325109315e774e35ea6d211f0a1c0f636",
+      "approvedHash": "ea161d2a97b29f3e883b33f53e780f281b44521982e7c1ef4627697f7d848627",
+      "fields": {
+        "reviewStatus": "approved",
+        "reviewer": "SparkKindly reviewer agent",
+        "reviewedAt": "2026-12-10",
+        "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+      }
+    },
+    {
+      "kind": "article",
+      "id": "discover-seasonal-2026-12-10-fact-truce",
+      "priorHash": "6bfbe409ad831c2ae2733b7879e1e2970c159dad81f9acf43488ea8756eb8c5f",
+      "approvedHash": "70cc30144013ef87007f4065439571dd8ff1dd94d27cb93f862b375f3f65ea51",
+      "fields": {
+        "publishedAt": "2026-12-10",
+        "reviewStatus": "approved",
+        "reviewer": "SparkKindly reviewer agent",
+        "reviewedAt": "2026-12-10",
+        "factualClaimsReviewedAt": "2026-12-10",
+        "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+      }
+    },
+    {
+      "kind": "article",
+      "id": "discover-seasonal-2026-12-10-fact-migration",
+      "priorHash": "279f6bbed63163ece67791b0c7cc4e1842543698d87f48428da92bad9d578982",
+      "approvedHash": "876f8c3794dd65b04996cc05f5df8620bc2da3206f7596183388dea92a937ab3",
+      "fields": {
+        "publishedAt": "2026-12-10",
+        "reviewStatus": "approved",
+        "reviewer": "SparkKindly reviewer agent",
+        "reviewedAt": "2026-12-10",
+        "factualClaimsReviewedAt": "2026-12-10",
+        "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+      }
+    },
+    {
+      "kind": "article",
+      "id": "discover-seasonal-2026-12-10-fact-gospels",
+      "priorHash": "8887105aabf3c36429ed661fe29ecb90c91cc660dbcd089dabba87efc81ee52f",
+      "approvedHash": "e2a5942d19e5fb7dee222a0794afc7b26c808a0fcfe3df8d76996a5502b7e90e",
+      "fields": {
+        "publishedAt": "2026-12-10",
+        "reviewStatus": "approved",
+        "reviewer": "SparkKindly reviewer agent",
+        "reviewedAt": "2026-12-10",
+        "factualClaimsReviewedAt": "2026-12-10",
+        "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+      }
+    },
+    {
+      "kind": "article",
+      "id": "kids-seasonal-2026-12-10-dress-teddy",
+      "priorHash": "a1c5e13bc01f239d5a2e8cd411cb38ef02a928782571800299871de43a7432e9",
+      "approvedHash": "94ab2f25ef60ec02391fce300030ae21c6eb78a29ea3b23cff313b863513f28a",
+      "fields": {
+        "publishedAt": "2026-12-10",
+        "reviewStatus": "approved",
+        "reviewer": "SparkKindly reviewer agent",
+        "reviewedAt": "2026-12-10",
+        "factualClaimsReviewedAt": "2026-12-10",
+        "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+      }
+    },
+    {
+      "kind": "quiz",
+      "id": "kids-quiz-seasonal-2026-12-10-penguin-egg",
+      "priorHash": "9b7cefd1e90ed34e0bedc38bcaa7872afb5f544b3611fd8ccaef5a020ec19036",
+      "approvedHash": "55471bb6dbef9670f176fc2fe3fb73590d0a4ebd6e5b0a80a84144a9c8c2b36c",
+      "fields": {
+        "reviewStatus": "approved",
+        "reviewer": "SparkKindly reviewer agent",
+        "reviewedAt": "2026-12-10",
+        "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+      }
+    },
+    {
+      "kind": "article",
+      "id": "discover-seasonal-2026-12-10-reindeer-hooves",
+      "priorHash": "822a8d32dd6a41b09a14522141ffddf3368ea9bd9311cb81868284da470ddeb1",
+      "approvedHash": "d3eaeff3242684d25a51a6fbca05ae934edf3275e76e2404170e7e4257252ca6",
+      "fields": {
+        "publishedAt": "2026-12-10",
+        "reviewStatus": "approved",
+        "reviewer": "SparkKindly reviewer agent",
+        "reviewedAt": "2026-12-10",
+        "factualClaimsReviewedAt": "2026-12-10",
+        "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+      }
+    },
+    {
+      "kind": "article",
+      "id": "together-seasonal-2026-12-10-popcorn-garland",
+      "priorHash": "214774fb30ebb38b116b5d20d154950db2c3c2f5090a93eaaf57e3d9f8345ac8",
+      "approvedHash": "70ffbc328ad5c938806ba3a6fdaa338bfd12ab788856c8078c316718c8335ffc",
+      "fields": {
+        "publishedAt": "2026-12-10",
+        "reviewStatus": "approved",
+        "reviewer": "SparkKindly reviewer agent",
+        "reviewedAt": "2026-12-10",
+        "factualClaimsReviewedAt": "2026-12-10",
+        "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+      }
+    },
+    {
+      "kind": "quiz",
+      "id": "together-quiz-seasonal-2026-12-10-yule-lads",
+      "priorHash": "69d9e62769a3450250e9c2ef20a9ee1f8ff3beb38ae7fef8277e9a80550d7dab",
+      "approvedHash": "e0db4412ef1ac77af18c6a50b09cd7d78efb8d2fb9423412424d1e352f036553",
+      "fields": {
+        "reviewStatus": "approved",
+        "reviewer": "SparkKindly reviewer agent",
+        "reviewedAt": "2026-12-10",
+        "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+      }
     }
   ]
 }

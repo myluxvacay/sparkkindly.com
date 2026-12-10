@@ -1,0 +1,88 @@
+{
+  "id": "together-seasonal-2026-12-10-popcorn-garland",
+  "slug": "string-a-popcorn-and-cranberry-garland-together",
+  "brand": "together",
+  "contentType": "activity",
+  "title": "String a popcorn and cranberry garland together",
+  "description": "An old-fashioned Christmas craft you can eat (a little) while you make it: thread plain popcorn and bright cranberries onto a long string, turn by turn, until the tree has a garland you made together.",
+  "publishedAt": "2026-12-10",
+  "updatedAt": "2026-12-10",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-10",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "ageBands": [
+    "3-5",
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "hero": {
+    "src": "/images/family.webp",
+    "alt": "A family holding hands on a walk, with strings of warm lights glowing in the distance",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "christmas",
+    "garland",
+    "popcorn",
+    "cranberries",
+    "craft",
+    "together",
+    "christmas-seasonal-2026"
+  ],
+  "sources": [
+    {
+      "title": "Popcorn | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Popcorn",
+      "accessedAt": "2026-12-10"
+    },
+    {
+      "title": "Christmas tree | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Christmas_tree",
+      "accessedAt": "2026-12-10"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-10",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 10 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "A garland from the kitchen cupboard",
+      "paragraphs": [
+        "Long before shops sold tinsel, families decorated Christmas trees with things from the kitchen: strings of popcorn, cranberries, nuts and dried fruit. A popcorn garland is still one of the easiest decorations to make together — the materials cost almost nothing, small hands can do most of the threading, and the finished string looks like a line of tiny snowballs dotted with red berries."
+      ]
+    },
+    {
+      "heading": "Thread it, turn by turn",
+      "paragraphs": [
+        "You need: a big bowl of plain popped popcorn (day-old popcorn threads best, because fresh popcorn crumbles), a cup of fresh cranberries, strong thread or fine string cut to about an arm's length per person, and a blunt sewing needle for each grown-up or older child. Thread the needle and tie a big knot. Push the needle through the middle of a piece of popcorn, slide it down, then thread one cranberry. Popcorn, cranberry, popcorn — keep the pattern going, or invent your own. Join everyone's strings together with knots to make one long garland."
+      ]
+    },
+    {
+      "heading": "Hang it, then feed the birds",
+      "paragraphs": [
+        "Drape the garland on the tree in loose swags, stepping back together to check it hangs evenly. After Christmas, do not throw it away: hang the garland on an outdoor tree or bush, and the birds and squirrels will finish it for you — a New Year feast that takes the decoration down one bite at a time."
+      ]
+    }
+  ],
+  "takeaway": "Thread plain popcorn and fresh cranberries onto string, turn by turn, to make an old-fashioned Christmas garland together — then hang it outside after Christmas as a feast for the birds.",
+  "fiction": false,
+  "materials": [
+    "A big bowl of plain popped popcorn (popped the day before threads best)",
+    "1 cup fresh cranberries",
+    "Strong thread or fine string, about an arm's length per person",
+    "Blunt sewing needles (one per grown-up or older child)",
+    "Scissors (grown-up use)"
+  ],
+  "supervision": "A grown-up supervises throughout, threads needles, and does all cutting; young children thread only with a grown-up's hands guiding the needle, or push pre-threaded pieces along the string.",
+  "safetyNotes": [
+    "Needles are sharp: only grown-ups and older children handle them, needles are counted out and counted back in, and a needle is never left in the popcorn bowl.",
+    "Popcorn and raw cranberries are choking hazards for children under 3 — under-3s help by carrying and counting pieces instead of eating or threading, and nobody eats while laughing or moving about.",
+    "Use plain popcorn for the garland (no butter or salt — it keeps better and is safer for the birds later), and wash hands before and after handling food."
+  ],
+  "screenFreeExtension": "Turn threading into a pattern game: call out a pattern (two popcorn, one cranberry…) and let each person try to keep it going to the end of their string without a mistake."
+}

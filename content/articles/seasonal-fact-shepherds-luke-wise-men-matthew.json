@@ -1,0 +1,67 @@
+{
+  "id": "discover-seasonal-2026-12-10-fact-gospels",
+  "slug": "fact-the-shepherds-are-only-in-luke-and-the-wise-men-only-in-matthew",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "Fact: the shepherds are only in Luke, and the wise men only in Matthew",
+  "description": "In a Christmas play, the shepherds and the wise men all crowd around the same manger. In the Bible itself, they never meet: each group appears in a different Gospel. A short, sourced fact card.",
+  "publishedAt": "2026-12-10",
+  "updatedAt": "2026-12-10",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-10",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "hero": {
+    "src": "/images/words.webp",
+    "alt": "A grand library hall glowing warmly",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "christmas",
+    "bible-fact",
+    "luke",
+    "matthew",
+    "shepherds",
+    "wise-men",
+    "christmas-seasonal-2026"
+  ],
+  "sources": [
+    {
+      "title": "Luke 2 (NIV) | Bible Gateway",
+      "url": "https://www.biblegateway.com/passage/?search=Luke%202&version=NIV",
+      "accessedAt": "2026-12-10"
+    },
+    {
+      "title": "Matthew 2 (NIV) | Bible Gateway",
+      "url": "https://www.biblegateway.com/passage/?search=Matthew%202&version=NIV",
+      "accessedAt": "2026-12-10"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-10",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 10 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "The fact",
+      "paragraphs": [
+        "Two Gospels tell the story of Jesus' birth, and each one tells it with different visitors. Luke's account (Luke 2) tells of shepherds living in the fields near Bethlehem, who hear the angel's announcement and hurry to see the baby lying in a manger. Matthew's account (Matthew 2) tells of wise men — Magi — from the east, who follow a star and bring gifts of gold, frankincense and myrrh. The shepherds never appear in Matthew, and the wise men never appear in Luke."
+      ]
+    },
+    {
+      "heading": "Why Christmas plays mix them together",
+      "paragraphs": [
+        "Christmas plays, cards and carols usually combine the two accounts into one scene, so that everyone arrives at the manger together — shepherds, wise men, angels and animals all at once. That is a tradition built from both stories, not a scene either Gospel describes on its own. Knowing which visitors belong to which Gospel is a good first detective clue when you read the Christmas story for yourself: fields and a manger point to Luke; a star and gifts point to Matthew."
+      ]
+    }
+  ],
+  "takeaway": "Fact: the shepherds appear only in Luke's birth account (Luke 2) and the wise men only in Matthew's (Matthew 2); the familiar scene with both groups together combines the two Gospels.",
+  "fiction": false
+}

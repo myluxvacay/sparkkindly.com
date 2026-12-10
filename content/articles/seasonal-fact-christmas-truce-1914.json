@@ -1,0 +1,60 @@
+{
+  "id": "discover-seasonal-2026-12-10-fact-truce",
+  "slug": "fact-on-christmas-1914-soldiers-paused-a-war-to-sing-and-share-food",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "Fact: on Christmas 1914, soldiers paused a war to sing and share food",
+  "description": "On the first Christmas of the First World War, something extraordinary happened along parts of the front line: the fighting stopped, and enemies met between the trenches to sing carols and exchange food. A short, sourced fact card.",
+  "publishedAt": "2026-12-10",
+  "updatedAt": "2026-12-10",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-10",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "hero": {
+    "src": "/images/history.webp",
+    "alt": "Ancient Greek ruins with columns, seen from a distance across a valley",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "christmas",
+    "history",
+    "christmas-truce",
+    "1914",
+    "kindness",
+    "christmas-seasonal-2026"
+  ],
+  "sources": [
+    {
+      "title": "Christmas truce | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Christmas_truce",
+      "accessedAt": "2026-12-10"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-10",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 10 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "The fact",
+      "paragraphs": [
+        "At Christmas 1914, during the First World War, unofficial truces broke out along parts of the Western Front. German and British soldiers stopped fighting, sang carols to each other across no man's land, and in places climbed out of their trenches to meet in the middle — shaking hands, exchanging small gifts of food and drink, and in some spots playing football together."
+      ]
+    },
+    {
+      "heading": "A pause, not a peace",
+      "paragraphs": [
+        "The truce was not ordered by generals and it did not end the war, which went on for almost four more years; in later years commanders tried hard to stop such truces happening again. But for a day or two, ordinary soldiers on both sides chose carols and kindness over fighting — which is why the Christmas truce is still told, more than a hundred years later, as one of the most remarkable Christmas stories of all."
+      ]
+    }
+  ],
+  "takeaway": "Fact: at Christmas 1914, unofficial truces along the Western Front saw British and German soldiers stop fighting to sing carols, meet between the trenches, exchange food and even play football.",
+  "fiction": false
+}

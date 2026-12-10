@@ -1,0 +1,42 @@
+{
+  "id": "kids-quiz-seasonal-2026-12-10-penguin-egg",
+  "scheduledDate": "2031-05-10",
+  "brand": "kids",
+  "prompt": "A daddy emperor penguin looks after one precious egg all through the freezing winter. Where does he keep the egg warm?",
+  "options": [
+    {
+      "id": "a",
+      "text": "Balanced on his feet, tucked under his warm tummy"
+    },
+    {
+      "id": "b",
+      "text": "Buried deep in the snow"
+    },
+    {
+      "id": "c",
+      "text": "Floating on the sea"
+    },
+    {
+      "id": "d",
+      "text": "In a nest made of sticks"
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": "The father emperor penguin holds the egg on top of his feet and covers it with a warm flap of feathered skin called a brood pouch, keeping it safe from the ice while the mother is away feeding at sea.",
+  "difficulty": "easy",
+  "ageBands": [
+    "3-5",
+    "6-8"
+  ],
+  "sources": [
+    {
+      "title": "Emperor penguin | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Emperor_penguin",
+      "accessedAt": "2026-12-10"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-10",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

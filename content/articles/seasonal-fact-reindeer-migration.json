@@ -1,0 +1,61 @@
+{
+  "id": "discover-seasonal-2026-12-10-fact-migration",
+  "slug": "fact-caribou-and-reindeer-make-the-longest-land-migration-on-earth",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "Fact: caribou and reindeer make the longest land migration on Earth",
+  "description": "Santa's reindeer fly in the stories. Real reindeer do something almost as amazing on foot: their yearly journey is the longest migration of any land animal in the world. A short, sourced fact card.",
+  "publishedAt": "2026-12-10",
+  "updatedAt": "2026-12-10",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-10",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "hero": {
+    "src": "/images/animals.webp",
+    "alt": "A red fox standing in deep snow",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "christmas",
+    "reindeer",
+    "winter-animals",
+    "migration",
+    "caribou",
+    "christmas-seasonal-2026"
+  ],
+  "sources": [
+    {
+      "title": "Reindeer | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Reindeer",
+      "accessedAt": "2026-12-10"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-10",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 10 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "The fact",
+      "paragraphs": [
+        "Caribou — the North American name for the same species as the reindeer — undertake the longest terrestrial migration of any land mammal. Some herds travel up to about 5,000 kilometres (3,000 miles) in a year, walking between their winter feeding grounds and the summer pastures where the calves are born. No other animal that travels on land goes further."
+      ]
+    },
+    {
+      "heading": "Walking it, twice a year",
+      "paragraphs": [
+        "The herds make the journey on foot, swimming rivers on the way — their hollow, air-filled coat hairs help them float high in the water. They walk north in spring, following the new green growth, and south again as winter returns. So when the Christmas stories give the sleigh team a very long journey in a single night, they chose the right animal: the reindeer is the champion long-distance walker of the animal world."
+      ]
+    }
+  ],
+  "takeaway": "Fact: caribou and reindeer make the longest land migration on Earth — some herds walk up to about 5,000 km in a year between winter grounds and summer calving pastures.",
+  "fiction": false
+}

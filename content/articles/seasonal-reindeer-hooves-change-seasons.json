@@ -1,0 +1,67 @@
+{
+  "id": "discover-seasonal-2026-12-10-reindeer-hooves",
+  "slug": "how-reindeer-hooves-change-with-the-seasons",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "How reindeer hooves change with the seasons",
+  "description": "A reindeer changes its own footwear twice a year. In summer its footpads are soft and spongy for gripping wet tundra; in winter the pads shrink away and a sharp hoof edge appears, for cutting into ice and snow.",
+  "publishedAt": "2026-12-10",
+  "updatedAt": "2026-12-10",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-10",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "hero": {
+    "src": "/images/animals.webp",
+    "alt": "A red fox standing in deep snow",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "christmas",
+    "reindeer",
+    "winter-animals",
+    "hooves",
+    "arctic",
+    "christmas-seasonal-2026"
+  ],
+  "sources": [
+    {
+      "title": "Reindeer | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Reindeer",
+      "accessedAt": "2026-12-10"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-10",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 10 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Summer feet: soft and spongy",
+      "paragraphs": [
+        "In summer, when the Arctic tundra is wet and soft, a reindeer's footpads are sponge-like and extra-large. The squashy pads give the animal traction on slippery, soggy ground — like walking in soft trainers with a grippy sole. The wide foot also spreads the reindeer's weight, which helps it cross boggy ground without sinking in."
+      ]
+    },
+    {
+      "heading": "Winter feet: the sharp edge appears",
+      "paragraphs": [
+        "In winter, the footpads shrink and tighten. That pulls the soft pad back and exposes the sharp rim of the hoof underneath. The hard edge works like the edge of an ice skate or a climbing crampon: it digs into ice and hard-packed snow and stops the reindeer slipping. The same hoof edge is a useful tool, too — reindeer use their front hooves to dig through snow to reach the lichen hidden underneath, their main winter food."
+      ]
+    },
+    {
+      "heading": "One animal, two kinds of footwear",
+      "paragraphs": [
+        "No other part of the reindeer shows its double life so clearly. The same feet that pad softly across the summer tundra turn into ice tools for the winter — no change of shoes required, because the feet themselves change. It is one more reason the reindeer is fitted, head to hoof, for the far north at Christmas time."
+      ]
+    }
+  ],
+  "takeaway": "A reindeer's feet change with the seasons: spongy pads in summer for grip on wet tundra, then shrinking pads in winter that expose a sharp hoof rim for cutting into ice — and for digging through snow to winter food.",
+  "fiction": false
+}

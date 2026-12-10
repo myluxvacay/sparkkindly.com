@@ -1,0 +1,43 @@
+{
+  "id": "discover-quiz-seasonal-2026-12-10-hoof-grip",
+  "scheduledDate": "2031-05-08",
+  "brand": "discover",
+  "prompt": "In winter, a reindeer's soft footpads shrink and the sharp rim of its hoof shows. How does that sharp edge help?",
+  "options": [
+    {
+      "id": "a",
+      "text": "It digs into ice and snow like a crampon, so the reindeer does not slip"
+    },
+    {
+      "id": "b",
+      "text": "It makes a clicking sound to call the herd"
+    },
+    {
+      "id": "c",
+      "text": "It melts the ice so the reindeer can drink"
+    },
+    {
+      "id": "d",
+      "text": "It draws pictures in the snow"
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": "In winter the reindeer's footpads shrink and tighten, exposing the sharp rim of the hoof. The hard edge cuts into ice and hard snow and gives grip, like a crampon — and the reindeer also uses its front hooves to dig through snow to the lichen underneath.",
+  "difficulty": "medium",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "sources": [
+    {
+      "title": "Reindeer | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Reindeer",
+      "accessedAt": "2026-12-10"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-10",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}
