@@ -1,0 +1,57 @@
+{
+  "id": "save-draft-2026-12-10-why-prices-end-in-nine",
+  "slug": "why-prices-end-in-nine-the-penny-that-changes-your-mind",
+  "brand": "save",
+  "contentType": "article",
+  "title": "Why prices end in nine: the penny that changes your mind",
+  "description": "A price of £9.99 is one penny below £10, yet shoppers reliably read it as 'nine-something' and judge it far cheaper than it is. Shops have exploited that reading habit for over a century — knowing the trick is most of the defence.",
+  "ageBands": [
+    "family"
+  ],
+  "publishedAt": "2026-12-10",
+  "updatedAt": "2026-12-10",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-10",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/money.webp",
+    "alt": "A pink piggy bank",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "prices",
+    "shopping",
+    "psychology"
+  ],
+  "sources": [
+    {
+      "title": "Psychological pricing | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Psychological_pricing",
+      "accessedAt": "2026-12-10"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-10",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 10 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Reading left to right",
+      "paragraphs": [
+        "We read prices the way we read words: the first digit anchors the judgement before the rest arrives. £9.99 files itself under 'nine' and the .99 is processed as small print, so the brain's summary is 'about nine pounds' for something that costs essentially ten. Researchers call it the left-digit effect, and it survives even when shoppers know it exists.",
+        "The habit may have begun innocently — some historians credit 19th-century shops pricing just below round numbers so assistants had to open the till for change, creating a record of every sale."
+      ]
+    },
+    {
+      "heading": "The shopper's counter-move",
+      "paragraphs": [
+        "Round every price up before judging it: £9.99 is £10, £4.95 is £5. Compare the rounded figures and the charm falls away — two 'bargains' a penny apart become visibly identical, and the genuinely cheaper option, when there is one, stands out in whole pounds."
+      ]
+    }
+  ],
+  "takeaway": "Read £9.99 as £10: rounding up defeats the left-digit trick that makes a penny's difference feel like a pound's.",
+  "fiction": false
+}

@@ -1,0 +1,52 @@
+{
+  "id": "kids-quiz-kids-moon-reflects-sunlight-quiz",
+  "scheduledDate": "2031-09-12",
+  "brand": "kids",
+  "prompt": "The Moon glows in the night sky. Where does its light really come from?",
+  "options": [
+    {
+      "id": "a",
+      "text": "The Moon makes its own light, like a lamp"
+    },
+    {
+      "id": "b",
+      "text": "The Moon reflects the Sun's light, like a mirror"
+    },
+    {
+      "id": "c",
+      "text": "City lights shine up onto it"
+    },
+    {
+      "id": "d",
+      "text": "Stars sprinkle light on it"
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": "The Moon does not make its own light. Sunlight falls on the Moon and reflects back to us, the way a mirror reflects light — which is why we only see the part of the Moon the Sun is shining on.",
+  "difficulty": "easy",
+  "ageBands": [
+    "3-5",
+    "6-8"
+  ],
+  "sources": [
+    {
+      "title": "Moonlight | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Moonlight",
+      "accessedAt": "2026-12-10"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-10",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "ageGuidance": "Ages 3-8, with a grown-up reading the question aloud.",
+  "materials": [
+    "Just a grown-up to read the question aloud"
+  ],
+  "supervision": "A grown-up reads the question and choices aloud and talks through the answer.",
+  "safetyNotes": [
+    "This is a talk-and-answer quiz — no materials or movement needed.",
+    "Every guess gets a kind response; there is no score."
+  ],
+  "screenFreeExtension": "After the quiz, shine a torch at a ball in a dark room and watch how only the torch side lights up, just like the Moon."
+}

@@ -1,0 +1,58 @@
+{
+  "id": "discover-draft-2026-12-10-a-telescope-is-a-light",
+  "slug": "a-telescope-is-a-light-bucket-why-bigger-lenses-see-fainter-stars",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "A telescope is a light bucket: why bigger lenses see fainter stars",
+  "description": "A telescope's main job is not magnifying — it is collecting. Its wide lens or mirror gathers far more light than your pupil can, pours it into your eye, and faint stars that were always there suddenly appear.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-10",
+  "updatedAt": "2026-12-10",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-10",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/telescope.webp",
+    "alt": "A handmade cardboard telescope by a window at night",
+    "width": 1200,
+    "height": 800,
+    "credit": "AI-generated image · SparkKindly",
+    "rights": "Generated for SparkKindly; owner-approved for publication on 2026-11-16"
+  },
+  "tags": [
+    "telescopes",
+    "stars",
+    "light"
+  ],
+  "sources": [
+    {
+      "title": "Telescope | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Telescope",
+      "accessedAt": "2026-12-10"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-10",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 10 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Gather first, magnify second",
+      "paragraphs": [
+        "Your pupil opens to at most about seven millimetres. A modest telescope lens of seventy millimetres has a hundred times the area, so it collects roughly a hundred times as much light from every star. Faint objects cross the threshold of visibility not because they were enlarged, but because enough of their light finally arrived.",
+        "Magnification is the eyepiece's separate job, and too much of it on a small telescope just enlarges the blur — which is why astronomers praise a telescope's aperture, its light-bucket width, before its power."
+      ]
+    },
+    {
+      "heading": "The bucket principle everywhere",
+      "paragraphs": [
+        "The same maths explains why owls have huge eyes, why camera lenses for night photography are wide and expensive, and why the great observatory mirrors keep growing: in the dark, collecting area is everything. A cardboard telescope by a window works on the identical principle, just with a smaller bucket."
+      ]
+    }
+  ],
+  "takeaway": "Aperture is the headline: a telescope gathers light like a bucket catches rain, and magnification only spreads what was gathered.",
+  "fiction": false
+}

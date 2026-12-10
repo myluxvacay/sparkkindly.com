@@ -1,0 +1,58 @@
+{
+  "id": "discover-draft-2026-12-10-clouds-are-heavy-so-wh",
+  "slug": "clouds-are-heavy-so-why-do-they-float",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "Clouds are heavy — so why do they float?",
+  "description": "A fair-sized cloud holds hundreds of tonnes of water, about as much as a fleet of lorries. It floats anyway, because that water is spread as droplets so tiny that the air itself can hold them up.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-10",
+  "updatedAt": "2026-12-10",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-10",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/weather.webp",
+    "alt": "Clouds in a blue sky",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "clouds",
+    "weather",
+    "air"
+  ],
+  "sources": [
+    {
+      "title": "Cloud | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Cloud",
+      "accessedAt": "2026-12-10"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-10",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 10 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Heavy water, tiny pieces",
+      "paragraphs": [
+        "A cloud is not a single object but a swarm: billions of droplets, each about a hundredth of a millimetre across. A droplet that small falls through air extremely slowly — air resistance nearly cancels its weight — and gentle rising air inside the cloud pushes back up harder than the droplets sink.",
+        "Add the weights together and the total is enormous; divide it into droplets and every piece is nearly weightless against the air. Both facts are true at once, which is why the question feels impossible until you think in droplets."
+      ]
+    },
+    {
+      "heading": "When clouds stop floating",
+      "paragraphs": [
+        "Droplets that collide and merge grow heavier than the updrafts can support, and the cloud's cargo finally falls as rain. A darkening cloud base is often the visible sign: droplets growing, light blocked, the balance tipping from floating to falling."
+      ]
+    }
+  ],
+  "takeaway": "A cloud's hundreds of tonnes float because they are split into droplets so small that rising air holds each one up — until they merge and fall as rain.",
+  "fiction": false
+}

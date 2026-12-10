@@ -1,0 +1,57 @@
+{
+  "id": "save-draft-2026-12-10-save-backwards-from-th",
+  "slug": "save-backwards-from-the-date-putting-a-price-on-a-future-day",
+  "brand": "save",
+  "contentType": "article",
+  "title": "Save backwards from the date: putting a price on a future day",
+  "description": "Most saving starts with whatever is left over, which is usually nothing. Saving backwards starts with the date and the price — a trip in June, a bike by a birthday — and divides, turning a wish into a weekly number small enough to obey.",
+  "ageBands": [
+    "family"
+  ],
+  "publishedAt": "2026-12-10",
+  "updatedAt": "2026-12-10",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-10",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/money.webp",
+    "alt": "A pink piggy bank",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "saving",
+    "goals",
+    "planning"
+  ],
+  "sources": [
+    {
+      "title": "Saving | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Saving",
+      "accessedAt": "2026-12-10"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-10",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 10 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "The backwards sum",
+      "paragraphs": [
+        "Write the goal, its real price and the date it must be paid. Count the weeks between now and then, and divide: a £240 trip twenty weeks away is £12 a week. The number is now a fact to plan around, not a hope — and if it is impossibly large, the date or the goal must move, which is better discovered today than in week nineteen.",
+        "Pay the weekly amount first, on payday, into a separate place. Saving what remains at the end of the week fails because the end of the week is exactly when money evaporates."
+      ]
+    },
+    {
+      "heading": "Make the target visible",
+      "paragraphs": [
+        "A progress line on the fridge — weeks across, amount up — converts an invisible bank balance into a picture the whole household can cheer for. Goals with pictures survive temptations that goals with balances do not, because everyone can see what the skipped purchase was protecting."
+      ]
+    }
+  ],
+  "takeaway": "Price, date, divide, pay first: backwards saving turns a future wish into a weekly number small enough to keep.",
+  "fiction": false
+}

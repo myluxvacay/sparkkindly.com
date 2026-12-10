@@ -1,0 +1,57 @@
+{
+  "id": "together-draft-2026-12-10-sharing-the-last-slice",
+  "slug": "sharing-the-last-slice-how-to-divide-fairly",
+  "brand": "together",
+  "contentType": "article",
+  "title": "Sharing the last slice: how to divide fairly",
+  "description": "One slice of cake, two people who want it. The oldest fair-division trick in the world solves it without scales or arguments: one person cuts, the other chooses — and suddenly the cutter's knife becomes very honest.",
+  "ageBands": [
+    "family"
+  ],
+  "publishedAt": "2026-12-10",
+  "updatedAt": "2026-12-10",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-10",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/together.webp",
+    "alt": "A group of friends with their hands joined together",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "fairness",
+    "sharing",
+    "family"
+  ],
+  "sources": [
+    {
+      "title": "Fair division | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Fair_division",
+      "accessedAt": "2026-12-10"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-10",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 10 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Cut and choose",
+      "paragraphs": [
+        "The method works because it aligns everyone's interests with fairness. The cutter, knowing the chooser will take the bigger piece, cuts as evenly as humanly possible. The chooser, getting first pick, cannot complain about the result. Neither needs to trust the other's generosity — the rules do the work.",
+        "It scales, too: taking turns choosing works for dividing a pile of presents, picking teams' first players, or sharing out a mixed bag of sweets, as long as the order rotates."
+      ]
+    },
+    {
+      "heading": "When equal is not fair",
+      "paragraphs": [
+        "Sometimes the fair split is not the equal one: the person who skipped lunch may honestly deserve the bigger half, and saying so out loud is part of the lesson. Fair division starts with the honest cut-and-choose, then improves with honest conversation — in that order."
+      ]
+    }
+  ],
+  "takeaway": "One cuts, the other chooses: a two-thousand-year-old rule that makes the knife honest and the result unarguable.",
+  "fiction": false
+}

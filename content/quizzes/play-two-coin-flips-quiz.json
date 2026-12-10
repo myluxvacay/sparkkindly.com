@@ -1,0 +1,42 @@
+{
+  "id": "play-quiz-play-two-coin-flips-quiz",
+  "scheduledDate": "2031-09-07",
+  "brand": "play",
+  "prompt": "You flip one fair coin twice. Which outcome is more likely?",
+  "options": [
+    {
+      "id": "a",
+      "text": "Two heads"
+    },
+    {
+      "id": "b",
+      "text": "Heads first, then tails"
+    },
+    {
+      "id": "c",
+      "text": "They are exactly equally likely"
+    },
+    {
+      "id": "d",
+      "text": "Two tails is more likely than both"
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": "Each flip is independent, so the four sequences HH, HT, TH and TT are equally likely. Two heads and heads-then-tails are each one sequence out of four — exactly equally likely.",
+  "difficulty": "medium",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "sources": [
+    {
+      "title": "Coin flipping | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Coin_flipping",
+      "accessedAt": "2026-12-10"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-10",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

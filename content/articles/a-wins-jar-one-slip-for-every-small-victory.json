@@ -1,0 +1,68 @@
+{
+  "id": "grow-draft-2026-12-10-a-wins-jar-one-slip-fo",
+  "slug": "a-wins-jar-one-slip-for-every-small-victory",
+  "brand": "grow",
+  "contentType": "activity",
+  "title": "A wins jar: one slip for every small victory",
+  "description": "Keep a jar and a pad of paper slips where you will see them daily. Every small victory — the finished homework, the brave phone call, the repaired thing — gets one dated slip in the jar. On a flat day, tip the jar out and read the evidence.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-10",
+  "updatedAt": "2026-12-10",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-10",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/grow.webp",
+    "alt": "A young plant growing towards the light",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "confidence",
+    "habits",
+    "reflection"
+  ],
+  "sources": [
+    {
+      "title": "Self-efficacy | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Self-efficacy",
+      "accessedAt": "2026-12-10"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-10",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 10 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Feed the jar daily",
+      "paragraphs": [
+        "The rule is smallness: if it took effort and it worked, it counts. Slips must be dated and specific — 'fixed the bike puncture myself, 3 May' beats 'did well'. Specific slips are believable later, when a low day insists nothing ever goes right and the jar can testify otherwise.",
+        "Families can keep one jar each or one shared jar with different coloured slips. Reading a handful aloud on birthdays and New Year's Eve turns the jar into an archive of a year that actually happened."
+      ]
+    },
+    {
+      "heading": "What the jar is really for",
+      "paragraphs": [
+        "Memory is a biased archivist: it files failures in colour and victories in grey. The jar corrects the archive with physical evidence. Confidence built from your own dated slips is sturdier than confidence built from compliments, because you wrote the proof yourself."
+      ]
+    }
+  ],
+  "takeaway": "Date it, name it, jar it: a wins jar keeps the evidence your memory would otherwise throw away.",
+  "fiction": false,
+  "materials": [
+    "A clean jar or box with a lid",
+    "A pad of paper slips and a pen kept beside it"
+  ],
+  "supervision": "For children, a grown-up helps judge what counts as a win and keeps the tone celebratory — the jar is never used to compare siblings.",
+  "safetyNotes": [
+    "Glass jars should live somewhere stable where they cannot be knocked off and break; a sturdy box is safer for young children.",
+    "Slips record achievements only — never use the jar to store complaints or comparisons.",
+    "Keep the pen and slips out of reach of very young children."
+  ]
+}

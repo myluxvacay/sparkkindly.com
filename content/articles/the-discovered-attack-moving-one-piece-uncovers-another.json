@@ -1,0 +1,58 @@
+{
+  "id": "play-draft-2026-12-10-the-discovered-attack-",
+  "slug": "the-discovered-attack-moving-one-piece-uncovers-another",
+  "brand": "play",
+  "contentType": "article",
+  "title": "The discovered attack: moving one piece uncovers another",
+  "description": "Move a bishop out of the way and the rook behind it suddenly attacks the queen. The piece that moves is not the piece that strikes — that double threat is the discovered attack, one of chess's most satisfying tricks.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-10",
+  "updatedAt": "2026-12-10",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-10",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/games.webp",
+    "alt": "Wooden chess pieces on a board",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "chess",
+    "tactics",
+    "strategy"
+  ],
+  "sources": [
+    {
+      "title": "Discovered attack | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Discovered_attack",
+      "accessedAt": "2026-12-10"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-10",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 10 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Two pieces, one move",
+      "paragraphs": [
+        "A discovered attack happens when moving one piece opens the line of a piece behind it — a rook, bishop or queen that was masked until the front piece stepped aside. The moved piece can itself give a threat, so the opponent faces two problems from a single move and usually can only answer one.",
+        "The strongest version is discovered check: the uncovered piece checks the king, which forces a reply, and the moved piece is free to capture or threaten something valuable in the meantime."
+      ]
+    },
+    {
+      "heading": "Setting the trap",
+      "paragraphs": [
+        "Look for your rooks and bishops sitting on the same line as an enemy piece with one of your own pieces parked between them. That parked piece is a loaded spring. Before moving it anywhere ordinary, ask what its departure would uncover — the answer is often the best move on the board."
+      ]
+    }
+  ],
+  "takeaway": "Move the masking piece and the piece behind it strikes: a discovered attack lands two threats in one move.",
+  "fiction": false
+}

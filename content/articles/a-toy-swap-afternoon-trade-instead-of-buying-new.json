@@ -1,0 +1,68 @@
+{
+  "id": "save-draft-2026-12-10-a-toy-swap-afternoon-t",
+  "slug": "a-toy-swap-afternoon-trade-instead-of-buying-new",
+  "brand": "save",
+  "contentType": "activity",
+  "title": "A toy swap afternoon: trade instead of buying new",
+  "description": "Invite a few families, lay out the outgrown toys and books on tables, and let every child choose 'new' things in exchange for their own. Everyone goes home with fresh treasures, nobody spends anything, and the toy boxes get lighter instead of heavier.",
+  "ageBands": [
+    "family"
+  ],
+  "publishedAt": "2026-12-10",
+  "updatedAt": "2026-12-10",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-10",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "hero": {
+    "src": "/images/money.webp",
+    "alt": "A pink piggy bank",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "swapping",
+    "second-hand",
+    "saving"
+  ],
+  "sources": [
+    {
+      "title": "Barter | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Barter",
+      "accessedAt": "2026-12-10"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-10",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 10 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "How the swap runs",
+      "paragraphs": [
+        "Agree the ground rules first: everything brought must be clean, complete and working; each family takes home roughly what it brought; anything unclaimed returns with its owner or goes, with permission, to a charity shop. Tokens help with fairness — one token per item brought, one token per item taken.",
+        "Let children do their own choosing within the token limit. The swap's real lesson lands at the tables: value lives in whether a thing delights its new owner, not in what it once cost."
+      ]
+    },
+    {
+      "heading": "After the swap",
+      "paragraphs": [
+        "Note what your child chose and what they happily gave away — both lists are intelligence for birthdays and holidays. Families that swap twice a year often find the pre-swap sort becomes its own ritual: the toy box audit that keeps clutter, and spending, down."
+      ]
+    }
+  ],
+  "takeaway": "Clean it, token it, swap it: an afternoon where the currency is outgrown toys and everyone leaves richer.",
+  "fiction": false,
+  "materials": [
+    "Clean, complete, working toys or books to swap",
+    "Tokens or counters — one per item brought",
+    "Tables or blankets to display the items"
+  ],
+  "supervision": "Grown-ups agree the rules in advance, supervise the swapping and settle any dispute over a contested item calmly.",
+  "safetyNotes": [
+    "Check every item for damage, sharp edges, loose small parts and working batteries before it enters the swap.",
+    "Wash or wipe items before swapping and again when they come home.",
+    "Nothing is swapped that a child is not genuinely ready to part with — tears at the table mean the item goes back."
+  ]
+}
