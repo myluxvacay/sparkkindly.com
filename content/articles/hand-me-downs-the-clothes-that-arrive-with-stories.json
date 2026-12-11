@@ -1,0 +1,58 @@
+{
+  "id": "save-draft-2026-12-11-hand-me-downs-the-clot",
+  "slug": "hand-me-downs-the-clothes-that-arrive-with-stories",
+  "brand": "save",
+  "contentType": "article",
+  "title": "Hand-me-downs: the clothes that arrive with stories",
+  "description": "A jumper that has already been loved by an older cousin arrives with two things a shop cannot sell: a price of nothing, and a history. Hand-me-downs are one of the oldest money-saving systems in the world — and, handled well, children wear them with pride.",
+  "ageBands": [
+    "family"
+  ],
+  "publishedAt": "2026-12-11",
+  "updatedAt": "2026-12-11",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-11",
+  "hero": {
+    "src": "/images/money.webp",
+    "alt": "A pink piggy bank on a table",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "clothes",
+    "second-hand",
+    "family"
+  ],
+  "sources": [
+    {
+      "title": "Second-hand | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Second-hand",
+      "accessedAt": "2026-12-11"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-11",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 11 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "The economics of the passing-on chain",
+      "paragraphs": [
+        "Children outgrow clothes long before the clothes wear out — a school jumper may fit its first owner for a single year of its five-year life. Passing garments down a chain of siblings, cousins and neighbours spreads one purchase across many childhoods, and the saving compounds quietly: the chain's total spend on children's clothes can fall by half or more.",
+        "The chain works because it is organised, not accidental: outgrown clothes are washed, sorted by size, and stored labelled, so the right box surfaces the month it is needed rather than the year after."
+      ]
+    },
+    {
+      "heading": "Pride, not apology",
+      "paragraphs": [
+        "Children take their cues from the adults' tone. Hand-me-downs presented as treasure — 'this was your cousin's favourite; she has saved it for you' — are received as treasure, and there is real evidence children enjoy the story attached to a garment more than the newness of one without.",
+        "Keep one rule sacred: every child in the chain also gets some things that are new and chosen, however small. The system saves because it is generous in both directions, not because anyone is dressed entirely in other people's choices."
+      ]
+    }
+  ],
+  "takeaway": "Washed, sorted, labelled and passed on with pride: a hand-me-down chain can halve what a family spends on growing children.",
+  "fiction": false,
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

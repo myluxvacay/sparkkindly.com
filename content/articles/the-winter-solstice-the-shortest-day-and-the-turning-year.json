@@ -1,0 +1,59 @@
+{
+  "id": "discover-draft-2026-12-11-the-winter-solstice-th",
+  "slug": "the-winter-solstice-the-shortest-day-and-the-turning-year",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "The winter solstice: the shortest day and the turning year",
+  "description": "On one December day the Sun climbs lower and stays shorter than on any other day of the year. It is the winter solstice — the moment Earth's tilt leans your hemisphere furthest from the Sun, and the point from which the days begin, almost invisibly, to lengthen again.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-11",
+  "updatedAt": "2026-12-11",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-11",
+  "hero": {
+    "src": "/images/space.webp",
+    "alt": "A starry sky over snowy mountains",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "seasons",
+    "earth",
+    "sun"
+  ],
+  "sources": [
+    {
+      "title": "Winter solstice | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Winter_solstice",
+      "accessedAt": "2026-12-11"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-11",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 11 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "A tilt, not a distance",
+      "paragraphs": [
+        "The solstice is caused by Earth's axis leaning about 23.5 degrees. In December that lean points the northern hemisphere away from the Sun, so sunlight arrives at a slant, spreads thin, and the Sun's daily arc across the sky is at its lowest and briefest. Earth is actually near its closest to the Sun in early January — the cold comes from the slant, not the distance.",
+        "The word solstice comes from Latin for 'the Sun stands still': for a few days around it, the Sun's noon height barely changes, as if it pauses before turning back."
+      ]
+    },
+    {
+      "heading": "The oldest calendar mark",
+      "paragraphs": [
+        "People have marked this turning for thousands of years. Stonehenge's great stones frame the solstice sunset, and midwinter festivals of light — fires, candles, feasts — cluster on the calendar exactly where the darkness is deepest and about to retreat.",
+        "The lengthening after the solstice is real but slow at first: a minute or two of daylight a day. By the time it is obvious, in late January, the turn has been quietly under way for weeks."
+      ]
+    }
+  ],
+  "takeaway": "Tilt makes the solstice, not distance: the shortest day is the hinge of the year, and the light starts returning the very next morning.",
+  "fiction": false,
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

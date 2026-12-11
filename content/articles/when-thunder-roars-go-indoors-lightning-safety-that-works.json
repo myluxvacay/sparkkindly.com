@@ -1,0 +1,58 @@
+{
+  "id": "discover-draft-2026-12-11-when-thunder-roars-go-",
+  "slug": "when-thunder-roars-go-indoors-lightning-safety-that-works",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "When thunder roars, go indoors: lightning safety that works",
+  "description": "Lightning kills by surprise: most strikes happen before or after the worst of a storm, when people judge the danger past. The safety rules are few and plain — and the most repeated one, about rubber tyres, is a myth.",
+  "ageBands": [
+    "family"
+  ],
+  "publishedAt": "2026-12-11",
+  "updatedAt": "2026-12-11",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-11",
+  "hero": {
+    "src": "/images/weather.webp",
+    "alt": "Lightning striking over dark water",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "weather",
+    "safety",
+    "lightning"
+  ],
+  "sources": [
+    {
+      "title": "Lightning safety | National Weather Service",
+      "url": "https://www.weather.gov/safety/lightning",
+      "accessedAt": "2026-12-11"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-11",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 11 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "The 30-30 guide and the one true shelter",
+      "paragraphs": [
+        "If the time between a flash and its thunder is under 30 seconds, the storm is close enough to strike you — lightning can reach out many miles from the rain. The only safe places are a substantial building or a hard-topped car with the windows up, and you should stay sheltered until 30 minutes after the last thunder. Weather services compress it into a rhyme: when thunder roars, go indoors.",
+        "Cars protect you not because of rubber tyres — the charge has already crossed miles of air, and a few centimetres of rubber are nothing to it — but because the metal shell carries the current around the occupants to the ground."
+      ]
+    },
+    {
+      "heading": "What not to shelter under",
+      "paragraphs": [
+        "A picnic shelter, a tent, a bus stop or a lone tree gives the feeling of cover without the protection: several of the commonest strike injuries happen to people sheltering exactly there. Water, metal fences and high open ground all raise the risk, and swimming during a storm is one of the most dangerous places to be.",
+        "If you are caught outside with no shelter, crouch low with feet together and minimise contact with the ground — a last resort, far worse than any building, which is why the real rule is to plan the shelter before the sky darkens."
+      ]
+    }
+  ],
+  "takeaway": "Under 30 seconds between flash and thunder means get inside, and stay 30 minutes after the last rumble — and it is the car's metal shell, not its tyres, that protects.",
+  "fiction": false,
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

@@ -1,0 +1,58 @@
+{
+  "id": "save-draft-2026-12-11-short-trips-on-foot-th",
+  "slug": "short-trips-on-foot-the-journeys-too-short-to-drive",
+  "brand": "save",
+  "contentType": "article",
+  "title": "Short trips on foot: the journeys too short to drive",
+  "description": "A surprising share of car journeys are under a mile — a distance most people can walk in twenty minutes. Swapping the shortest trips for feet saves fuel, parking and wear, and often, once parking is counted, barely costs any time at all.",
+  "ageBands": [
+    "family"
+  ],
+  "publishedAt": "2026-12-11",
+  "updatedAt": "2026-12-11",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-11",
+  "hero": {
+    "src": "/images/focus.webp",
+    "alt": "A sunlit path winding through a forest",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "walking",
+    "transport",
+    "money"
+  ],
+  "sources": [
+    {
+      "title": "Walkability | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Walkability",
+      "accessedAt": "2026-12-11"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-11",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 11 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "The hidden price of the one-mile drive",
+      "paragraphs": [
+        "Short drives are a car's least efficient work: engines burn the most fuel while cold, brakes and tyres wear in stop-start traffic, and the trip often ends with parking charges or a circling hunt for a space. Per mile, the one-mile hop can cost several times what a long motorway mile costs — before counting the driver's time in traffic.",
+        "Walking the same mile costs nothing but the minutes, and returns exercise the day might otherwise never contain. Two short trips a day on foot quietly adds up to the weekly walking doctors recommend, without a gym in sight."
+      ]
+    },
+    {
+      "heading": "Choose the trips that fit",
+      "paragraphs": [
+        "Not every short trip can be walked: loads, weather, mobility and safe routes all decide. The method is a weekly audit, not a vow — list the week's short drives, mark the ones with a safe pavement route and nothing heavy to carry, and move just those to feet for a month.",
+        "Keep a pair of comfortable shoes and a small backpack by the door. Most 'too short to drive' trips fail on friction, not distance; remove the friction and the feet win by default."
+      ]
+    }
+  ],
+  "takeaway": "Audit the week's shortest drives and walk the safe, light ones: the one-mile hop is the car's most expensive mile and the walker's easiest saving.",
+  "fiction": false,
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

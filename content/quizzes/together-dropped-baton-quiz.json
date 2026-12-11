@@ -1,0 +1,43 @@
+{
+  "id": "together-quiz-together-dropped-baton-quiz",
+  "scheduledDate": "2031-10-03",
+  "brand": "together",
+  "prompt": "In the final of a relay race, your teammate drops the baton and your team finishes last. They are close to tears. What is the best thing to do first?",
+  "options": [
+    {
+      "id": "a",
+      "text": "Tell them exactly how the drop cost the team the race"
+    },
+    {
+      "id": "b",
+      "text": "Say nothing and avoid them until it blows over"
+    },
+    {
+      "id": "c",
+      "text": "Put an arm around them and remind them the team runs together — wins and drops alike"
+    },
+    {
+      "id": "d",
+      "text": "Ask the coach to replace them for the next race"
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": "In the first minutes after a public mistake, a teammate needs backing, not analysis. Sharing the disappointment as a team protects both the friendship and their willingness to race again; any talk about technique belongs to a calmer day.",
+  "difficulty": "easy",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "sources": [
+    {
+      "title": "Relay race | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Relay_race",
+      "accessedAt": "2026-12-11"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-11",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

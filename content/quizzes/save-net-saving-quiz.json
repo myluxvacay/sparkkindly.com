@@ -1,0 +1,42 @@
+{
+  "id": "save-quiz-save-net-saving-quiz",
+  "scheduledDate": "2031-10-05",
+  "brand": "save",
+  "prompt": "You get $5 pocket money every week. You spend $2 of it on sweets and save everything else. How many weeks will it take to save $30 for a game?",
+  "options": [
+    {
+      "id": "a",
+      "text": "6 weeks"
+    },
+    {
+      "id": "b",
+      "text": "10 weeks"
+    },
+    {
+      "id": "c",
+      "text": "15 weeks"
+    },
+    {
+      "id": "d",
+      "text": "30 weeks"
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": "What matters is what you actually keep: $5 − $2 = $3 saved each week. Saving $30 at $3 a week takes $30 ÷ $3 = 10 weeks — the spending, not the pocket money, sets the pace.",
+  "difficulty": "medium",
+  "ageBands": [
+    "6-8",
+    "9-12"
+  ],
+  "sources": [
+    {
+      "title": "Saving | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Saving",
+      "accessedAt": "2026-12-11"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-11",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

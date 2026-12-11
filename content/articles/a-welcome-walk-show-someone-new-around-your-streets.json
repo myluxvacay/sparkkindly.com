@@ -1,0 +1,68 @@
+{
+  "id": "together-draft-2026-12-11-a-welcome-walk-show-so",
+  "slug": "a-welcome-walk-show-someone-new-around-your-streets",
+  "brand": "together",
+  "contentType": "activity",
+  "title": "A welcome walk: show someone new around your streets",
+  "description": "Someone has just moved in, joined the school or started at your workplace. Invite them on a short walk and show them your streets the way a friend uses them: the good bakery, the shortcut, the bench with the view, the crossing to avoid.",
+  "ageBands": [
+    "family"
+  ],
+  "publishedAt": "2026-12-11",
+  "updatedAt": "2026-12-11",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-11",
+  "hero": {
+    "src": "/images/family.webp",
+    "alt": "A family holding hands while walking",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "kindness",
+    "community",
+    "walking"
+  ],
+  "sources": [
+    {
+      "title": "Walking | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Walking",
+      "accessedAt": "2026-12-11"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-11",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 11 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Walk the useful mile",
+      "paragraphs": [
+        "Keep it short — twenty to thirty minutes is plenty — and choose the route a newcomer will actually repeat: from their door to the shop, the stop, the school gate or the park. Point out the things that took you months to learn: which shop opens earliest, where the puddle swallows the pavement, which neighbour's dog expects a greeting.",
+        "Let the newcomer set the pace and ask the questions. Your job is not a lecture tour; it is to make an unfamiliar place feel knowable, one landmark at a time."
+      ]
+    },
+    {
+      "heading": "End with an open door",
+      "paragraphs": [
+        "Finish somewhere friendly — your doorstep, a café, the park gate — and make the next step easy and specific: 'We walk this way to the market on Saturday mornings, come along if you like.' A general 'let's meet up sometime' evaporates; a standing walk does not.",
+        "Every settled resident was once the person who did not know which bus, which bin day, which door. A welcome walk repays an old debt most of us owe."
+      ]
+    }
+  ],
+  "takeaway": "Twenty minutes, the useful route, the local secrets, and a specific next invitation: a welcome walk turns streets into a neighbourhood.",
+  "fiction": false,
+  "materials": [
+    "Comfortable shoes and weather-appropriate clothes",
+    "A phone or a simple sketch map if the newcomer wants to mark the landmarks"
+  ],
+  "supervision": "A grown-up plans the route, handles road safety as usual and agrees the walk in advance with the newcomer — nobody is surprised by the invitation.",
+  "safetyNotes": [
+    "Walk in daylight or on well-lit streets, on pavements and public paths.",
+    "Share local knowledge, not other residents' private details or gossip.",
+    "Keep the group small and the pace comfortable for the slowest walker."
+  ],
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

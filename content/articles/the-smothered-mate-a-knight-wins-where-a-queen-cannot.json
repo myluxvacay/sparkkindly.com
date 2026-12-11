@@ -1,0 +1,59 @@
+{
+  "id": "play-draft-2026-12-11-the-smothered-mate-a-k",
+  "slug": "the-smothered-mate-a-knight-wins-where-a-queen-cannot",
+  "brand": "play",
+  "contentType": "article",
+  "title": "The smothered mate: a knight wins where a queen cannot",
+  "description": "The most beautiful checkmate in chess needs no queen. A lone knight mates a king that is trapped — smothered — by its own pieces, unable to move because every escape square is filled by its own defenders.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-11",
+  "updatedAt": "2026-12-11",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-11",
+  "hero": {
+    "src": "/images/games.webp",
+    "alt": "Wooden chess pieces on a board",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "chess",
+    "checkmate",
+    "tactics"
+  ],
+  "sources": [
+    {
+      "title": "Smothered mate | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Smothered_mate",
+      "accessedAt": "2026-12-11"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-11",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 11 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Trapped by friends",
+      "paragraphs": [
+        "In a smothered mate the king is not surrounded by enemies but by its own army: typically a rook and pawns box it into the corner, leaving no square to flee to. A queen cannot deliver this mate, because the king's own pieces would still block it — but a knight jumps, and its check cannot be blocked or captured by the pieces crowding the king.",
+        "The classic pattern ends with the knight checking from a square like f7 or d6 while the king sits helpless behind its own rook and pawns. The defenders are the prison walls."
+      ]
+    },
+    {
+      "heading": "The queen sacrifice that sets it up",
+      "paragraphs": [
+        "The famous route to smothered mate is a small drama: the queen gives check, the king hides, the knight checks again, the king returns — and then the queen sacrifices herself, forcing a rook to capture her and complete the smothering. Only then does the knight give the quiet final check.",
+        "Spotting the pattern in your own games starts with one question: is the enemy king short of air? If its own pieces crowd it, look for the knight — the weakest-looking attacker may be the only one that fits."
+      ]
+    }
+  ],
+  "takeaway": "When a king is smothered by its own pieces, only a jumping knight can mate it — the queen sacrifice that seals the box is chess's favourite magic trick.",
+  "fiction": false,
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

@@ -1,0 +1,60 @@
+{
+  "id": "discover-draft-2026-12-11-pointillism-the-painti",
+  "slug": "pointillism-the-painting-made-of-ten-thousand-dots",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "Pointillism: the painting made of ten thousand dots",
+  "description": "Stand close to a pointillist painting and it dissolves into confetti — thousands of separate dots of pure colour. Step back, and your eyes do the mixing: the dots fuse into shimmering water, light and shade that no single tube of paint could give.",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-11",
+  "updatedAt": "2026-12-11",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-11",
+  "hero": {
+    "src": "/images/art.webp",
+    "alt": "Paintbrushes, a sketchbook and watercolour paints",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "art",
+    "painting",
+    "colour"
+  ],
+  "sources": [
+    {
+      "title": "Pointillism | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Pointillism",
+      "accessedAt": "2026-12-11"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-11",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 11 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Mixing in the eye, not on the palette",
+      "paragraphs": [
+        "In the 1880s, Georges Seurat and Paul Signac built paintings from tiny touches of unmixed colour placed side by side: blue beside yellow, so that from a distance the viewer's eye blends them into a green more luminous than any green mixed on a palette. They called it chromoluminarism; critics named it pointillism, after the points of colour.",
+        "The method demanded patience on an epic scale. Seurat's most famous canvas, A Sunday Afternoon on the Island of La Grande Jatte, is over three metres wide and took two years of studies and dotted labour."
+      ]
+    },
+    {
+      "heading": "Why the shimmer happens",
+      "paragraphs": [
+        "Colours mixed on a palette lose brightness, because each pigment absorbs light. Dots keep their purity: each reflects its own colour at full strength, and the blending happens in the viewer's visual system, which averages them without dimming them the same way. It is the same principle, discovered independently, that lets screens build every colour from separate red, green and blue points of light.",
+        "Try it with two felt pens: fill a square with alternating blue and yellow dots, no mixing — then hold it at arm's length and watch it turn green and start to glow."
+      ]
+    }
+  ],
+  "takeaway": "Dots of pure colour, blended by the eye instead of the palette: pointillism turned painting into an experiment in how seeing works.",
+  "fiction": false,
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

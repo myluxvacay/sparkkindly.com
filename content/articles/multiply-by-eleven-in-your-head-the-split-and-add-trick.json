@@ -1,0 +1,59 @@
+{
+  "id": "play-draft-2026-12-11-multiply-by-eleven-in-",
+  "slug": "multiply-by-eleven-in-your-head-the-split-and-add-trick",
+  "brand": "play",
+  "contentType": "article",
+  "title": "Multiply by eleven in your head: the split-and-add trick",
+  "description": "Two-digit numbers times eleven look like calculator work, but there is a parlour trick: split the two digits apart and put their sum in the middle. 34 × 11 becomes 3, then 3 + 4 = 7, then 4 — 374. It works every time, and the reason is prettier than the trick.",
+  "ageBands": [
+    "6-8",
+    "9-12"
+  ],
+  "publishedAt": "2026-12-11",
+  "updatedAt": "2026-12-11",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-11",
+  "hero": {
+    "src": "/images/maths.webp",
+    "alt": "Colourful wooden abacus beads",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "maths",
+    "mental-maths",
+    "tricks"
+  ],
+  "sources": [
+    {
+      "title": "Multiplication | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Multiplication",
+      "accessedAt": "2026-12-11"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-11",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 11 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "The trick, and the carry",
+      "paragraphs": [
+        "For 52 × 11: split 5 and 2, add them (7), and place the sum between them — 572. When the middle sum reaches ten or more, carry the one onto the left digit: 68 × 11 gives 6, then 6 + 8 = 14, so write 4 and carry 1 — 748. That is the whole method, for any two-digit number.",
+        "Try it against a calculator a few times and the speed is startling: most two-digit elevens take under five seconds once the carry is automatic."
+      ]
+    },
+    {
+      "heading": "Why it works",
+      "paragraphs": [
+        "Multiplying by eleven is multiplying by ten and adding the number once more: 34 × 10 = 340, plus 34, equals 374. Adding a number to its own ten-times shift overlaps the digits exactly where the trick puts the sum — the middle digit of the answer is the two original digits added, because that is literally the addition happening.",
+        "Tricks with a reason are not really tricks at all: they are the machinery of arithmetic, seen from a friendlier angle."
+      ]
+    }
+  ],
+  "takeaway": "Split the digits, add them into the middle, carry if you must: ×11 is just ×10 plus the number itself, wearing a magician's hat.",
+  "fiction": false,
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

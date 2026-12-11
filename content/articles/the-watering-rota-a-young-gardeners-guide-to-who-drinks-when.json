@@ -1,0 +1,71 @@
+{
+  "id": "grow-draft-2026-12-11-the-watering-rota-a-yo",
+  "slug": "the-watering-rota-a-young-gardeners-guide-to-who-drinks-when",
+  "brand": "grow",
+  "contentType": "activity",
+  "title": "The watering rota: a young gardener's guide to who drinks when",
+  "description": "Plants do not all drink alike: the thirsty pot on the sunny sill and the tough herb in the shady bed want different amounts on different days. A simple watering rota — a chart of who drinks when — turns guesswork into gardening.",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-11",
+  "updatedAt": "2026-12-11",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-11",
+  "hero": {
+    "src": "/images/plants.webp",
+    "alt": "Young green sprouts growing in soil",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "gardening",
+    "plants",
+    "responsibility"
+  ],
+  "sources": [
+    {
+      "title": "Gardening | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Gardening",
+      "accessedAt": "2026-12-11"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-11",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 11 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Read the plant before the chart",
+      "paragraphs": [
+        "The rota starts with observation, not watering. For one week, check each plant daily: finger pressed into the soil to the first knuckle. Dry down there means water today; damp means leave it — more houseplants are killed by kindness than by neglect, their roots rotting in soil that never dries.",
+        "Note which plants dry fastest. Sunny windowsills, small pots and windy balconies are the thirsty addresses; big pots in shade are the camels. The chart writes itself from the notes."
+      ]
+    },
+    {
+      "heading": "Water well, then wait",
+      "paragraphs": [
+        "When a plant's turn comes, water thoroughly until it runs from the drainage hole, then empty the saucer after half an hour — roots want a drink, not a bath to sit in. Morning is the kindest time: leaves dry through the day and less water is lost to the midday sun.",
+        "Tick each watering on the rota. Within a month the chart becomes a portrait of your plants' real habits, and the young gardener keeping it has learned the gardener's first skill: looking before acting."
+      ]
+    }
+  ],
+  "takeaway": "Check the soil, water deeply on the plant's own day, and tick the rota: who drinks when is the first real gardening knowledge.",
+  "fiction": false,
+  "materials": [
+    "A watering can with a rose head for a gentle flow",
+    "A simple chart or notebook for the rota",
+    "A pencil for ticking off each watering"
+  ],
+  "supervision": "A grown-up helps set up the rota, supervises any carrying of full watering cans and checks that heavy pots stay where they are.",
+  "safetyNotes": [
+    "Carry water in small, manageable amounts — a full can is heavier than it looks and spills on floors make slips.",
+    "Wash hands after handling soil and compost.",
+    "Keep electrical items and sockets well away from watering, indoors and out."
+  ],
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

@@ -1,0 +1,42 @@
+{
+  "id": "grow-quiz-grow-body-water-quiz",
+  "scheduledDate": "2031-10-04",
+  "brand": "grow",
+  "prompt": "About how much of an adult's body is water?",
+  "options": [
+    {
+      "id": "a",
+      "text": "About a tenth"
+    },
+    {
+      "id": "b",
+      "text": "About a third"
+    },
+    {
+      "id": "c",
+      "text": "About three-fifths (roughly 60%)"
+    },
+    {
+      "id": "d",
+      "text": "Almost all of it — about 95%"
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": "Water makes up roughly 60% of an adult's body — more in babies, a little less with age. It is the main ingredient of blood, carries nutrients and waste, and cushions the brain and joints, which is why steady drinking matters more than occasional big drinks.",
+  "difficulty": "medium",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "sources": [
+    {
+      "title": "Body water | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Body_water",
+      "accessedAt": "2026-12-11"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-11",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

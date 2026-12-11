@@ -1,0 +1,52 @@
+{
+  "id": "kids-quiz-kids-story-order-quiz",
+  "scheduledDate": "2031-10-06",
+  "brand": "kids",
+  "prompt": "Every story has three parts. First comes the beginning, then comes the middle. What comes last of all?",
+  "options": [
+    {
+      "id": "a",
+      "text": "The beginning again"
+    },
+    {
+      "id": "b",
+      "text": "The end"
+    },
+    {
+      "id": "c",
+      "text": "The middle again"
+    },
+    {
+      "id": "d",
+      "text": "The title"
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": "Stories go beginning, middle, end. The beginning tells us who the story is about, the middle is where things happen, and the end tells us how it all turned out.",
+  "difficulty": "easy",
+  "ageBands": [
+    "3-5",
+    "6-8"
+  ],
+  "sources": [
+    {
+      "title": "Storytelling | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Storytelling",
+      "accessedAt": "2026-12-11"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-11",
+  "ageGuidance": "Ages 3-8, with a grown-up reading the question aloud.",
+  "materials": [
+    "Just a grown-up to read the question aloud"
+  ],
+  "supervision": "A grown-up reads the question and choices aloud and talks through the answer.",
+  "safetyNotes": [
+    "This is a talk-and-answer quiz — no materials or movement needed.",
+    "Every guess gets a kind response; there is no score."
+  ],
+  "screenFreeExtension": "After the quiz, retell a favourite tiny story in three sentences: one for the beginning, one for the middle, one for the end.",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

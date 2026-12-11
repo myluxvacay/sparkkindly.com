@@ -1,0 +1,42 @@
+{
+  "id": "discover-quiz-discover-tsunami-cause-quiz",
+  "scheduledDate": "2031-10-02",
+  "brand": "discover",
+  "prompt": "Most tsunamis — the great sea waves that can cross whole oceans — begin with which event?",
+  "options": [
+    {
+      "id": "a",
+      "text": "A hurricane pushing the sea ahead of it"
+    },
+    {
+      "id": "b",
+      "text": "An earthquake under the ocean floor that suddenly lifts or drops the seabed"
+    },
+    {
+      "id": "c",
+      "text": "An extra-high tide on a full moon"
+    },
+    {
+      "id": "d",
+      "text": "Melting icebergs falling into the sea"
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": "Most tsunamis start when an undersea earthquake suddenly shifts the seabed up or down, displacing the whole column of water above it. That moving water races across the ocean as a low, fast wave that grows as it reaches shallow shores.",
+  "difficulty": "medium",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "sources": [
+    {
+      "title": "Tsunami | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tsunami",
+      "accessedAt": "2026-12-11"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-11",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}
