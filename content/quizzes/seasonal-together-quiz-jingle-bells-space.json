@@ -1,0 +1,43 @@
+{
+  "id": "together-quiz-seasonal-2026-12-11-jingle-bells-space",
+  "scheduledDate": "2031-05-12",
+  "brand": "together",
+  "prompt": "In December 1965, astronauts aboard Gemini 6 played a tiny harmonica and bells in space. Which Christmas song became the first song broadcast from space?",
+  "options": [
+    {
+      "id": "a",
+      "text": "Jingle Bells"
+    },
+    {
+      "id": "b",
+      "text": "Silent Night"
+    },
+    {
+      "id": "c",
+      "text": "We Wish You a Merry Christmas"
+    },
+    {
+      "id": "d",
+      "text": "O Christmas Tree"
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": "On 16 December 1965, Gemini 6 astronauts Wally Schirra and Tom Stafford surprised Mission Control by playing 'Jingle Bells' on a small harmonica and bells they had smuggled aboard — making it the first song broadcast from space.",
+  "difficulty": "medium",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "sources": [
+    {
+      "title": "Jingle Bells | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Jingle_Bells",
+      "accessedAt": "2026-12-11"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-11",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

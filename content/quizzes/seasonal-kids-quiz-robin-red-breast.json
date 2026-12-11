@@ -1,0 +1,51 @@
+{
+  "id": "kids-quiz-seasonal-2026-12-11-robin",
+  "scheduledDate": "2031-05-13",
+  "brand": "kids",
+  "prompt": "One little bird with a bright red tummy pops up on lots and lots of Christmas cards. Which bird is it?",
+  "options": [
+    {
+      "id": "a",
+      "text": "The robin"
+    },
+    {
+      "id": "b",
+      "text": "The penguin"
+    },
+    {
+      "id": "c",
+      "text": "The flamingo"
+    },
+    {
+      "id": "d",
+      "text": "The ostrich"
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": "The robin, with its round red breast, is one of Britain's best-loved winter birds and a favourite on Christmas cards. Robins sing in winter when many other birds are quiet, and they often follow gardeners around, hoping for worms.",
+  "difficulty": "easy",
+  "ageBands": [
+    "3-5",
+    "6-8"
+  ],
+  "sources": [
+    {
+      "title": "European robin | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/European_robin",
+      "accessedAt": "2026-12-11"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-11",
+  "ageGuidance": "Ages 3 to 8, answering with a grown-up.",
+  "materials": [
+    "No materials needed"
+  ],
+  "supervision": "A grown-up reads the question and the answers aloud with the child.",
+  "safetyNotes": [
+    "No safety concerns — this is a read-aloud Christmas quiz."
+  ],
+  "screenFreeExtension": "Go robin-spotting together: stand quietly by a window or in a garden for two minutes and count how many birds you can see — a flash of red means a robin has come to say hello.",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

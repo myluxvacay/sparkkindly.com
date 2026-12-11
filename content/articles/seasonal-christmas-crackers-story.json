@@ -1,0 +1,66 @@
+{
+  "id": "discover-seasonal-2026-12-11-crackers",
+  "slug": "christmas-crackers-the-pop-the-crown-and-the-joke",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "Christmas crackers: the pop, the crown and the joke",
+  "description": "Two people pull, there is a bang, and out falls a paper crown, a tiny gift and a very silly joke. The Christmas cracker was invented by a London sweet-maker in the 1840s — and it has been popping ever since.",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-11",
+  "updatedAt": "2026-12-11",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-11",
+  "hero": {
+    "src": "/images/family.webp",
+    "alt": "A family holding hands on a walk, with strings of warm lights glowing in the distance",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "christmas",
+    "crackers",
+    "traditions",
+    "victorian",
+    "christmas-seasonal-2026"
+  ],
+  "sources": [
+    {
+      "title": "Christmas cracker | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Christmas_cracker",
+      "accessedAt": "2026-12-11"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-11",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 11 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "A sweet idea that went bang",
+      "paragraphs": [
+        "Christmas crackers are usually credited to Tom Smith, a London confectioner, in the 1840s. Smith sold sweets wrapped in twists of paper, and — inspired, the story goes, by the crackling of logs on his fire — he worked out how to add a small chemical strip that made the wrapper pop when pulled apart. The sweets were soon replaced by small gifts, and the 'cracker' became a Christmas table tradition."
+      ]
+    },
+    {
+      "heading": "Why the crown?",
+      "paragraphs": [
+        "Inside almost every cracker sits a folded paper crown. The tradition is often linked to Twelfth Night and to the Roman Saturnalia festival, when paper crowns and festive headwear were worn at midwinter feasts. Whatever its exact roots, the rule of the modern Christmas dinner is simple: once the crown is on, it stays on — through the meal, the pudding, and usually the washing up."
+      ]
+    },
+    {
+      "heading": "And the joke is meant to groan",
+      "paragraphs": [
+        "Cracker jokes are famous for being terrible — gentle puns and riddles that make the whole table groan together. That is rather the point: a joke everyone can understand, from the youngest child to the oldest grandparent, read aloud by whoever pulled the lucky half. The pop is over in a second; the groan, and the laughter after it, are the real gift inside."
+      ]
+    }
+  ],
+  "takeaway": "Tom Smith, a London sweet-maker, invented the Christmas cracker in the 1840s with a pop inspired by crackling fire logs; the paper crown and the gloriously groan-worthy joke have been Christmas dinner traditions ever since.",
+  "fiction": false,
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

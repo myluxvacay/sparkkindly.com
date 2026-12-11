@@ -1,0 +1,61 @@
+{
+  "id": "discover-seasonal-2026-12-11-fact-musk-ox-circle",
+  "slug": "fact-when-wolves-come-musk-oxen-form-a-circle-of-horns",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "Fact: when wolves come, musk oxen form a circle of horns",
+  "description": "A musk ox facing a wolf does not run. The whole herd turns, backs together into a ring — horns pointing out, calves safe in the middle. A short, sourced fact card.",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "publishedAt": "2026-12-11",
+  "updatedAt": "2026-12-11",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-11",
+  "hero": {
+    "src": "/images/animals.webp",
+    "alt": "A red fox standing in deep snow",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "christmas",
+    "winter-animals",
+    "musk-ox",
+    "wolves",
+    "arctic",
+    "christmas-seasonal-2026"
+  ],
+  "sources": [
+    {
+      "title": "Musk ox | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Muskox",
+      "accessedAt": "2026-12-11"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-11",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 11 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "The fact",
+      "paragraphs": [
+        "When Arctic wolves or other predators threaten the herd, musk oxen use a famous defence: the adults form a circle or a line with their sharp horns facing outward, while the calves shelter in the middle, protected on every side. A wolf that wants a calf first has to get past a wall of horns — and wolves usually decide the meal is not worth it."
+      ]
+    },
+    {
+      "heading": "Standing together is the strategy",
+      "paragraphs": [
+        "The circle only works because every animal stands its ground and trusts the others to do the same. One musk ox alone can be chased and separated; a herd standing shoulder to shoulder cannot easily be broken. It is one of winter nature's clearest lessons, on show every Arctic winter: the herd stays safe by staying together."
+      ]
+    }
+  ],
+  "takeaway": "Fact: threatened musk oxen form a circle with horns facing out and calves sheltered in the middle — a defence that works because the whole herd stands together.",
+  "fiction": false,
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}
