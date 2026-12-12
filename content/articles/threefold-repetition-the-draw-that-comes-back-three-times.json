@@ -1,0 +1,59 @@
+{
+  "id": "play-draft-2026-12-12-threefold-repetition-t",
+  "slug": "threefold-repetition-the-draw-that-comes-back-three-times",
+  "brand": "play",
+  "contentType": "article",
+  "title": "Threefold repetition: the draw that comes back three times",
+  "description": "Chess has a rule for games that go in circles. If the exact same position — same pieces, same player to move, same possible moves — appears three times, the player about to move can claim a draw. The game has proved it is going nowhere, and the rules let it stop.",
+  "publishedAt": "2026-12-12",
+  "updatedAt": "2026-12-12",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-12",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "hero": {
+    "src": "/images/games.webp",
+    "alt": "Wooden chess pieces on a board",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "chess",
+    "rules",
+    "draws"
+  ],
+  "sources": [
+    {
+      "title": "Threefold repetition | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Threefold_repetition",
+      "accessedAt": "2026-12-12"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-12",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 12 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "The same position, three times",
+      "paragraphs": [
+        "The three positions do not need to happen in a row. A king and rook can dance back and forth for twenty moves, wander off, and return — if the identical arrangement, with the same side to move and the same legal options (including castling and en-passant rights), occurs for a third time, the claim can be made.",
+        "Only the player whose turn it is can claim, and the claim is made before moving. At five repetitions the draw is automatic: the arbiter steps in whether anyone asks or not."
+      ]
+    },
+    {
+      "heading": "Why the rule exists",
+      "paragraphs": [
+        "Without it, a player who disliked the position could shuffle pieces forever and a game could literally never end. Repetition is also a tool: a player who is worse can aim to repeat the position and escape with half a point, which is why strong players watch for positions that can be forced to recur.",
+        "In casual games the rule is usually handled with a handshake: both players can see the circle, agree the draw, and set up the next game."
+      ]
+    }
+  ],
+  "takeaway": "Same position three times, same player to move: claim the draw — at five times, the draw claims itself.",
+  "fiction": false
+}

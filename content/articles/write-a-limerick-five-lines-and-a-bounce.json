@@ -1,0 +1,69 @@
+{
+  "id": "play-draft-2026-12-12-write-a-limerick-five-",
+  "slug": "write-a-limerick-five-lines-and-a-bounce",
+  "brand": "play",
+  "contentType": "activity",
+  "title": "Write a limerick: five lines and a bounce",
+  "description": "A limerick is a five-line poem with a bounce in its step: lines one, two and five are long and rhyme with each other, lines three and four are short and share a different rhyme. Learn the rhythm once and you can build one about anyone — especially someone who deserves teasing kindly.",
+  "publishedAt": "2026-12-12",
+  "updatedAt": "2026-12-12",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-12",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "hero": {
+    "src": "/images/play.webp",
+    "alt": "A child writing in a notebook",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "poetry",
+    "writing",
+    "rhyme"
+  ],
+  "sources": [
+    {
+      "title": "Limerick (poetry) | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Limerick_(poetry)",
+      "accessedAt": "2026-12-12"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-12",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 12 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Find the bounce first",
+      "paragraphs": [
+        "Read one aloud and clap the beat: da-da-DAH da-da-DAH da-da-DAH. The pattern is called anapaestic — two light syllables, one heavy. Lines one, two and five have three heavy beats; the middle pair have two. If your line will not clap to that rhythm, swap a word until it does.",
+        "Start with the classic opening: a person and a place. 'There was a young baker from Leeds…' gives you your first rhyme for free — lines two and five must end with a word that rhymes with Leeds."
+      ]
+    },
+    {
+      "heading": "Build, test, perform",
+      "paragraphs": [
+        "Draft the last line early: a limerick lands or falls on its ending, which should twist the story or land the joke. Then fill the short middle lines with the mishap — what went wrong, what the cat did, where the cake ended up.",
+        "Test it on a listener. If they smile before the last line, the rhythm is carrying them; if they look puzzled, a beat is missing somewhere. Limericks are performance poems — read yours in your biggest storyteller voice."
+      ]
+    }
+  ],
+  "takeaway": "Five lines, two rhymes and a bounce you can clap: a limerick is the smallest complete comic poem there is.",
+  "fiction": false,
+  "materials": [
+    "Paper or a notebook",
+    "A pencil"
+  ],
+  "supervision": "A grown-up helps younger poets count beats and find rhymes.",
+  "safetyNotes": [
+    "Keep limericks kind — tease habits and mishaps, never a person's looks or things they cannot change.",
+    "Ask before performing a poem about a real person in front of a group."
+  ]
+}

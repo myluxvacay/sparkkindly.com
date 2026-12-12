@@ -1,0 +1,59 @@
+{
+  "id": "discover-draft-2026-12-12-why-moonrise-comes-lat",
+  "slug": "why-moonrise-comes-later-every-night",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "Why moonrise comes later every night",
+  "description": "Watch the Moon rise two evenings running and you will catch it being late: on average the Moon comes up about fifty minutes later each night. The delay is not the Moon being lazy — it is Earth turning underneath a Moon that has moved on along its orbit.",
+  "publishedAt": "2026-12-12",
+  "updatedAt": "2026-12-12",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-12",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "hero": {
+    "src": "/images/moonrise.webp",
+    "alt": "A huge full moon low on the horizon over fields at dusk",
+    "width": 1200,
+    "height": 800,
+    "credit": "AI-generated image · SparkKindly",
+    "rights": "Generated for SparkKindly; owner-approved for publication on 2026-11-16"
+  },
+  "tags": [
+    "moon",
+    "astronomy",
+    "orbits"
+  ],
+  "sources": [
+    {
+      "title": "Moon phases | NASA Science",
+      "url": "https://science.nasa.gov/moon/moon-phases/",
+      "accessedAt": "2026-12-12"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-12",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 12 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "A moving target",
+      "paragraphs": [
+        "The Moon orbits Earth once in about 27 days, travelling eastward against the stars. In one day it shifts roughly 13 degrees along its orbit — so after Earth has spun once, it must turn a little further, about fifty minutes' worth, before the Moon appears over your horizon again.",
+        "That daily drift is also why the Moon's phase changes: as it moves around us, sunlight strikes it from a slowly changing angle, and we see the lit part grow and shrink through the month."
+      ]
+    },
+    {
+      "heading": "Why some nights break the rule",
+      "paragraphs": [
+        "Fifty minutes is an average. Near the autumn full moon — the harvest moon — the Moon's path meets the horizon at a shallow angle at northern latitudes, and moonrise can come only twenty or thirty minutes later on successive nights, giving several bright evenings in a row.",
+        "At other seasons and latitudes the delay can stretch past an hour. The rule is geometry, not a clock: it depends on the angle at which the Moon's road crosses your horizon."
+      ]
+    }
+  ],
+  "takeaway": "The Moon moves on about 13 degrees a day, so Earth must spin roughly fifty extra minutes to face it again — moonrise runs late by design.",
+  "fiction": false
+}

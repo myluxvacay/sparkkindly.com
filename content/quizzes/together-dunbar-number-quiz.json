@@ -1,0 +1,42 @@
+{
+  "id": "together-quiz-together-dunbar-number-quiz",
+  "scheduledDate": "2031-10-10",
+  "brand": "together",
+  "prompt": "The anthropologist Robin Dunbar proposed that there is a rough limit to the number of people one person can keep in a genuinely stable social relationship — remembering who they are and how they connect. What is that famous number, give or take?",
+  "options": [
+    {
+      "id": "a",
+      "text": "About 15"
+    },
+    {
+      "id": "b",
+      "text": "About 50"
+    },
+    {
+      "id": "c",
+      "text": "About 150"
+    },
+    {
+      "id": "d",
+      "text": "About 1,500"
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": "Dunbar's number is about 150: beyond it, relationships tend to become faces and names rather than people whose lives you actually track. Inside the 150 sit tighter circles — roughly 5 closest, 15 good friends, 50 friends — each needing more time to maintain.",
+  "difficulty": "medium",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "sources": [
+    {
+      "title": "Dunbar's number | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Dunbar%27s_number",
+      "accessedAt": "2026-12-12"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-12",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

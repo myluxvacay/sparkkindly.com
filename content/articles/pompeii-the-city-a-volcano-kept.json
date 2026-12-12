@@ -1,0 +1,59 @@
+{
+  "id": "discover-draft-2026-12-12-pompeii-the-city-a-vol",
+  "slug": "pompeii-the-city-a-volcano-kept",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "Pompeii: the city a volcano kept",
+  "description": "In the year 79, Mount Vesuvius buried the Roman town of Pompeii under metres of ash in a single day. The burial was a disaster for its people — and, strangely, a gift to history: streets, bakeries, paintings and graffiti survived under the ash almost exactly as they were that morning.",
+  "publishedAt": "2026-12-12",
+  "updatedAt": "2026-12-12",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-12",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "hero": {
+    "src": "/images/earth.webp",
+    "alt": "A volcano erupting under a daytime sky",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "history",
+    "volcanoes",
+    "rome"
+  ],
+  "sources": [
+    {
+      "title": "Pompeii | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Pompeii",
+      "accessedAt": "2026-12-12"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-12",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 12 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "One day in the year 79",
+      "paragraphs": [
+        "Vesuvius erupted around midday, throwing a column of ash and pumice high into the sky. Light pumice rained down for hours, collapsing roofs; later, fast currents of hot gas and ash swept through. Many residents escaped in the first hours; those who stayed were buried where they sheltered.",
+        "Unlike lava, which burns and crushes, the falling ash settled gently around buildings and objects — and then hardened, sealing the town like a time capsule."
+      ]
+    },
+    {
+      "heading": "Reading a buried street",
+      "paragraphs": [
+        "Excavators found bakeries with loaves still in the ovens, snack bars with coins in the till, and stepping stones across streets so pedestrians could avoid the muck. Wall paintings kept their colours because the ash shut out light and air.",
+        "The town is evidence of ordinary life, not just emperors and battles: shopping lists, election slogans and jokes scrawled on walls. Vesuvius destroyed Pompeii, but the ash is the reason we can walk its streets today."
+      ]
+    }
+  ],
+  "takeaway": "Buried in a day and sealed by ash, Pompeii survived by being destroyed — its streets preserve an ordinary Roman morning in extraordinary detail.",
+  "fiction": false
+}

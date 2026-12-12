@@ -1,0 +1,41 @@
+{
+  "id": "save-quiz-save-apr-quiz",
+  "scheduledDate": "2031-10-13",
+  "brand": "save",
+  "prompt": "A loan advert quotes an APR of 12%. What does APR — annual percentage rate — actually tell you?",
+  "options": [
+    {
+      "id": "a",
+      "text": "The exact monthly payment"
+    },
+    {
+      "id": "b",
+      "text": "The yearly cost of borrowing, expressed as a percentage, including the interest rate"
+    },
+    {
+      "id": "c",
+      "text": "How many years the loan lasts"
+    },
+    {
+      "id": "d",
+      "text": "The maximum you are allowed to borrow"
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": "APR expresses the cost of borrowing over a year as a percentage, built from the interest rate and certain fees. It exists so different loans can be compared on one scale: for the same amount and term, a higher APR means a more expensive loan.",
+  "difficulty": "medium",
+  "ageBands": [
+    "family"
+  ],
+  "sources": [
+    {
+      "title": "Annual percentage rate | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Annual_percentage_rate",
+      "accessedAt": "2026-12-12"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-12",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

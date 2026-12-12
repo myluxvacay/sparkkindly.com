@@ -1,0 +1,42 @@
+{
+  "id": "together-quiz-together-friend-wins-quiz",
+  "scheduledDate": "2031-10-09",
+  "brand": "together",
+  "prompt": "Your close friend wins the prize you both entered and you wanted badly. They look at you, half delighted and half worried about your reaction. Which response protects both the friendship and your honesty?",
+  "options": [
+    {
+      "id": "a",
+      "text": "Say nothing and avoid them until the feeling passes"
+    },
+    {
+      "id": "b",
+      "text": "Congratulate them warmly and admit, honestly, that you are a bit envious too"
+    },
+    {
+      "id": "c",
+      "text": "Point out the flaws in their entry so the win feels smaller"
+    },
+    {
+      "id": "d",
+      "text": "Claim you never really wanted the prize"
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": "Warm congratulations plus an honest admission of envy keeps both truths alive: you are pleased for them and disappointed for yourself. Pretending, sulking or cutting their win down to size all make the friendship carry a lie.",
+  "difficulty": "medium",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "sources": [
+    {
+      "title": "Friendship | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Friendship",
+      "accessedAt": "2026-12-12"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-12",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

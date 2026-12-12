@@ -1,0 +1,42 @@
+{
+  "id": "save-quiz-save-fixed-expense-quiz",
+  "scheduledDate": "2031-10-14",
+  "brand": "save",
+  "prompt": "Which of these household costs is a FIXED expense — the same amount, due on a schedule, whether the month is busy or quiet?",
+  "options": [
+    {
+      "id": "a",
+      "text": "The weekly food shop"
+    },
+    {
+      "id": "b",
+      "text": "Rent or a mortgage payment"
+    },
+    {
+      "id": "c",
+      "text": "Petrol for a holiday drive"
+    },
+    {
+      "id": "d",
+      "text": "New shoes when the old pair wears out"
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": "Rent or a mortgage payment is fixed: a set amount due on set dates, unchanged by how the month goes. Food, fuel and replacements are variable expenses — they rise and fall with choices and events, which is why budgets handle the two groups differently.",
+  "difficulty": "easy",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "sources": [
+    {
+      "title": "Budget | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Budget",
+      "accessedAt": "2026-12-12"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-12",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

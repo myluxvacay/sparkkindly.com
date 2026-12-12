@@ -1,0 +1,42 @@
+{
+  "id": "play-quiz-play-insufficient-material-quiz",
+  "scheduledDate": "2031-10-07",
+  "brand": "play",
+  "prompt": "A chess game reaches king and bishop against a bare king. No sequence of legal moves could ever produce checkmate. What does the rules' name for this situation mean for the game?",
+  "options": [
+    {
+      "id": "a",
+      "text": "Play continues until someone resigns"
+    },
+    {
+      "id": "b",
+      "text": "The game is drawn at once — there is insufficient material to mate"
+    },
+    {
+      "id": "c",
+      "text": "The player with the bishop wins on points"
+    },
+    {
+      "id": "d",
+      "text": "Both players lose"
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": "This is insufficient material: when neither side has enough mating power left — king and a minor piece against a lone king is the classic case — checkmate is impossible and the game is an automatic draw.",
+  "difficulty": "medium",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "sources": [
+    {
+      "title": "Insufficient material | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Draw_(chess)#Draws_in_all_games",
+      "accessedAt": "2026-12-12"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-12",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

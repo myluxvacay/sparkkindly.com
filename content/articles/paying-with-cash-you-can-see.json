@@ -1,0 +1,58 @@
+{
+  "id": "save-draft-2026-12-12-paying-with-cash-you-c",
+  "slug": "paying-with-cash-you-can-see",
+  "brand": "save",
+  "contentType": "article",
+  "title": "Paying with cash you can see",
+  "description": "Hand over a note and your purse is visibly lighter; tap a card and nothing seems to leave. Psychologists call the difference the pain of paying — and it is measurably real: people tend to spend more, and remember less of it, when payment is a painless tap. Cash's small sting is a feature, not a flaw.",
+  "publishedAt": "2026-12-12",
+  "updatedAt": "2026-12-12",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-12",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "ageBands": [
+    "family"
+  ],
+  "hero": {
+    "src": "/images/money.webp",
+    "alt": "A pink piggy bank on a table",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "money",
+    "spending",
+    "habits"
+  ],
+  "sources": [
+    {
+      "title": "Pain of paying | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Pain_of_paying",
+      "accessedAt": "2026-12-12"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-12",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 12 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Why the tap spends more",
+      "paragraphs": [
+        "Payment and purchase feel welded together with cash: the pleasure of the thing and the loss of the money arrive in the same second, so the brain weighs both. A card splits them — pleasure now, a bill weeks later — and the weighing quietly stops happening.",
+        "In experiments, people offered to pay more for the same item, and bought more of it, when paying by card than by cash. Nothing about the item changed; only the visibility of the money leaving."
+      ]
+    },
+    {
+      "heading": "Using cash on purpose",
+      "paragraphs": [
+        "You do not need to abandon cards to use the effect. Try cash for the one category that always overshoots — eating out, treats, small online orders made physical by withdrawing their budget in notes at the week's start.",
+        "When the envelope or purse is empty, the spending stops by itself, with no willpower required at the till. The rule is not that cash is virtuous; it is that visible money gives your future self a vote."
+      ]
+    }
+  ],
+  "takeaway": "Cash hurts a little because you can see it leave — and that small, honest sting is one of the simplest spending brakes ever tested.",
+  "fiction": false
+}

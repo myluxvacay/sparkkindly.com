@@ -1,0 +1,59 @@
+{
+  "id": "grow-draft-2026-12-12-why-new-leaves-are-lig",
+  "slug": "why-new-leaves-are-light-green",
+  "brand": "grow",
+  "contentType": "article",
+  "title": "Why new leaves are light green",
+  "description": "Look at a plant putting out fresh growth and the new leaves are a paler, yellower green than the old ones. They are not a different colour by design — they are unfinished. A new leaf is still building the green machinery that an older leaf has already installed.",
+  "publishedAt": "2026-12-12",
+  "updatedAt": "2026-12-12",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-12",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "ageBands": [
+    "6-8",
+    "9-12"
+  ],
+  "hero": {
+    "src": "/images/grow.webp",
+    "alt": "Green shoots growing in soft light",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "plants",
+    "leaves",
+    "chlorophyll"
+  ],
+  "sources": [
+    {
+      "title": "Chlorophyll | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Chlorophyll",
+      "accessedAt": "2026-12-12"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-12",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 12 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "Green is built, not born",
+      "paragraphs": [
+        "The green of a leaf is chlorophyll, the pigment that captures light for photosynthesis, packed into tiny structures inside the leaf's cells. A young leaf emerges with few of them finished; as it unrolls and meets the light, it manufactures chlorophyll rapidly and deepens in colour over days.",
+        "Light itself is one of the triggers: leaves grown in darkness stay pale and yellowish — a fact gardeners use on purpose when they blanch celery or leeks by excluding light to keep them mild and pale."
+      ]
+    },
+    {
+      "heading": "Why the pale stage matters",
+      "paragraphs": [
+        "A new leaf is also still expanding, so its cells and their contents are spread thinner than they will be. Colour per square centimetre rises as building finishes and growth slows — which is why the deepest green on a plant is usually on its mature, middle leaves.",
+        "The same unfinished machinery explains autumn in reverse: when a tree withdraws its chlorophyll before dropping a leaf, the pale yellows that were underneath show through."
+      ]
+    }
+  ],
+  "takeaway": "New leaves are pale because their chlorophyll is still under construction — a leaf earns its deep green over its first days in the light.",
+  "fiction": false
+}

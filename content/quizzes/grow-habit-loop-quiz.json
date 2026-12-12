@@ -1,0 +1,42 @@
+{
+  "id": "grow-quiz-grow-habit-loop-quiz",
+  "scheduledDate": "2031-10-12",
+  "brand": "grow",
+  "prompt": "A habit loop has three parts that feed each other in a circle. Which part comes first — the trigger that sets the whole loop off?",
+  "options": [
+    {
+      "id": "a",
+      "text": "The reward"
+    },
+    {
+      "id": "b",
+      "text": "The routine"
+    },
+    {
+      "id": "c",
+      "text": "The cue"
+    },
+    {
+      "id": "d",
+      "text": "The craving"
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": "The loop runs cue, routine, reward: a cue (a time, a place, a feeling, finishing another task) triggers the routine, and the reward teaches the brain to respond to that cue again. Change the cue or attach a new routine to it, and the loop can be rebuilt.",
+  "difficulty": "medium",
+  "ageBands": [
+    "9-12",
+    "family"
+  ],
+  "sources": [
+    {
+      "title": "Habit | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Habit",
+      "accessedAt": "2026-12-12"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-12",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

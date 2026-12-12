@@ -1,0 +1,69 @@
+{
+  "id": "kids-draft-2026-12-12-why-we-read-from-left-",
+  "slug": "why-we-read-from-left-to-right",
+  "brand": "kids",
+  "contentType": "article",
+  "title": "Why we read from left to right",
+  "description": "Open a book and your eyes know where to start: the left side of the page. Every line begins there, and when you finish a line, your eyes jump back to the left again. But it did not have to be this way — and in some parts of the world, reading runs in a different direction.",
+  "publishedAt": "2026-12-12",
+  "updatedAt": "2026-12-12",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-12",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "ageGuidance": "Ages 4 to 8, read aloud with a grown-up or read independently by confident young readers.",
+  "ageBands": [
+    "3-5",
+    "6-8"
+  ],
+  "hero": {
+    "src": "/images/kids.webp",
+    "alt": "School books with an apple on top",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "reading",
+    "books",
+    "writing"
+  ],
+  "sources": [
+    {
+      "title": "Reading | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Reading",
+      "accessedAt": "2026-12-12"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-12",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 12 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "A habit thousands of years old",
+      "paragraphs": [
+        "English and many other languages are written left to right, and they have been for a very long time. Long ago, some writing ran right to left, and some even swapped direction on every line, like a farmer ploughing a field. In the end, left to right won for the languages that use our alphabet.",
+        "Other languages kept their own way. Arabic and Hebrew are read from right to left, and their books open from what looks to us like the back. Neither way is wrong — each is just the rule everybody agreed to follow."
+      ]
+    },
+    {
+      "heading": "Your eyes learn the rule",
+      "paragraphs": [
+        "When you learned to read, your eyes practised the jump back to the left thousands of times, until it became automatic. That is why a new reader uses a finger to keep their place: the finger is doing the job until the eyes can do it alone.",
+        "Try this: hold a book upside down and look at a page. The words become just shapes and patterns. Reading is not only seeing the letters — it is knowing the rules of the game, and your eyes learned this one brilliantly."
+      ]
+    }
+  ],
+  "takeaway": "Reading left to right is a very old agreement, not a law of nature — other languages read right to left, and every reader's eyes learn their own rule.",
+  "fiction": false,
+  "materials": [
+    "A picture book or first reading book",
+    "A bookmark or finger to track the line"
+  ],
+  "supervision": "A grown-up reads with the child and answers questions about other languages respectfully.",
+  "safetyNotes": [
+    "Talk about other languages kindly — different is not wrong, and classmates may read in more than one direction at home."
+  ],
+  "screenFreeExtension": "Open a book at the back and invent a story from the pictures alone, reading the pictures from left to right."
+}
