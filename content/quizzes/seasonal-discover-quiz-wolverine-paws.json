@@ -1,0 +1,43 @@
+{
+  "id": "discover-quiz-seasonal-2026-12-12-wolverine-paws",
+  "scheduledDate": "2031-05-14",
+  "brand": "discover",
+  "prompt": "A wolverine's large, five-toed paws have crampon-like claws. What do those paws help the wolverine do?",
+  "options": [
+    {
+      "id": "a",
+      "text": "Climb up and over steep cliffs, trees and snow-covered peaks"
+    },
+    {
+      "id": "b",
+      "text": "Swim under the ice for an hour at a time"
+    },
+    {
+      "id": "c",
+      "text": "Dig burrows as deep as a house is tall"
+    },
+    {
+      "id": "d",
+      "text": "Glide from tree to tree like a squirrel"
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": "A wolverine's large five-toed paws, crampon-like claws and plantigrade posture let it climb up and over steep cliffs, trees and snow-covered peaks with relative ease — one reason this stocky winter animal roams mountains that defeat most others.",
+  "difficulty": "medium",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "sources": [
+    {
+      "title": "Wolverine | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Wolverine",
+      "accessedAt": "2026-12-12"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-12",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

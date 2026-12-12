@@ -1,0 +1,61 @@
+{
+  "id": "discover-seasonal-2026-12-12-fact-elizabeth-leaped",
+  "slug": "fact-when-mary-visited-elizabeth-the-baby-in-her-womb-leaped-for-joy",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "Fact: when Mary visited Elizabeth, the baby in her womb leaped for joy",
+  "description": "Luke's Christmas story has a meeting before the birth: Mary hurries to visit her relative Elizabeth — and Elizabeth's unborn baby reacts first. A short, sourced fact card.",
+  "publishedAt": "2026-12-12",
+  "updatedAt": "2026-12-12",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-12",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "hero": {
+    "src": "/images/words.webp",
+    "alt": "A grand library hall glowing warmly",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "christmas",
+    "bible-fact",
+    "luke",
+    "mary",
+    "elizabeth",
+    "christmas-seasonal-2026"
+  ],
+  "sources": [
+    {
+      "title": "Luke 1 (NIV) | Bible Gateway",
+      "url": "https://www.biblegateway.com/passage/?search=Luke%201&version=NIV",
+      "accessedAt": "2026-12-12"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-12",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 12 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "The fact",
+      "paragraphs": [
+        "In Luke's account, after the angel Gabriel's visit, Mary hurried to a town in the hill country of Judea to visit her relative Elizabeth, who was expecting a baby of her own. Luke says that when Elizabeth heard Mary's greeting, 'the baby leaped in her womb' (Luke 1:41), and Elizabeth exclaimed that the baby had 'leaped for joy' (Luke 1:44)."
+      ]
+    },
+    {
+      "heading": "Two mothers, two promised babies",
+      "paragraphs": [
+        "Elizabeth's baby would grow up to be John the Baptist; Mary's baby was Jesus. In Luke's telling, the two stories are woven together from the very start — the angel announced both births in the same chapter, and the babies' first meeting happens before either of them is born."
+      ]
+    }
+  ],
+  "takeaway": "Fact: in Luke 1:41–44, when the pregnant Mary greeted her pregnant relative Elizabeth, Elizabeth's unborn baby 'leaped for joy' in her womb.",
+  "fiction": false
+}

@@ -1,0 +1,42 @@
+{
+  "id": "kids-quiz-seasonal-2026-12-12-arctic-fox",
+  "scheduledDate": "2031-05-16",
+  "brand": "kids",
+  "prompt": "The Arctic fox changes its coat with the seasons. What colour is its coat in winter, when snow covers the ground?",
+  "options": [
+    {
+      "id": "a",
+      "text": "White, so it matches the snow"
+    },
+    {
+      "id": "b",
+      "text": "Bright red"
+    },
+    {
+      "id": "c",
+      "text": "Spotty like a dalmatian"
+    },
+    {
+      "id": "d",
+      "text": "Green like grass"
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": "In winter the Arctic fox's coat turns entirely white, so the fox is camouflaged against the snow. In summer the same fox wears a browner coat, matching the bare ground instead.",
+  "difficulty": "easy",
+  "ageBands": [
+    "3-5",
+    "6-8"
+  ],
+  "sources": [
+    {
+      "title": "Arctic fox | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Arctic_fox",
+      "accessedAt": "2026-12-12"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-12",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}

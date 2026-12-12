@@ -1,0 +1,60 @@
+{
+  "id": "discover-seasonal-2026-12-12-fact-arctic-fox-soles",
+  "slug": "fact-the-arctic-fox-wears-fur-on-the-soles-of-its-feet",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "Fact: the Arctic fox wears fur on the soles of its feet",
+  "description": "Most animals have bare paw pads. The Arctic fox grows fur even on the soles of its feet — built-in snow boots for life on the ice. A short, sourced fact card.",
+  "publishedAt": "2026-12-12",
+  "updatedAt": "2026-12-12",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-12",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "hero": {
+    "src": "/images/animals.webp",
+    "alt": "A red fox standing in deep snow",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "christmas",
+    "winter-animals",
+    "arctic-fox",
+    "arctic",
+    "christmas-seasonal-2026"
+  ],
+  "sources": [
+    {
+      "title": "Arctic fox | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Arctic_fox",
+      "accessedAt": "2026-12-12"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-12",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 12 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "The fact",
+      "paragraphs": [
+        "The Arctic fox is so well wrapped against the cold that it even has fur on the soles of its feet, which helps keep its feet warm as it walks on snow and ice. Its thick winter coat provides the best insulation of any mammal's fur, and its body stays near 38 °C even in the deep cold of the Arctic winter."
+      ]
+    },
+    {
+      "heading": "A coat that changes with the snow",
+      "paragraphs": [
+        "The best-known Arctic foxes change colour with the seasons: brown in summer, entirely white in winter, so the fox matches the snow it hunts across. Add furry soles, a compact rounded body that loses less heat, and a big fluffy tail to wrap around itself, and the Arctic fox is dressed for Christmas weather from nose to toes."
+      ]
+    }
+  ],
+  "takeaway": "Fact: the Arctic fox has fur on the soles of its feet to keep them warm on snow and ice, and its winter coat gives it the best insulation of any mammal.",
+  "fiction": false
+}

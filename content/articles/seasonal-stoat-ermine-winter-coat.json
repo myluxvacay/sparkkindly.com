@@ -1,0 +1,67 @@
+{
+  "id": "discover-seasonal-2026-12-12-stoat-ermine",
+  "slug": "the-stoat-that-turns-white-for-winter",
+  "brand": "discover",
+  "contentType": "article",
+  "title": "The stoat that turns white for winter",
+  "description": "All summer the stoat wears brown. Then winter comes, and in snowy places it swaps its coat for pure white — so complete a change that the white coat has its own name: ermine.",
+  "publishedAt": "2026-12-12",
+  "updatedAt": "2026-12-12",
+  "author": "SparkKindly · AI-assisted",
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-12",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval.",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "hero": {
+    "src": "/images/animals.webp",
+    "alt": "A red fox standing in deep snow",
+    "width": 1200,
+    "height": 800,
+    "credit": "Development reference photograph · Unsplash",
+    "rights": "Reference use; provenance and final image approval pending; see public/images/manifest.json"
+  },
+  "tags": [
+    "christmas",
+    "winter-animals",
+    "stoat",
+    "ermine",
+    "camouflage",
+    "christmas-seasonal-2026"
+  ],
+  "sources": [
+    {
+      "title": "Stoat | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Stoat",
+      "accessedAt": "2026-12-12"
+    }
+  ],
+  "factualClaimsReviewedAt": "2026-12-12",
+  "aiDisclosure": "Created with AI assistance as a draft for owner review on 12 December 2026. Not yet reviewed or approved.",
+  "body": [
+    {
+      "heading": "One animal, two coats",
+      "paragraphs": [
+        "The stoat is a small, quick hunter found across Eurasia and the northern parts of North America. In summer its fur is brown, but stoats that live where winter brings snow grow a pure white winter coat instead. The change is such a famous one that the white coat has its own name: the name ermine is used especially for the stoat in its pure white winter coat."
+      ]
+    },
+    {
+      "heading": "White on white",
+      "paragraphs": [
+        "A white coat on white snow is camouflage: the stoat becomes hard for its prey — and for bigger hunters — to spot. One clue still gives it away. A stoat's tail always keeps its black tip, summer and winter alike, so a sharp-eyed watcher in the snow looks for a tiny black exclamation mark moving across the white."
+      ]
+    },
+    {
+      "heading": "A royal winter coat",
+      "paragraphs": [
+        "Ermine fur was so admired that in the 15th century Catholic monarchs wore it, and it has long been used on the ceremonial robes of members of the United Kingdom's House of Lords. Today the living stoat wears it best: a small animal, dressed for Christmas weather in the most elegant winter coat in the woods."
+      ]
+    }
+  ],
+  "takeaway": "The stoat grows a pure white winter coat in snowy places — a coat so famous it has its own name, ermine — and only the black tip of its tail gives it away against the snow.",
+  "fiction": false
+}

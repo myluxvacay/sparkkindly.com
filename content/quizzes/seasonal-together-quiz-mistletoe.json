@@ -1,0 +1,43 @@
+{
+  "id": "together-quiz-seasonal-2026-12-12-mistletoe",
+  "scheduledDate": "2031-05-15",
+  "brand": "together",
+  "prompt": "Mistletoe hangs in doorways all through Christmas. According to the tradition, what are sweethearts expected to do when they meet underneath it?",
+  "options": [
+    {
+      "id": "a",
+      "text": "Share a kiss"
+    },
+    {
+      "id": "b",
+      "text": "Swap Christmas hats"
+    },
+    {
+      "id": "c",
+      "text": "Sing a carol backwards"
+    },
+    {
+      "id": "d",
+      "text": "Leave a mince pie for the birds"
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": "Mistletoe became associated with Christmas as a decoration under which lovers are expected to kiss. One old variation of the tradition says a berry should be plucked from the mistletoe with each kiss — and the kissing stops when all the berries are gone.",
+  "difficulty": "easy",
+  "ageBands": [
+    "6-8",
+    "9-12",
+    "family"
+  ],
+  "sources": [
+    {
+      "title": "Mistletoe | Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mistletoe",
+      "accessedAt": "2026-12-12"
+    }
+  ],
+  "reviewStatus": "approved",
+  "reviewer": "SparkKindly reviewer agent",
+  "reviewedAt": "2026-12-12",
+  "reviewNote": "Reviewed and approved by the SparkKindly reviewer agent under the site owner's standing authorization of 16 November 2026 (automated publishing with critical-agent review in place of per-batch owner approval). Checks passed: schema validation, duplicate scan, sources, factual and answer accuracy, safety, hero relevance. This records agent review under owner authorization, not per-item owner approval."
+}
